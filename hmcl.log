@@ -1,0 +1,1243 @@
+[14:49:41] [@.util.SelfDependencyPatcher.patch/INFO] Missing JavaFX dependencies, attempting to patch in missing classes
+[14:49:41] [@.util.SelfDependencyPatcher.loadFromCache/INFO]  - Loading dependencies...
+[14:49:41] [@.util.SelfDependencyPatcher.patch/INFO]  - Done!
+[14:49:41] [@.Launcher.main/INFO] *** HMCL 3.13.2 ***
+[14:49:41] [@.Launcher.main/INFO] Operating System: Windows 11 25H2 10.0.26200.8457
+[14:49:41] [@.Launcher.main/INFO] Processor Identifier: Intel64 Family 6 Model 183 Stepping 1, GenuineIntel
+[14:49:41] [@.Launcher.main/INFO] System Architecture: x86-64
+[14:49:41] [@.Launcher.main/INFO] Native Encoding: GB18030
+[14:49:41] [@.Launcher.main/INFO] JNU Encoding: GBK
+[14:49:41] [@.Launcher.main/INFO] Code Page: 936
+[14:49:41] [@.Launcher.main/INFO] Java Architecture: x86-64
+[14:49:41] [@.Launcher.main/INFO] Java Version: 25.0.2, Oracle Corporation
+[14:49:41] [@.Launcher.main/INFO] Java VM Version: Java HotSpot(TM) 64-Bit Server VM (mixed mode, sharing), Oracle Corporation
+[14:49:41] [@.Launcher.main/INFO] Java Home: C:\Program Files\Java\jdk-25.0.2
+[14:49:41] [@.Launcher.main/INFO] Current Directory: D:\Game\Minecraft\MCatLife
+[14:49:41] [@.Launcher.main/INFO] HMCL Global Directory: C:\Users\fbhsa\AppData\Roaming\.hmcl
+[14:49:41] [@.Launcher.main/INFO] HMCL Current Directory: D:\Game\Minecraft\MCatLife\.hmcl
+[14:49:41] [@.Launcher.main/INFO] HMCL Jar Path: D:\Game\Minecraft\MCatLife\MCatLife.exe
+[14:49:41] [@.Launcher.main/INFO] HMCL Log File: D:\Game\Minecraft\MCatLife\.hmcl\logs\2026-05-25T14-49-41.log
+[14:49:41] [@.Launcher.main/INFO] JVM Max Memory: 1024 MiB
+[14:49:41] [@.Launcher.main/INFO] Metaspace: 6.17 MiB
+[14:49:41] [@.Launcher.main/INFO] Native Backend: JNA
+[14:49:41] [@.util.platform.SystemInfo.initialize/INFO] System Info:
+ - CPU: Intel Core i7-13700K (16 Cores / 24 Threads)
+ - GPU: NVIDIA GeForce RTX 4060 Ti [Discrete]
+ - Memory: 12.4 GiB / 63.75 GiB (19%)
+[14:49:41] [@.Launcher.start/INFO] JavaFX Version: 25+29
+[14:49:41] [@.Launcher.start/INFO] Prism Pipeline: com.sun.prism.d3d.D3DPipeline
+[14:49:41] [@.Launcher.start/INFO] Dark Mode: false
+[14:49:41] [@.Launcher.start/INFO] Reduced Motion: false
+[14:49:41] [@.Launcher.start/INFO] Screens:
+ - Screen 1: 2560x1440 108dpi in 27" (0, 0, 2560, 1440)
+[14:49:41] [@.setting.ConfigHolder.init/INFO] Config location: D:\Game\Minecraft\MCatLife\hmcl.json
+[14:49:41] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$19/TRACE] Executing task: org.jackhuang.hmcl.game.GameRepository.refreshVersionsAsync(GameRepository.java:91)
+[14:49:41] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$19/TRACE] Executing task: org.jackhuang.hmcl.game.GameRepository.refreshVersionsAsync(GameRepository.java:91)
+[14:49:41] [@.event.EventBus.fireEvent/INFO] RefreshingVersionsEvent [source=HMCLGameRepository [versions=null, baseDirectory=.minecraft]] gets fired
+[14:49:41] [@.event.EventBus.fireEvent/INFO] RefreshingVersionsEvent [source=HMCLGameRepository [versions=null, baseDirectory=.minecraft]] gets fired
+[14:49:41] [@.ui.Controllers.initialize/INFO] Start initializing application
+[14:49:41] [@.ui.Controllers.initialize/INFO] April Fools: false
+[14:49:41] [@.event.EventBus.fireEvent/INFO] LoadedOneVersionEvent [source=HMCLGameRepository [versions=null, baseDirectory=.minecraft], version=Version [id=1.21.1-NeoForge]] gets fired
+[14:49:41] [@.event.EventBus.fireEvent/INFO] LoadedOneVersionEvent [source=HMCLGameRepository [versions=null, baseDirectory=.minecraft], version=Version [id=1.21.1-NeoForge]] gets fired
+[14:49:41] [@.event.EventBus.fireEvent/INFO] RefreshedVersionsEvent [source=HMCLGameRepository [versions=[1.21.1-NeoForge], baseDirectory=.minecraft]] gets fired
+[14:49:41] [@.event.EventBus.fireEvent/INFO] RefreshedVersionsEvent [source=HMCLGameRepository [versions=[1.21.1-NeoForge], baseDirectory=.minecraft]] gets fired
+[14:49:41] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$29/TRACE] Task finished: org.jackhuang.hmcl.game.GameRepository.refreshVersionsAsync(GameRepository.java:91)
+[14:49:41] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$29/TRACE] Task finished: org.jackhuang.hmcl.game.GameRepository.refreshVersionsAsync(GameRepository.java:91)
+[14:49:41] [@.setting.FontManager.<clinit>/INFO] Font: System
+[14:49:41] [@.java.JavaManager.searchPotentialJavaExecutables/TRACE] Finished Java lookup, found 2
+ - JDK 21.0.10 (x86-64, Oracle Corporation): C:\Program Files\Java\jdk-21.0.10\bin\java.exe
+ - JDK 25.0.2 (x86-64, Oracle Corporation): C:\Program Files\Java\jdk-25.0.2\bin\java.exe
+[14:49:42] [@.auth.microsoft.MicrosoftService.lambda$new$0/INFO] Fetching properties of ae862f8f-d7ea-4587-87b9-4d36a989e85e
+[14:49:42] [@.upgrade.IntegrityChecker.isSelfVerified/INFO] Successfully verified current JAR
+[14:49:42] [@.upgrade.UpdateChecker.lambda$requestCheckUpdate$2/INFO] Latest version (STABLE, preview=false) is [3.13.2 from https://hmcl.glavo.site/download/HMCL-3.13.2.jar]
+[14:49:43] [@.ui.Controllers.prepareVersionPage/INFO] Prepare the version page
+[14:49:43] [@.ui.construct.Navigator.navigate/INFO] Navigate to VersionPage@5f7b097c[styleClass=root gray-background]
+[14:49:43] [@.auth.authlibinjector.AuthlibInjectorServer.refreshMetadata/INFO] authlib-injector server metadata refreshed: https://littleskin.cn/api/yggdrasil/
+[14:49:43] [@.util.FileSaver.saveSync/INFO] Saving file D:\Game\Minecraft\MCatLife\hmcl.json
+[14:49:45] [@.mod.ModManager.addModInfo/WARNING] Failed to open mod file .minecraft\mods\ars_nouveau-1.21.1-5.11.3.jar
+java.io.IOException: Duplicate entry: META-INF/LICENSE.txt
+	at org.jackhuang.hmcl.util.tree.ArchiveFileTree.addEntry(ArchiveFileTree.java:144)
+	at org.jackhuang.hmcl.util.tree.ZipFileTree.<init>(ZipFileTree.java:50)
+	at org.jackhuang.hmcl.util.tree.ZipFileTree.<init>(ZipFileTree.java:42)
+	at org.jackhuang.hmcl.util.io.CompressingUtils.openZipTree(CompressingUtils.java:132)
+	at org.jackhuang.hmcl.mod.ModManager.addModInfo(ModManager.java:128)
+	at org.jackhuang.hmcl.mod.ModManager.refreshMods(ModManager.java:192)
+	at org.jackhuang.hmcl.ui.versions.ModListPage.lambda$loadMods$3(ModListPage.java:108)
+	at java.base/java.util.concurrent.CompletableFuture$AsyncSupply.run(CompletableFuture.java:1789)
+	at java.base/java.util.concurrent.ThreadPerTaskExecutor$TaskRunner.run(ThreadPerTaskExecutor.java:291)
+	at java.base/java.lang.VirtualThread.run(VirtualThread.java:456)
+[14:49:45] [@.mod.ModManager.addModInfo/WARNING] Failed to read mod metadata
+java.lang.Exception: Failed to read mod metadata
+	at org.jackhuang.hmcl.mod.ModManager.addModInfo(ModManager.java:152)
+	at org.jackhuang.hmcl.mod.ModManager.refreshMods(ModManager.java:192)
+	at org.jackhuang.hmcl.ui.versions.ModListPage.lambda$loadMods$3(ModListPage.java:108)
+	at java.base/java.util.concurrent.CompletableFuture$AsyncSupply.run(CompletableFuture.java:1789)
+	at java.base/java.util.concurrent.ThreadPerTaskExecutor$TaskRunner.run(ThreadPerTaskExecutor.java:291)
+	at java.base/java.lang.VirtualThread.run(VirtualThread.java:456)
+[14:49:45] [@.mod.modinfo.ForgeNewModMetadata.analyzeLoader/WARNING] Cannot determine the mod loader for mod betterf3, expected NEO_FORGED
+[14:49:45] [@.mod.modinfo.ForgeNewModMetadata.analyzeLoader/WARNING] Cannot determine the mod loader for mod c2me, expected NEO_FORGED
+[14:49:45] [@.mod.modinfo.ForgeNewModMetadata.analyzeLoader/WARNING] Cannot determine the mod loader for mod chatimpressiveanimation, expected NEO_FORGED
+[14:49:45] [@.mod.modinfo.ForgeNewModMetadata.analyzeLoader/WARNING] Cannot determine the mod loader for mod draggable_lists, expected NEO_FORGED
+[14:49:45] [@.mod.modinfo.ForgeNewModMetadata.analyzeLoader/WARNING] Cannot determine the mod loader for mod entity_texture_features, expected NEO_FORGED
+[14:49:45] [@.mod.modinfo.ForgeNewModMetadata.analyzeLoader/WARNING] Cannot determine the mod loader for mod idas, expected NEO_FORGED
+[14:49:45] [@.mod.modinfo.ForgeNewModMetadata.analyzeLoader/WARNING] Cannot determine the mod loader for mod integrated_api, expected NEO_FORGED
+[14:49:45] [@.mod.modinfo.ForgeNewModMetadata.analyzeLoader/WARNING] Cannot determine the mod loader for mod iris, expected NEO_FORGED
+[14:49:45] [@.mod.modinfo.ForgeNewModMetadata.analyzeLoader/WARNING] Cannot determine the mod loader for mod jeresources, expected NEO_FORGED
+[14:49:45] [@.mod.modinfo.ForgeNewModMetadata.analyzeLoader/WARNING] Cannot determine the mod loader for mod kotlinforforge, expected NEO_FORGED
+[14:49:45] [@.mod.modinfo.ForgeNewModMetadata.analyzeLoader/WARNING] Cannot determine the mod loader for mod lithostitched, expected NEO_FORGED
+[14:49:45] [@.mod.modinfo.ForgeNewModMetadata.analyzeLoader/WARNING] Cannot determine the mod loader for mod mvs, expected NEO_FORGED
+[14:49:45] [@.mod.modinfo.ForgeNewModMetadata.analyzeLoader/WARNING] Cannot determine the mod loader for mod mvs, expected NEO_FORGED
+[14:49:45] [@.mod.modinfo.ForgeNewModMetadata.analyzeLoader/WARNING] Cannot determine the mod loader for mod moogs_structures, expected NEO_FORGED
+[14:49:45] [@.mod.modinfo.ForgeNewModMetadata.analyzeLoader/WARNING] Cannot determine the mod loader for mod moonlight, expected NEO_FORGED
+[14:49:45] [@.mod.modinfo.ForgeNewModMetadata.analyzeLoader/WARNING] Cannot determine the mod loader for mod moonlight, expected NEO_FORGED
+[14:49:45] [@.mod.modinfo.ForgeNewModMetadata.analyzeLoader/WARNING] Cannot determine the mod loader for mod passablefoliage, expected NEO_FORGED
+[14:49:45] [@.mod.modinfo.ForgeNewModMetadata.analyzeLoader/WARNING] Cannot determine the mod loader for mod reeses_sodium_options, expected NEO_FORGED
+[14:49:45] [@.mod.modinfo.ForgeNewModMetadata.analyzeLoader/WARNING] Cannot determine the mod loader for mod sodium_extra, expected NEO_FORGED
+[14:49:45] [@.mod.modinfo.ForgeNewModMetadata.analyzeLoader/WARNING] Cannot determine the mod loader for mod structory, expected NEO_FORGED
+[14:49:45] [@.mod.modinfo.ForgeNewModMetadata.analyzeLoader/WARNING] Cannot determine the mod loader for mod structory_towers, expected NEO_FORGED
+[14:49:45] [@.mod.modinfo.ForgeNewModMetadata.analyzeLoader/WARNING] Cannot determine the mod loader for mod tectonic, expected NEO_FORGED
+[14:49:50] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$19/TRACE] Executing task: org.jackhuang.hmcl.ui.versions.ModListPageSkin$ModInfoDialog.<init>(ModListPageSkin.java:466)
+[14:49:50] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$19/TRACE] Executing task: org.jackhuang.hmcl.ui.versions.ModListPageSkin$ModInfoDialog.<init>(ModListPageSkin.java:466)
+[14:49:50] [@.ui.construct.JFXDialogPane.push/INFO] JFXDialogPane@25856148 [ModListPageSkin$ModInfoDialog@20a47d1c[styleClass=jfx-dialog-layout]]
+[14:49:51] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$29/TRACE] Task finished: org.jackhuang.hmcl.ui.versions.ModListPageSkin$ModInfoDialog.<init>(ModListPageSkin.java:466)
+[14:49:51] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$29/TRACE] Task finished: org.jackhuang.hmcl.ui.versions.ModListPageSkin$ModInfoDialog.<init>(ModListPageSkin.java:466)
+[14:49:52] [@.ui.construct.JFXDialogPane.pop/INFO] JFXDialogPane@25856148 [], removed: true, object: ModListPageSkin$ModInfoDialog@20a47d1c[styleClass=jfx-dialog-layout]
+[14:50:02] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$19/TRACE] Executing task: org.jackhuang.hmcl.ui.versions.ModListPageSkin$ModInfoDialog.<init>(ModListPageSkin.java:466)
+[14:50:02] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$19/TRACE] Executing task: org.jackhuang.hmcl.ui.versions.ModListPageSkin$ModInfoDialog.<init>(ModListPageSkin.java:466)
+[14:50:02] [@.ui.construct.JFXDialogPane.push/INFO] JFXDialogPane@64298f2 [ModListPageSkin$ModInfoDialog@56050bec[styleClass=jfx-dialog-layout]]
+[14:50:02] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$29/TRACE] Task finished: org.jackhuang.hmcl.ui.versions.ModListPageSkin$ModInfoDialog.<init>(ModListPageSkin.java:466)
+[14:50:03] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$29/TRACE] Task finished: org.jackhuang.hmcl.ui.versions.ModListPageSkin$ModInfoDialog.<init>(ModListPageSkin.java:466)
+[14:50:04] [@.ui.construct.JFXDialogPane.pop/INFO] JFXDialogPane@64298f2 [], removed: true, object: ModListPageSkin$ModInfoDialog@56050bec[styleClass=jfx-dialog-layout]
+[14:50:21] [@.game.LauncherHelper.launch/INFO] Launching game version: 1.21.1-NeoForge
+[14:50:21] [@.ui.construct.JFXDialogPane.push/INFO] JFXDialogPane@434dc9e4 [TaskExecutorDialogPane@378fdd4d[styleClass=task-executor-dialog-layout]]
+[14:50:21] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$19/TRACE] Executing task: org.jackhuang.hmcl.task.Task$StagesHintTask
+[14:50:21] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$19/TRACE] Executing task: org.jackhuang.hmcl.game.LauncherHelper$$Lambda/0x00000000295d61b0@6f344ddd
+[14:50:21] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$19/TRACE] Executing task: org.jackhuang.hmcl.task.Task$UniCompose$$Lambda/0x00000000295d5b00@7cae9cc0
+[14:50:21] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$19/TRACE] Executing task: org.jackhuang.hmcl.task.Task$UniCompose$$Lambda/0x00000000295d5b00@7a4aa9b3
+[14:50:21] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$19/TRACE] Executing task: org.jackhuang.hmcl.task.Task$UniCompose$$Lambda/0x00000000295d5b00@286e29c4
+[14:50:21] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$19/TRACE] Executing task: org.jackhuang.hmcl.task.Task$StageTask
+[14:50:21] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$19/TRACE] Executing task: org.jackhuang.hmcl.game.LauncherHelper$$Lambda/0x00000000295d5690@64aca052
+[14:50:21] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$19/TRACE] Executing task: org.jackhuang.hmcl.task.Task$StageTask
+[14:50:21] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$19/TRACE] Executing task: org.jackhuang.hmcl.game.LauncherHelper$$Lambda/0x00000000295d5460@599573c5
+[14:50:21] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$19/TRACE] Executing task: org.jackhuang.hmcl.game.LauncherHelper.checkGameState(LauncherHelper.java:390)
+[14:50:21] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$29/TRACE] Task finished: org.jackhuang.hmcl.game.LauncherHelper.checkGameState(LauncherHelper.java:390)
+[14:50:21] [@.task.AsyncTaskExecutor.lambda$executeCompletableFutureTask$10/TRACE] Executing task: org.jackhuang.hmcl.task.Task$5
+[14:50:21] [@.task.AsyncTaskExecutor.lambda$executeCompletableFutureTask$12/TRACE] Task finished: org.jackhuang.hmcl.task.Task$5
+[14:50:21] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$29/TRACE] Task finished: org.jackhuang.hmcl.game.LauncherHelper$$Lambda/0x00000000295d5460@599573c5
+[14:50:21] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$29/TRACE] Task finished: org.jackhuang.hmcl.task.Task$StageTask
+[14:50:21] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$19/TRACE] Executing task: org.jackhuang.hmcl.game.LauncherHelper.lambda$launch0$4(LauncherHelper.java:175)
+[14:50:21] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$19/TRACE] Executing task: org.jackhuang.hmcl.game.LauncherHelper.lambda$launch0$4(LauncherHelper.java:165)
+[14:50:21] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$29/TRACE] Task finished: org.jackhuang.hmcl.game.LauncherHelper.lambda$launch0$4(LauncherHelper.java:175)
+[14:50:21] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$19/TRACE] Executing task: org.jackhuang.hmcl.task.Task$UniCompose$$Lambda/0x00000000295d5b00@1dc2f99c
+[14:50:21] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$19/TRACE] Executing task: org.jackhuang.hmcl.download.game.GameLibrariesTask
+[14:50:21] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$19/TRACE] Executing task: org.jackhuang.hmcl.download.DefaultDependencyManager.checkGameCompletionAsync(DefaultDependencyManager.java:83)
+[14:50:21] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$19/TRACE] Executing task: org.jackhuang.hmcl.download.game.GameAssetDownloadTask
+[14:50:21] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$19/TRACE] Executing task: org.jackhuang.hmcl.download.game.GameAssetIndexDownloadTask
+[14:50:21] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$29/TRACE] Task finished: org.jackhuang.hmcl.download.DefaultDependencyManager.checkGameCompletionAsync(DefaultDependencyManager.java:83)
+[14:50:21] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$19/TRACE] Executing task: org.jackhuang.hmcl.download.DefaultDependencyManager.checkPatchCompletionAsync(DefaultDependencyManager.java:103)
+[14:50:21] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$29/TRACE] Task finished: org.jackhuang.hmcl.download.DefaultDependencyManager.checkPatchCompletionAsync(DefaultDependencyManager.java:103)
+[14:50:21] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$29/TRACE] Task finished: org.jackhuang.hmcl.task.Task$UniCompose$$Lambda/0x00000000295d5b00@1dc2f99c
+[14:50:21] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$29/TRACE] Task finished: org.jackhuang.hmcl.download.game.GameAssetIndexDownloadTask
+[14:50:21] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$29/TRACE] Task finished: org.jackhuang.hmcl.game.LauncherHelper.lambda$launch0$4(LauncherHelper.java:165)
+[14:50:21] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$29/TRACE] Task finished: org.jackhuang.hmcl.download.game.GameLibrariesTask
+[14:50:22] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$29/TRACE] Task finished: org.jackhuang.hmcl.download.game.GameAssetDownloadTask
+[14:50:22] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$29/TRACE] Task finished: org.jackhuang.hmcl.game.LauncherHelper$$Lambda/0x00000000295d5690@64aca052
+[14:50:22] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$29/TRACE] Task finished: org.jackhuang.hmcl.task.Task$StageTask
+[14:50:22] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$19/TRACE] Executing task: org.jackhuang.hmcl.download.game.GameVerificationFixTask
+[14:50:22] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$29/TRACE] Task finished: org.jackhuang.hmcl.download.game.GameVerificationFixTask
+[14:50:22] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$29/TRACE] Task finished: org.jackhuang.hmcl.task.Task$UniCompose$$Lambda/0x00000000295d5b00@286e29c4
+[14:50:22] [@.task.AsyncTaskExecutor.lambda$executeCompletableFutureTask$10/TRACE] Executing task: org.jackhuang.hmcl.task.Task$5
+[14:50:22] [@.task.AsyncTaskExecutor.lambda$executeCompletableFutureTask$12/TRACE] Task finished: org.jackhuang.hmcl.task.Task$5
+[14:50:22] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$29/TRACE] Task finished: org.jackhuang.hmcl.task.Task$UniCompose$$Lambda/0x00000000295d5b00@7a4aa9b3
+[14:50:22] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$19/TRACE] Executing task: org.jackhuang.hmcl.task.Task$StageTask
+[14:50:22] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$19/TRACE] Executing task: org.jackhuang.hmcl.game.LauncherHelper.logIn(LauncherHelper.java:715)
+[14:50:22] [@.task.AsyncTaskExecutor.lambda$executeCompletableFutureTask$10/TRACE] Executing task: org.jackhuang.hmcl.task.Task$5
+[14:50:22] [@.task.AsyncTaskExecutor.lambda$executeCompletableFutureTask$12/TRACE] Task finished: org.jackhuang.hmcl.task.Task$5
+[14:50:22] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$29/TRACE] Task finished: org.jackhuang.hmcl.game.LauncherHelper.logIn(LauncherHelper.java:715)
+[14:50:22] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$29/TRACE] Task finished: org.jackhuang.hmcl.task.Task$StageTask
+[14:50:22] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$29/TRACE] Task finished: org.jackhuang.hmcl.task.Task$UniCompose$$Lambda/0x00000000295d5b00@7cae9cc0
+[14:50:22] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$19/TRACE] Executing task: org.jackhuang.hmcl.task.Task$StageTask
+[14:50:22] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$19/TRACE] Executing task: 请耐心等待
+[14:50:22] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$19/TRACE] Executing task: org.jackhuang.hmcl.game.LauncherHelper.lambda$launch0$19(LauncherHelper.java:258)
+[14:50:22] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$19/TRACE] Executing task: org.jackhuang.hmcl.game.LauncherHelper$$Lambda/0x00000000295eb570@12e6c235
+[14:50:22] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$19/TRACE] Executing task: org.jackhuang.hmcl.game.LauncherHelper.lambda$launch0$19(LauncherHelper.java:226)
+[14:50:22] [@.game.LauncherHelper.lambda$launch0$12/INFO] Here's the structure of game mod directory:
+Filesystem structure of: .minecraft\mods
+|-> mods
+|  |-> .connector
+|  |  |-> adapter
+|  |  |  | <empty directory>
+|  |  |-> continuity-3.0.0+1.21.neoforge_mapped_moj_1.21.1.jar
+|  |  |-> continuity-3.0.0+1.21.neoforge_mapped_moj_1.21.1.jar.input
+|  |  |-> CustomWindowTitle-1.21.4+v1.4.1_mapped_moj_1.21.1.jar
+|  |  |-> CustomWindowTitle-1.21.4+v1.4.1_mapped_moj_1.21.1.jar.input
+|  |  |-> patch_audit.txt
+|  |  |-> temp
+|  |  |  |-> CustomWindowTitle-1.21.4+v1.4.1$CustomWindowTitle-Fabric.jar
+|  |  |  |-> CustomWindowTitle-1.21.4+v1.4.1$CustomWindowTitle-Fabric.jar.input
+|  |  |  |-> voxy-0.2.14-alpha$commons-pool2-2.12.0.jar
+|  |  |  |-> voxy-0.2.14-alpha$commons-pool2-2.12.0.jar.input
+|  |  |  |-> voxy-0.2.14-alpha$jedis-5.1.0.jar
+|  |  |  |-> voxy-0.2.14-alpha$jedis-5.1.0.jar.input
+|  |  |  |-> voxy-0.2.14-alpha$lwjgl-lmdb-3.3.3-natives-linux.jar
+|  |  |  |-> voxy-0.2.14-alpha$lwjgl-lmdb-3.3.3-natives-linux.jar.input
+|  |  |  |-> voxy-0.2.14-alpha$lwjgl-lmdb-3.3.3-natives-windows.jar
+|  |  |  |-> voxy-0.2.14-alpha$lwjgl-lmdb-3.3.3-natives-windows.jar.input
+|  |  |  |-> voxy-0.2.14-alpha$lwjgl-lmdb-3.3.3.jar
+|  |  |  |-> voxy-0.2.14-alpha$lwjgl-lmdb-3.3.3.jar.input
+|  |  |  |-> voxy-0.2.14-alpha$lwjgl-lmdb-3.4.1-natives-linux.jar
+|  |  |  |-> voxy-0.2.14-alpha$lwjgl-lmdb-3.4.1-natives-linux.jar.input
+|  |  |  |-> voxy-0.2.14-alpha$lwjgl-lmdb-3.4.1-natives-windows.jar
+|  |  |  |-> voxy-0.2.14-alpha$lwjgl-lmdb-3.4.1-natives-windows.jar.input
+|  |  |  |-> voxy-0.2.14-alpha$lwjgl-lmdb-3.4.1.jar
+|  |  |  |-> voxy-0.2.14-alpha$lwjgl-lmdb-3.4.1.jar.input
+|  |  |  |-> voxy-0.2.14-alpha$lwjgl-zstd-3.3.3-natives-linux.jar
+|  |  |  |-> voxy-0.2.14-alpha$lwjgl-zstd-3.3.3-natives-linux.jar.input
+|  |  |  |-> voxy-0.2.14-alpha$lwjgl-zstd-3.3.3-natives-windows.jar
+|  |  |  |-> voxy-0.2.14-alpha$lwjgl-zstd-3.3.3-natives-windows.jar.input
+|  |  |  |-> voxy-0.2.14-alpha$lwjgl-zstd-3.3.3.jar
+|  |  |  |-> voxy-0.2.14-alpha$lwjgl-zstd-3.3.3.jar.input
+|  |  |  |-> voxy-0.2.14-alpha$lwjgl-zstd-3.4.1-natives-linux.jar
+|  |  |  |-> voxy-0.2.14-alpha$lwjgl-zstd-3.4.1-natives-linux.jar.input
+|  |  |  |-> voxy-0.2.14-alpha$lwjgl-zstd-3.4.1-natives-windows.jar
+|  |  |  |-> voxy-0.2.14-alpha$lwjgl-zstd-3.4.1-natives-windows.jar.input
+|  |  |  |-> voxy-0.2.14-alpha$lwjgl-zstd-3.4.1.jar
+|  |  |  |-> voxy-0.2.14-alpha$lwjgl-zstd-3.4.1.jar.input
+|  |  |  |-> voxy-0.2.14-alpha$lz4-java-1.8.0.jar
+|  |  |  |-> voxy-0.2.14-alpha$lz4-java-1.8.0.jar.input
+|  |  |  |-> voxy-0.2.14-alpha$rocksdbjni-10.2.1.jar
+|  |  |  |-> voxy-0.2.14-alpha$rocksdbjni-10.2.1.jar.input
+|  |  |  |-> voxy-0.2.14-alpha$xz-1.10.jar
+|  |  |  |-> voxy-0.2.14-alpha$xz-1.10.jar.input
+|  |  |-> voxy-0.2.14-alpha$commons-pool2-2.12.0_mapped_moj_1.21.1.jar
+|  |  |-> voxy-0.2.14-alpha$commons-pool2-2.12.0_mapped_moj_1.21.1.jar.input
+|  |  |-> voxy-0.2.14-alpha$jedis-5.1.0_mapped_moj_1.21.1.jar
+|  |  |-> voxy-0.2.14-alpha$jedis-5.1.0_mapped_moj_1.21.1.jar.input
+|  |  |-> voxy-0.2.14-alpha$lwjgl-lmdb-3.3.3-natives-linux_mapped_moj_1.21.1.jar
+|  |  |-> voxy-0.2.14-alpha$lwjgl-lmdb-3.3.3-natives-linux_mapped_moj_1.21.1.jar.input
+|  |  |-> voxy-0.2.14-alpha$lwjgl-lmdb-3.3.3-natives-windows_mapped_moj_1.21.1.jar
+|  |  |-> voxy-0.2.14-alpha$lwjgl-lmdb-3.3.3-natives-windows_mapped_moj_1.21.1.jar.input
+|  |  |-> voxy-0.2.14-alpha$lwjgl-lmdb-3.3.3_mapped_moj_1.21.1.jar
+|  |  |-> voxy-0.2.14-alpha$lwjgl-lmdb-3.3.3_mapped_moj_1.21.1.jar.input
+|  |  |-> voxy-0.2.14-alpha$lwjgl-zstd-3.3.3-natives-linux_mapped_moj_1.21.1.jar
+|  |  |-> voxy-0.2.14-alpha$lwjgl-zstd-3.3.3-natives-linux_mapped_moj_1.21.1.jar.input
+|  |  |-> voxy-0.2.14-alpha$lwjgl-zstd-3.3.3-natives-windows_mapped_moj_1.21.1.jar
+|  |  |-> voxy-0.2.14-alpha$lwjgl-zstd-3.3.3-natives-windows_mapped_moj_1.21.1.jar.input
+|  |  |-> voxy-0.2.14-alpha$lwjgl-zstd-3.3.3_mapped_moj_1.21.1.jar
+|  |  |-> voxy-0.2.14-alpha$lwjgl-zstd-3.3.3_mapped_moj_1.21.1.jar.input
+|  |  |-> voxy-0.2.14-alpha$rocksdbjni-10.2.1_mapped_moj_1.21.1.jar
+|  |  |-> voxy-0.2.14-alpha$rocksdbjni-10.2.1_mapped_moj_1.21.1.jar.input
+|  |  |-> voxy-0.2.14-alpha$xz-1.10_mapped_moj_1.21.1.jar
+|  |  |-> voxy-0.2.14-alpha$xz-1.10_mapped_moj_1.21.1.jar.input
+|  |  |-> voxy-0.2.14-alpha_mapped_moj_1.21.1.jar
+|  |  |-> voxy-0.2.14-alpha_mapped_moj_1.21.1.jar.input
+|  |-> acceleratedrendering-1.0.8-1.21.1-alpha.jar.old
+|  |-> acceleratedrendering-1.0.9-1.21.1-alpha.jar.disabled
+|  |-> ageratum-neoforge-1.21.1-0.0.1+build.102.jar
+|  |-> ageratum-neoforge-1.21.1-0.0.1+build.96.jar.old
+|  |-> aotake_sweep-neoforge-1.21.1-1.1.1.jar
+|  |-> appleseed-1.4.0.jar.disabled
+|  |-> appleskin-neoforge-mc1.21-3.0.9.jar
+|  |-> architectury-13.0.8-neoforge.jar
+|  |-> ars_nouveau-1.21.1-5.11.3.jar
+|  |-> baguettelib-1.21.1-NeoForge-2.0.3.jar
+|  |-> bakeries-1.21.1-NeoForge-1.0.0.jar
+|  |-> beautify+1.21.1-1.9.0.jar
+|  |-> BetterF3-11.0.3-NeoForge-1.21.1.jar
+|  |-> BiomesOPlenty-neoforge-1.21.1-21.1.0.13.jar
+|  |-> bountiful-neoforge-8.0.0-beta.2.jar
+|  |-> c2me-neoforge-mc1.21.1-0.3.0+alpha.0.93.jar
+|  |-> carryon-neoforge-1.21.1-2.2.4.4.jar
+|  |-> catalogue-neoforge-1.21.1-1.11.2.jar
+|  |-> ccw-v1.4.2-mc1.21.1.jar
+|  |-> chalk-1.6.11.jar
+|  |-> champions-neoforge-21.1.0.53-beta-4.jar
+|  |-> ChatImage-1.4.7+1.21.0+neoforge.jar
+|  |-> ChatImpressiveAnimation-neoforge-1.6.0+mc1.21.5.jar
+|  |-> chattools-v2.4.2.2-lite+1.21.1-neoforge.jar
+|  |-> chat_heads-0.15.1-neoforge-1.21.jar
+|  |-> Chunky-NeoForge-1.4.23.jar
+|  |-> cloth-config-15.0.140-neoforge.jar
+|  |-> cobweb-neoforge-1.21-1.4.0.jar
+|  |-> configured-neoforge-1.21.1-2.6.3.jar
+|  |-> continuity-3.0.0+0.0.1+1.21.1.neoforge-all.jar
+|  |-> corpse-neoforge-1.21.1-1.1.13.jar
+|  |-> corpsecurioscompat-1.21.1-NeoForge-4.0.1.jar
+|  |-> create-1.21.1-6.0.10.jar
+|  |-> create-aeronautics-bundled-1.21.1-1.2.1.jar
+|  |-> createbetterfps-1.21.1-1.1.4.jar
+|  |-> createdieselgenerators-1.21.1-1.3.12.jar
+|  |-> CreateLazyTick-2.4.9-6.0.x-neoforge-1.21.1.jar
+|  |-> createprism-1.2.2.jar
+|  |-> createschematicchecker-1.21.25-6.0-neoforge-1.21.1.jar
+|  |-> CreativeCore_NEOFORGE_v2.13.39_mc1.21.1.jar
+|  |-> crittersandcompanions-neoforge-1.21.1-2.3.4.jar
+|  |-> cullleaves-neoforge-4.1.1+1.21.1.jar
+|  |-> curios-neoforge-9.5.1+1.21.1.jar
+|  |-> CustomSkinLoader_Universal-14.28.jar
+|  |-> CustomWindowTitle-1.21.4+v1.4.1.jar
+|  |-> draggable_lists-mc1.20.6-1.0.8-build.44.jar
+|  |-> drippyloadingscreen_neoforge_3.1.2_MC_1.21.1.jar
+|  |-> DungeonsArise-1.21.1-2.1.68-release.jar
+|  |-> DungeonsAriseSevenSeas-1.21.x-1.0.4-neoforge.jar
+|  |-> dynamiccrosshair-9.11+1.21.1-neoforge.jar
+|  |-> EasyAnvils-v21.1.0-1.21.1-NeoForge.jar
+|  |-> EasyMagic-v21.1.4-1.21.1-NeoForge.jar
+|  |-> elixirum-neoforge-1.21.1-0.2.2.jar.disabled
+|  |-> entityculling-neoforge-1.10.2-mc1.21.1.jar
+|  |-> entity_model_features-3.2.4-1.21-neoforge.jar
+|  |-> entity_texture_features_1.21-neoforge-7.1.jar
+|  |-> envelope-neoforge-1.21.1-0.6.0.jar
+|  |-> exposure-neoforge-1.21.1-1.9.16.jar
+|  |-> fallingleaves-1.21.1-2.5.1.jar
+|  |-> fancymenu_neoforge_3.9.1_MC_1.21.1.jar
+|  |-> fancytoasts-neoforge-1.21.1-1.4.7.jar
+|  |-> ferritecore-7.0.3-neoforge.jar
+|  |-> flerovium-neoforge-1.21.1-1.0.18-all.jar
+|  |-> fragmentum-neoforge-1.21.1-2.1.1.jar.old
+|  |-> fragmentum-neoforge-1.21.1-2.2.4.jar
+|  |-> FramedBlocks-10.5.3.jar.old
+|  |-> FramedBlocks-10.6.0.jar
+|  |-> framework-neoforge-1.21.1-0.13.11.jar
+|  |-> furnitury-3.0405-neoforge-1.21.1.jar
+|  |-> geckolib-neoforge-1.21.1-4.8.4.jar
+|  |-> GlitchCore-neoforge-1.21.1-2.1.0.2.jar
+|  |-> guardvillagers-2.4.8-1.21.1.jar
+|  |-> guitween-3.3.5.jar
+|  |-> harvest-with-ease-neoforge-1.21-9.4.0.jar
+|  |-> hollowmarch-1.1.2b-mc1.21.1-neoforge.jar
+|  |-> I18nUpdateMod-3.7.0-all.jar
+|  |-> idas-1.13.5+1.21.1-neoforge.jar
+|  |-> IMBlocker-5.5.3-neoforge+1.20.6-1.21.8.jar
+|  |-> ImmediatelyFast-NeoForge-1.6.10+1.21.1.jar
+|  |-> immersiveoverlays-1.7.0+1.21.1-neoforge.jar
+|  |-> Incendium_1.21.x_v5.4.4.jar
+|  |-> integrated_api-1.7.4+1.21.1-neoforge.jar
+|  |-> inventoryhud.neoforged.1.21.1-3.4.28.jar
+|  |-> iris-neoforge-1.8.12+mc1.21.1.jar
+|  |-> ItemPhysicLite_NEOFORGE_v1.6.10_mc1.21.1.jar
+|  |-> item_descriptions-2.7.2+1.21.1-neoforge.jar
+|  |-> Jade-1.21.1-NeoForge-15.10.5.jar
+|  |-> jei-1.21.1-neoforge-19.27.0.340.jar
+|  |-> journeymap-neoforge-1.21.1-6.0.0-beta.77.jar
+|  |-> justenoughbreeding-neoforge-1.21-1.21.1-1.6.2.jar.old
+|  |-> justenoughbreeding-neoforge-1.21.1-3.1.0.jar
+|  |-> JustEnoughResources-NeoForge-1.21.1-1.6.0.17.jar
+|  |-> kaleidoscopecookery-1.3.0-neoforge+mc1.21.1.jar
+|  |-> kaleidoscopedoll-1.3.1-neoforge+mc1.21.1.jar
+|  |-> kaleidoscopetavern-1.1.2-neoforge+mc1.21.1.jar
+|  |-> kambrik-neoforge-8.0.0-beta.2.jar
+|  |-> kitchenkarrot-1.21-0.6.5a.jar
+|  |-> Kiwi-1.21.1-NeoForge-15.8.4.jar
+|  |-> konkrete_neoforge_1.9.9_MC_1.21.jar
+|  |-> kotlinforforge-5.11.0-all.jar
+|  |-> leawind_third_person-2.3.0-mc1.21-1.21.1-neoforge.jar.disabled
+|  |-> lithostitched-1.7.7-neoforge-21.1.jar
+|  |-> LittleTiles_BETA_v1.6.0-pre217_mc1.21.1.jar.disabled
+|  |-> lukis-grand-capitals-1.1.3.jar
+|  |-> mca-neoforge-7.7.7+1.21.1.jar
+|  |-> mcw-mcwfences-1.2.1-mc1.21.1neoforge.jar
+|  |-> mcwifipnp-1.9.0-1.21-neoforge.jar
+|  |-> medieval_buildings-1.21.1-1.1.1-neoforge.jar
+|  |-> melody_neoforge_1.0.10_MC_1.21.jar
+|  |-> millenaire-9.0.0-dev-preview.6.jar
+|  |-> modernfix-neoforge-5.27.10+mc1.21.1.jar
+|  |-> modernfix-neoforge-5.27.8+mc1.21.1.jar.old
+|  |-> modernfix-neoforge-5.27.9+mc1.21.1.jar.old
+|  |-> ModernUI-NeoForge-1.21.1-3.12.0.2-universal.jar
+|  |-> MoogsVoyagerStructures-1.21-5.0.10.jar.old
+|  |-> MoogsVoyagerStructures-1.21-5.0.11.jar
+|  |-> moogs_structures-neoforge-1.21.1-2.0.2.jar
+|  |-> moonlight-neoforge-1.21.1-3.0.13.jar.old
+|  |-> moonlight-neoforge-1.21.1-3.0.14.jar
+|  |-> MoreVillagers-Re-1.21.1-neoforge-1.25.12.4.jar
+|  |-> MouseTweaks-neoforge-mc1.21-2.26.1.jar
+|  |-> mru-1.0.19+LTS+1.21.1+neoforge.jar
+|  |-> naturalist-1.0.2-neoforge-1.21.1.jar
+|  |-> Neat-1.21-47-NEOFORGE.jar
+|  |-> netmusic-1.5.1-neoforge+mc1.21.1.jar
+|  |-> obscure_tooltips-neoforge-1.21.1-4.2.2.jar
+|  |-> ok_zoomer-neo-10.0.0-beta.13.jar
+|  |-> paladin-furniture-mod-1.4.4-neoforge-mc1.21.1.jar.disabled
+|  |-> particle_effects-1.21.1-NeoForge-1.0.2.jar
+|  |-> particular-1.21.1-NeoForge-1.5.0.jar
+|  |-> PartyCreepers-v21.1.1-1.21.1-NeoForge.jar
+|  |-> PassableFoliage-1.21.1-NeoForge-9.1.3.jar
+|  |-> Patchouli-1.21.1-93-NEOFORGE.jar
+|  |-> PlayerRevive_NEOFORGE_v2.1.2_mc1.21.1.jar
+|  |-> polymorph-neoforge-1.1.0+1.21.1.jar
+|  |-> powergrid-mc1.21.1-0.5.5.1.jar
+|  |-> projectvibrantjourneys-1.21.1-7.0.9.jar.disabled
+|  |-> puffish_biome_dither-1.0.0-1.21-neoforge.jar
+|  |-> punchy-2.5.5b-neoforge-1.21.1.jar
+|  |-> PuzzlesLib-v21.1.44-1.21.1-NeoForge.jar.old
+|  |-> PuzzlesLib-v21.1.46-1.21.1-NeoForge.jar
+|  |-> qa_enchants-1.1.2-beta-neoforge-1.21.1.jar
+|  |-> Quark-4.1-479.jar.old
+|  |-> Quark-4.1-480.jar
+|  |-> reeses-sodium-options-neoforge-1.8.3+mc1.21.4.jar
+|  |-> refurbished_furniture-neoforge-1.21.1-1.0.22.jar
+|  |-> repeatable_trial_vaults-neoforge-1.21-1.0.3.jar
+|  |-> Resourcify (1.21.1-neoforge)-1.8.1.jar
+|  |-> sable-neoforge-1.21.1-1.2.2.jar
+|  |-> scholar-neoforge-1.21.1-1.1.16.jar
+|  |-> SereneSeasons-neoforge-1.21.1-10.1.0.3.jar
+|  |-> SimpleBackups-1.21-4.0.30.jar
+|  |-> skinlayers3d-neoforge-1.11.1-mc1.21.1.jar
+|  |-> sodium-extra-neoforge-0.6.0+mc1.21.1.jar
+|  |-> sodium-neoforge-0.6.13+mc1.21.1.jar
+|  |-> sodium-neoforge-0.8.12-alpha.2+mc1.21.1.jar.disabled
+|  |-> sodium-neoforge-0.8.12-alpha.2+mc1.21.1.jar.old
+|  |-> sodiumextras-neoforge-1.0.8-1.21.1.jar
+|  |-> sophisticatedbuilding-neoforge-4.0.0.jar
+|  |-> sophisticatedcore-1.21.1-1.4.41.1867.jar.old
+|  |-> sophisticatedcore-1.21.1-1.4.42.1878.jar
+|  |-> sophisticatedstorage-1.21.1-1.5.49.1731.jar.old
+|  |-> sophisticatedstorage-1.21.1-1.5.50.1740.jar.old
+|  |-> sophisticatedstorage-1.21.1-1.5.50.1743.jar
+|  |-> sounds-2.4.22+lts+1.21.1-neoforge.jar
+|  |-> spark-1.10.124-neoforge.jar
+|  |-> Structory_26.1_v1.3.16.jar
+|  |-> Structory_Towers_26.1_v1.0.16.jar
+|  |-> supplementaries-neoforge-1.21.1-3.6.5.jar
+|  |-> taste_fatigue-0.4.0.jar
+|  |-> tectonic-3.0.22-neoforge-21.1.jar
+|  |-> TerraBlender-neoforge-1.21.1-4.1.0.8.jar
+|  |-> ThirstWasTaken-1.21.1-2.1.5.jar
+|  |-> tide-neoforge-1.21.1-2.0.3.jar
+|  |-> touhoulittlemaid-1.5.3-neoforge+mc1.21.1.jar
+|  |-> TreeChop-1.21.1-neoforge-0.19.3.jar
+|  |-> tritium-neoforge-1.21-26.10-hotfix.jar
+|  |-> untitledduckmod-1.5.2-neoforge-1.21.1.jar
+|  |-> unusual_furniture-1.1.2c-neoforge-1.21.1.jar
+|  |-> Villager-API-1.21.1-neoforge-1.26.1.3.jar
+|  |-> VisualWorkbench-v21.1.1-1.21.1-NeoForge.jar
+|  |-> voicechat-neoforge-1.21.1-2.6.17.jar
+|  |-> wilderflowers-1.1.0+1.21.1-neoforge.jar
+|  |-> yet_another_config_lib_v3-3.8.2+1.21.1-neoforge.jar
+|  |-> Yggdrasil-6.0.0.jar
+|  |-> ysm-2.6.5-neoforge+mc1.21.1-release.jar
+|  |-> YungsApi-1.21.1-NeoForge-5.1.6.jar
+|  |-> YungsBetterDesertTemples-1.21.1-NeoForge-4.1.5.jar
+|  |-> YungsBetterDungeons-1.21.1-NeoForge-5.1.4.jar
+|  |-> YungsBetterEndIsland-1.21.1-NeoForge-3.1.2.jar
+|  |-> YungsBetterJungleTemples-1.21.1-NeoForge-3.1.2.jar
+|  |-> YungsBetterMineshafts-1.21.1-NeoForge-5.1.1.jar
+|  |-> YungsBetterNetherFortresses-1.21.1-NeoForge-3.1.5.jar
+|  |-> YungsBetterOceanMonuments-1.21.1-NeoForge-4.1.2.jar
+|  |-> YungsBetterStrongholds-1.21.1-NeoForge-5.1.3.jar
+|  |-> YungsExtras-1.21.1-NeoForge-5.1.1.jar
+|  |-> Zeta-1.1-40.jar
+[14:50:22] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$29/TRACE] Task finished: org.jackhuang.hmcl.game.LauncherHelper.lambda$launch0$19(LauncherHelper.java:226)
+[14:50:22] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$19/TRACE] Executing task: org.jackhuang.hmcl.game.LauncherHelper.lambda$launch0$14(LauncherHelper.java:251)
+[14:50:22] [@.launch.DefaultLauncher.decompressNatives/INFO] Decompress native libraries to D:\Game\Minecraft\MCatLife\.minecraft\versions\1.21.1-NeoForge\natives-windows-x86_64
+[14:50:22] [@.game.LauncherHelper$HMCLProcessListener.setProcess/INFO] Launched process: "C:\\Program Files\\Java\\jdk-21.0.10\\bin\\java.exe" -Xmx15155m -Dfile.encoding=GB18030 -Dstdout.encoding=GB18030 -Dstderr.encoding=GB18030 -Djava.rmi.server.useCodebaseOnly=true -Dcom.sun.jndi.rmi.object.trustURLCodebase=false -Dcom.sun.jndi.cosnaming.object.trustURLCodebase=false -Dlog4j2.formatMsgNoLookups=true -Dlog4j.configurationFile=D:\Game\Minecraft\MCatLife\.minecraft\versions\1.21.1-NeoForge\log4j2.xml -Dminecraft.client.jar=D:\Game\Minecraft\MCatLife\.minecraft\versions\1.21.1-NeoForge\1.21.1-NeoForge.jar -Djava.net.useSystemProxies=true -XX:+UnlockExperimentalVMOptions -XX:+UnlockDiagnosticVMOptions -XX:+UseG1GC -XX:G1MixedGCCountTarget=5 -XX:G1NewSizePercent=20 -XX:G1ReservePercent=20 -XX:MaxGCPauseMillis=50 -XX:G1HeapRegionSize=32m -XX:-OmitStackTraceInFastThrow -XX:-DontCompileHugeMethods -XX:MaxNodeLimit=240000 -XX:NodeLimitFudgeFactor=8000 -XX:TieredCompileTaskTimeout=10000 -XX:ReservedCodeCacheSize=400M -XX:NonNMethodCodeHeapSize=12M -XX:ProfiledCodeHeapSize=194M -XX:NmethodSweepActivity=1 -Dfml.ignoreInvalidMinecraftCertificates=true -Dfml.ignorePatchDiscrepancies=true -XX:HeapDumpPath=MojangTricksIntelDriversForPerformance_javaw.exe_minecraft.exe.heapdump -Djava.library.path=D:\Game\Minecraft\MCatLife\.minecraft\versions\1.21.1-NeoForge\natives-windows-x86_64 -Djna.tmpdir=D:\Game\Minecraft\MCatLife\.minecraft\versions\1.21.1-NeoForge\natives-windows-x86_64 -Dorg.lwjgl.system.SharedLibraryExtractPath=D:\Game\Minecraft\MCatLife\.minecraft\versions\1.21.1-NeoForge\natives-windows-x86_64 -Dio.netty.native.workdir=D:\Game\Minecraft\MCatLife\.minecraft\versions\1.21.1-NeoForge\natives-windows-x86_64 -Dminecraft.launcher.brand=HMCL -Dminecraft.launcher.version=3.13.2 -cp D:\Game\Minecraft\MCatLife\.minecraft\libraries\net\neoforged\fancymodloader\earlydisplay\4.0.42\earlydisplay-4.0.42.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\net\neoforged\fancymodloader\loader\4.0.42\loader-4.0.42.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\net\neoforged\accesstransformers\at-modlauncher\10.0.1\at-modlauncher-10.0.1.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\net\neoforged\accesstransformers\10.0.1\accesstransformers-10.0.1.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\net\neoforged\bus\8.0.5\bus-8.0.5.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\net\neoforged\coremods\7.0.3\coremods-7.0.3.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\cpw\mods\modlauncher\11.0.5\modlauncher-11.0.5.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\net\neoforged\mergetool\2.0.0\mergetool-2.0.0-api.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\com\electronwill\night-config\toml\3.8.3\toml-3.8.3.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\com\electronwill\night-config\core\3.8.3\core-3.8.3.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\net\neoforged\JarJarSelector\0.4.1\JarJarSelector-0.4.1.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\net\neoforged\JarJarMetadata\0.4.1\JarJarMetadata-0.4.1.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\apache\maven\maven-artifact\3.8.5\maven-artifact-3.8.5.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\net\jodah\typetools\0.6.3\typetools-0.6.3.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\net\minecrell\terminalconsoleappender\1.3.0\terminalconsoleappender-1.3.0.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\net\fabricmc\sponge-mixin\0.15.2+mixin.0.8.7\sponge-mixin-0.15.2+mixin.0.8.7.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\openjdk\nashorn\nashorn-core\15.4\nashorn-core-15.4.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\apache\commons\commons-lang3\3.14.0\commons-lang3-3.14.0.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\cpw\mods\bootstraplauncher\2.0.2\bootstraplauncher-2.0.2.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\cpw\mods\securejarhandler\3.0.8\securejarhandler-3.0.8.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\ow2\asm\asm-commons\9.8\asm-commons-9.8.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\ow2\asm\asm-util\9.8\asm-util-9.8.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\ow2\asm\asm-analysis\9.8\asm-analysis-9.8.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\ow2\asm\asm-tree\9.8\asm-tree-9.8.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\ow2\asm\asm\9.8\asm-9.8.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\net\neoforged\JarJarFileSystems\0.4.1\JarJarFileSystems-0.4.1.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\net\sf\jopt-simple\jopt-simple\5.0.4\jopt-simple-5.0.4.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\slf4j\slf4j-api\2.0.9\slf4j-api-2.0.9.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\antlr\antlr4-runtime\4.13.1\antlr4-runtime-4.13.1.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\com\mojang\logging\1.2.7\logging-1.2.7.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\apache\logging\log4j\log4j-slf4j2-impl\2.22.1\log4j-slf4j2-impl-2.22.1.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\apache\logging\log4j\log4j-core\2.22.1\log4j-core-2.22.1.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\apache\logging\log4j\log4j-api\2.22.1\log4j-api-2.22.1.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\jline\jline-reader\3.20.0\jline-reader-3.20.0.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\jline\jline-terminal\3.20.0\jline-terminal-3.20.0.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\commons-io\commons-io\2.15.1\commons-io-2.15.1.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\net\minecraftforge\srgutils\0.4.15\srgutils-0.4.15.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\com\google\guava\guava\32.1.2-jre\guava-32.1.2-jre.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\com\google\guava\failureaccess\1.0.1\failureaccess-1.0.1.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\com\google\guava\listenablefuture\9999.0-empty-to-avoid-conflict-with-guava\listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\com\google\code\findbugs\jsr305\3.0.2\jsr305-3.0.2.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\checkerframework\checker-qual\3.33.0\checker-qual-3.33.0.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\com\google\errorprone\error_prone_annotations\2.18.0\error_prone_annotations-2.18.0.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\com\google\j2objc\j2objc-annotations\2.8\j2objc-annotations-2.8.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\com\google\code\gson\gson\2.10.1\gson-2.10.1.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\codehaus\plexus\plexus-utils\3.3.0\plexus-utils-3.3.0.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\com\machinezoo\noexception\noexception\1.7.1\noexception-1.7.1.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\com\github\oshi\oshi-core\6.4.10\oshi-core-6.4.10.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\com\ibm\icu\icu4j\73.2\icu4j-73.2.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\com\mojang\authlib\6.0.54\authlib-6.0.54.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\com\mojang\blocklist\1.0.10\blocklist-1.0.10.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\com\mojang\brigadier\1.3.10\brigadier-1.3.10.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\com\mojang\datafixerupper\8.0.16\datafixerupper-8.0.16.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\com\mojang\patchy\2.2.10\patchy-2.2.10.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\com\mojang\text2speech\1.17.9\text2speech-1.17.9.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\commons-codec\commons-codec\1.16.0\commons-codec-1.16.0.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\commons-logging\commons-logging\1.2\commons-logging-1.2.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\io\netty\netty-buffer\4.1.97.Final\netty-buffer-4.1.97.Final.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\io\netty\netty-codec\4.1.97.Final\netty-codec-4.1.97.Final.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\io\netty\netty-common\4.1.97.Final\netty-common-4.1.97.Final.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\io\netty\netty-handler\4.1.97.Final\netty-handler-4.1.97.Final.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\io\netty\netty-resolver\4.1.97.Final\netty-resolver-4.1.97.Final.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\io\netty\netty-transport-classes-epoll\4.1.97.Final\netty-transport-classes-epoll-4.1.97.Final.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\io\netty\netty-transport-native-unix-common\4.1.97.Final\netty-transport-native-unix-common-4.1.97.Final.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\io\netty\netty-transport\4.1.97.Final\netty-transport-4.1.97.Final.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\it\unimi\dsi\fastutil\8.5.12\fastutil-8.5.12.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\net\java\dev\jna\jna-platform\5.14.0\jna-platform-5.14.0.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\net\java\dev\jna\jna\5.14.0\jna-5.14.0.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\apache\commons\commons-compress\1.26.0\commons-compress-1.26.0.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\apache\httpcomponents\httpclient\4.5.13\httpclient-4.5.13.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\apache\httpcomponents\httpcore\4.4.16\httpcore-4.4.16.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\jcraft\jorbis\0.0.17\jorbis-0.0.17.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\joml\joml\1.10.5\joml-1.10.5.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\lwjgl\lwjgl-freetype\3.3.3\lwjgl-freetype-3.3.3.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\lwjgl\lwjgl-freetype\3.3.3\lwjgl-freetype-3.3.3-natives-windows.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\lwjgl\lwjgl-freetype\3.3.3\lwjgl-freetype-3.3.3-natives-windows-arm64.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\lwjgl\lwjgl-freetype\3.3.3\lwjgl-freetype-3.3.3-natives-windows-x86.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\lwjgl\lwjgl-glfw\3.3.3\lwjgl-glfw-3.3.3.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\lwjgl\lwjgl-glfw\3.3.3\lwjgl-glfw-3.3.3-natives-windows.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\lwjgl\lwjgl-glfw\3.3.3\lwjgl-glfw-3.3.3-natives-windows-arm64.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\lwjgl\lwjgl-glfw\3.3.3\lwjgl-glfw-3.3.3-natives-windows-x86.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\lwjgl\lwjgl-jemalloc\3.3.3\lwjgl-jemalloc-3.3.3.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\lwjgl\lwjgl-jemalloc\3.3.3\lwjgl-jemalloc-3.3.3-natives-windows.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\lwjgl\lwjgl-jemalloc\3.3.3\lwjgl-jemalloc-3.3.3-natives-windows-arm64.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\lwjgl\lwjgl-jemalloc\3.3.3\lwjgl-jemalloc-3.3.3-natives-windows-x86.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\lwjgl\lwjgl-openal\3.3.3\lwjgl-openal-3.3.3.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\lwjgl\lwjgl-openal\3.3.3\lwjgl-openal-3.3.3-natives-windows.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\lwjgl\lwjgl-openal\3.3.3\lwjgl-openal-3.3.3-natives-windows-arm64.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\lwjgl\lwjgl-openal\3.3.3\lwjgl-openal-3.3.3-natives-windows-x86.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\lwjgl\lwjgl-opengl\3.3.3\lwjgl-opengl-3.3.3.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\lwjgl\lwjgl-opengl\3.3.3\lwjgl-opengl-3.3.3-natives-windows.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\lwjgl\lwjgl-opengl\3.3.3\lwjgl-opengl-3.3.3-natives-windows-arm64.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\lwjgl\lwjgl-opengl\3.3.3\lwjgl-opengl-3.3.3-natives-windows-x86.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\lwjgl\lwjgl-stb\3.3.3\lwjgl-stb-3.3.3.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\lwjgl\lwjgl-stb\3.3.3\lwjgl-stb-3.3.3-natives-windows.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\lwjgl\lwjgl-stb\3.3.3\lwjgl-stb-3.3.3-natives-windows-arm64.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\lwjgl\lwjgl-stb\3.3.3\lwjgl-stb-3.3.3-natives-windows-x86.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\lwjgl\lwjgl-tinyfd\3.3.3\lwjgl-tinyfd-3.3.3.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\lwjgl\lwjgl-tinyfd\3.3.3\lwjgl-tinyfd-3.3.3-natives-windows.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\lwjgl\lwjgl-tinyfd\3.3.3\lwjgl-tinyfd-3.3.3-natives-windows-arm64.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\lwjgl\lwjgl-tinyfd\3.3.3\lwjgl-tinyfd-3.3.3-natives-windows-x86.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\lwjgl\lwjgl\3.3.3\lwjgl-3.3.3.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\lwjgl\lwjgl\3.3.3\lwjgl-3.3.3-natives-windows.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\lwjgl\lwjgl\3.3.3\lwjgl-3.3.3-natives-windows-arm64.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\lwjgl\lwjgl\3.3.3\lwjgl-3.3.3-natives-windows-x86.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\lz4\lz4-java\1.8.0\lz4-java-1.8.0.jar;D:\Game\Minecraft\MCatLife\.minecraft\versions\1.21.1-NeoForge\1.21.1-NeoForge.jar -Djava.net.preferIPv6Addresses=system -DignoreList=client-extra,1.21.1-NeoForge.jar,1.21.1-NeoForge.jar -DlibraryDirectory=D:\Game\Minecraft\MCatLife\.minecraft\libraries -p D:\Game\Minecraft\MCatLife\.minecraft\libraries/cpw/mods/bootstraplauncher/2.0.2/bootstraplauncher-2.0.2.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries/cpw/mods/securejarhandler/3.0.8/securejarhandler-3.0.8.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries/org/ow2/asm/asm-commons/9.8/asm-commons-9.8.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries/org/ow2/asm/asm-util/9.8/asm-util-9.8.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries/org/ow2/asm/asm-analysis/9.8/asm-analysis-9.8.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries/org/ow2/asm/asm-tree/9.8/asm-tree-9.8.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries/org/ow2/asm/asm/9.8/asm-9.8.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries/net/neoforged/JarJarFileSystems/0.4.1/JarJarFileSystems-0.4.1.jar --add-modules ALL-MODULE-PATH --add-opens java.base/java.util.jar=cpw.mods.securejarhandler --add-opens java.base/java.lang.invoke=cpw.mods.securejarhandler --add-exports java.base/sun.security.util=cpw.mods.securejarhandler --add-exports jdk.naming.dns/com.sun.jndi.dns=java.naming cpw.mods.bootstraplauncher.BootstrapLauncher --username QY_Cat --version 1.21.1-NeoForge --gameDir D:\Game\Minecraft\MCatLife\.minecraft --assetsDir D:\Game\Minecraft\MCatLife\.minecraft\assets --assetIndex 17 --uuid ae862f8fd7ea458787b94d36a989e85e --accessToken <access token> --clientId ${clientid} --xuid ${auth_xuid} --userType msa --versionType "HMCL 3.13.2" --width 854 --height 480 --fml.neoForgeVersion 21.1.230 --fml.fmlVersion 4.0.42 --fml.mcVersion 1.21.1 --fml.neoFormVersion 20240808.144430 --launchTarget forgeclient
+[14:50:22] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$29/TRACE] Task finished: org.jackhuang.hmcl.game.LauncherHelper.lambda$launch0$14(LauncherHelper.java:251)
+[14:50:22] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$29/TRACE] Task finished: org.jackhuang.hmcl.game.LauncherHelper$$Lambda/0x00000000295eb570@12e6c235
+[14:50:22] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$29/TRACE] Task finished: org.jackhuang.hmcl.game.LauncherHelper.lambda$launch0$19(LauncherHelper.java:258)
+[14:50:38] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$29/TRACE] Task finished: 请耐心等待
+[14:50:38] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$29/TRACE] Task finished: org.jackhuang.hmcl.task.Task$StageTask
+[14:50:38] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$29/TRACE] Task finished: org.jackhuang.hmcl.game.LauncherHelper$$Lambda/0x00000000295d61b0@6f344ddd
+[14:50:38] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$29/TRACE] Task finished: org.jackhuang.hmcl.task.Task$StagesHintTask
+[14:50:38] [@.ui.construct.JFXDialogPane.pop/INFO] JFXDialogPane@434dc9e4 [], removed: true, object: TaskExecutorDialogPane@378fdd4d[styleClass=task-executor-dialog-layout]
+[14:51:35] [@.event.EventBus.fireEvent/INFO] ProcessExitedAbnormallyEvent [source=org.jackhuang.hmcl.launch.ExitWaiter@5ade28c6, process=ManagedProcess[commands=[C:\Program Files\Java\jdk-21.0.10\bin\java.exe, -Xmx15155m, -Dfile.encoding=GB18030, -Dstdout.encoding=GB18030, -Dstderr.encoding=GB18030, -Djava.rmi.server.useCodebaseOnly=true, -Dcom.sun.jndi.rmi.object.trustURLCodebase=false, -Dcom.sun.jndi.cosnaming.object.trustURLCodebase=false, -Dlog4j2.formatMsgNoLookups=true, -Dlog4j.configurationFile=D:\Game\Minecraft\MCatLife\.minecraft\versions\1.21.1-NeoForge\log4j2.xml, -Dminecraft.client.jar=D:\Game\Minecraft\MCatLife\.minecraft\versions\1.21.1-NeoForge\1.21.1-NeoForge.jar, -Djava.net.useSystemProxies=true, -XX:+UnlockExperimentalVMOptions, -XX:+UnlockDiagnosticVMOptions, -XX:+UseG1GC, -XX:G1MixedGCCountTarget=5, -XX:G1NewSizePercent=20, -XX:G1ReservePercent=20, -XX:MaxGCPauseMillis=50, -XX:G1HeapRegionSize=32m, -XX:-OmitStackTraceInFastThrow, -XX:-DontCompileHugeMethods, -XX:MaxNodeLimit=240000, -XX:NodeLimitFudgeFactor=8000, -XX:TieredCompileTaskTimeout=10000, -XX:ReservedCodeCacheSize=400M, -XX:NonNMethodCodeHeapSize=12M, -XX:ProfiledCodeHeapSize=194M, -XX:NmethodSweepActivity=1, -Dfml.ignoreInvalidMinecraftCertificates=true, -Dfml.ignorePatchDiscrepancies=true, -XX:HeapDumpPath=MojangTricksIntelDriversForPerformance_javaw.exe_minecraft.exe.heapdump, -Djava.library.path=D:\Game\Minecraft\MCatLife\.minecraft\versions\1.21.1-NeoForge\natives-windows-x86_64, -Djna.tmpdir=D:\Game\Minecraft\MCatLife\.minecraft\versions\1.21.1-NeoForge\natives-windows-x86_64, -Dorg.lwjgl.system.SharedLibraryExtractPath=D:\Game\Minecraft\MCatLife\.minecraft\versions\1.21.1-NeoForge\natives-windows-x86_64, -Dio.netty.native.workdir=D:\Game\Minecraft\MCatLife\.minecraft\versions\1.21.1-NeoForge\natives-windows-x86_64, -Dminecraft.launcher.brand=HMCL, -Dminecraft.launcher.version=3.13.2, -cp, D:\Game\Minecraft\MCatLife\.minecraft\libraries\net\neoforged\fancymodloader\earlydisplay\4.0.42\earlydisplay-4.0.42.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\net\neoforged\fancymodloader\loader\4.0.42\loader-4.0.42.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\net\neoforged\accesstransformers\at-modlauncher\10.0.1\at-modlauncher-10.0.1.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\net\neoforged\accesstransformers\10.0.1\accesstransformers-10.0.1.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\net\neoforged\bus\8.0.5\bus-8.0.5.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\net\neoforged\coremods\7.0.3\coremods-7.0.3.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\cpw\mods\modlauncher\11.0.5\modlauncher-11.0.5.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\net\neoforged\mergetool\2.0.0\mergetool-2.0.0-api.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\com\electronwill\night-config\toml\3.8.3\toml-3.8.3.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\com\electronwill\night-config\core\3.8.3\core-3.8.3.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\net\neoforged\JarJarSelector\0.4.1\JarJarSelector-0.4.1.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\net\neoforged\JarJarMetadata\0.4.1\JarJarMetadata-0.4.1.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\apache\maven\maven-artifact\3.8.5\maven-artifact-3.8.5.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\net\jodah\typetools\0.6.3\typetools-0.6.3.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\net\minecrell\terminalconsoleappender\1.3.0\terminalconsoleappender-1.3.0.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\net\fabricmc\sponge-mixin\0.15.2+mixin.0.8.7\sponge-mixin-0.15.2+mixin.0.8.7.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\openjdk\nashorn\nashorn-core\15.4\nashorn-core-15.4.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\apache\commons\commons-lang3\3.14.0\commons-lang3-3.14.0.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\cpw\mods\bootstraplauncher\2.0.2\bootstraplauncher-2.0.2.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\cpw\mods\securejarhandler\3.0.8\securejarhandler-3.0.8.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\ow2\asm\asm-commons\9.8\asm-commons-9.8.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\ow2\asm\asm-util\9.8\asm-util-9.8.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\ow2\asm\asm-analysis\9.8\asm-analysis-9.8.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\ow2\asm\asm-tree\9.8\asm-tree-9.8.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\ow2\asm\asm\9.8\asm-9.8.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\net\neoforged\JarJarFileSystems\0.4.1\JarJarFileSystems-0.4.1.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\net\sf\jopt-simple\jopt-simple\5.0.4\jopt-simple-5.0.4.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\slf4j\slf4j-api\2.0.9\slf4j-api-2.0.9.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\antlr\antlr4-runtime\4.13.1\antlr4-runtime-4.13.1.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\com\mojang\logging\1.2.7\logging-1.2.7.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\apache\logging\log4j\log4j-slf4j2-impl\2.22.1\log4j-slf4j2-impl-2.22.1.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\apache\logging\log4j\log4j-core\2.22.1\log4j-core-2.22.1.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\apache\logging\log4j\log4j-api\2.22.1\log4j-api-2.22.1.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\jline\jline-reader\3.20.0\jline-reader-3.20.0.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\jline\jline-terminal\3.20.0\jline-terminal-3.20.0.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\commons-io\commons-io\2.15.1\commons-io-2.15.1.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\net\minecraftforge\srgutils\0.4.15\srgutils-0.4.15.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\com\google\guava\guava\32.1.2-jre\guava-32.1.2-jre.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\com\google\guava\failureaccess\1.0.1\failureaccess-1.0.1.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\com\google\guava\listenablefuture\9999.0-empty-to-avoid-conflict-with-guava\listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\com\google\code\findbugs\jsr305\3.0.2\jsr305-3.0.2.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\checkerframework\checker-qual\3.33.0\checker-qual-3.33.0.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\com\google\errorprone\error_prone_annotations\2.18.0\error_prone_annotations-2.18.0.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\com\google\j2objc\j2objc-annotations\2.8\j2objc-annotations-2.8.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\com\google\code\gson\gson\2.10.1\gson-2.10.1.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\codehaus\plexus\plexus-utils\3.3.0\plexus-utils-3.3.0.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\com\machinezoo\noexception\noexception\1.7.1\noexception-1.7.1.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\com\github\oshi\oshi-core\6.4.10\oshi-core-6.4.10.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\com\ibm\icu\icu4j\73.2\icu4j-73.2.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\com\mojang\authlib\6.0.54\authlib-6.0.54.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\com\mojang\blocklist\1.0.10\blocklist-1.0.10.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\com\mojang\brigadier\1.3.10\brigadier-1.3.10.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\com\mojang\datafixerupper\8.0.16\datafixerupper-8.0.16.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\com\mojang\patchy\2.2.10\patchy-2.2.10.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\com\mojang\text2speech\1.17.9\text2speech-1.17.9.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\commons-codec\commons-codec\1.16.0\commons-codec-1.16.0.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\commons-logging\commons-logging\1.2\commons-logging-1.2.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\io\netty\netty-buffer\4.1.97.Final\netty-buffer-4.1.97.Final.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\io\netty\netty-codec\4.1.97.Final\netty-codec-4.1.97.Final.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\io\netty\netty-common\4.1.97.Final\netty-common-4.1.97.Final.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\io\netty\netty-handler\4.1.97.Final\netty-handler-4.1.97.Final.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\io\netty\netty-resolver\4.1.97.Final\netty-resolver-4.1.97.Final.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\io\netty\netty-transport-classes-epoll\4.1.97.Final\netty-transport-classes-epoll-4.1.97.Final.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\io\netty\netty-transport-native-unix-common\4.1.97.Final\netty-transport-native-unix-common-4.1.97.Final.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\io\netty\netty-transport\4.1.97.Final\netty-transport-4.1.97.Final.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\it\unimi\dsi\fastutil\8.5.12\fastutil-8.5.12.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\net\java\dev\jna\jna-platform\5.14.0\jna-platform-5.14.0.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\net\java\dev\jna\jna\5.14.0\jna-5.14.0.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\apache\commons\commons-compress\1.26.0\commons-compress-1.26.0.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\apache\httpcomponents\httpclient\4.5.13\httpclient-4.5.13.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\apache\httpcomponents\httpcore\4.4.16\httpcore-4.4.16.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\jcraft\jorbis\0.0.17\jorbis-0.0.17.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\joml\joml\1.10.5\joml-1.10.5.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\lwjgl\lwjgl-freetype\3.3.3\lwjgl-freetype-3.3.3.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\lwjgl\lwjgl-freetype\3.3.3\lwjgl-freetype-3.3.3-natives-windows.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\lwjgl\lwjgl-freetype\3.3.3\lwjgl-freetype-3.3.3-natives-windows-arm64.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\lwjgl\lwjgl-freetype\3.3.3\lwjgl-freetype-3.3.3-natives-windows-x86.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\lwjgl\lwjgl-glfw\3.3.3\lwjgl-glfw-3.3.3.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\lwjgl\lwjgl-glfw\3.3.3\lwjgl-glfw-3.3.3-natives-windows.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\lwjgl\lwjgl-glfw\3.3.3\lwjgl-glfw-3.3.3-natives-windows-arm64.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\lwjgl\lwjgl-glfw\3.3.3\lwjgl-glfw-3.3.3-natives-windows-x86.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\lwjgl\lwjgl-jemalloc\3.3.3\lwjgl-jemalloc-3.3.3.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\lwjgl\lwjgl-jemalloc\3.3.3\lwjgl-jemalloc-3.3.3-natives-windows.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\lwjgl\lwjgl-jemalloc\3.3.3\lwjgl-jemalloc-3.3.3-natives-windows-arm64.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\lwjgl\lwjgl-jemalloc\3.3.3\lwjgl-jemalloc-3.3.3-natives-windows-x86.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\lwjgl\lwjgl-openal\3.3.3\lwjgl-openal-3.3.3.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\lwjgl\lwjgl-openal\3.3.3\lwjgl-openal-3.3.3-natives-windows.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\lwjgl\lwjgl-openal\3.3.3\lwjgl-openal-3.3.3-natives-windows-arm64.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\lwjgl\lwjgl-openal\3.3.3\lwjgl-openal-3.3.3-natives-windows-x86.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\lwjgl\lwjgl-opengl\3.3.3\lwjgl-opengl-3.3.3.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\lwjgl\lwjgl-opengl\3.3.3\lwjgl-opengl-3.3.3-natives-windows.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\lwjgl\lwjgl-opengl\3.3.3\lwjgl-opengl-3.3.3-natives-windows-arm64.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\lwjgl\lwjgl-opengl\3.3.3\lwjgl-opengl-3.3.3-natives-windows-x86.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\lwjgl\lwjgl-stb\3.3.3\lwjgl-stb-3.3.3.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\lwjgl\lwjgl-stb\3.3.3\lwjgl-stb-3.3.3-natives-windows.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\lwjgl\lwjgl-stb\3.3.3\lwjgl-stb-3.3.3-natives-windows-arm64.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\lwjgl\lwjgl-stb\3.3.3\lwjgl-stb-3.3.3-natives-windows-x86.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\lwjgl\lwjgl-tinyfd\3.3.3\lwjgl-tinyfd-3.3.3.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\lwjgl\lwjgl-tinyfd\3.3.3\lwjgl-tinyfd-3.3.3-natives-windows.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\lwjgl\lwjgl-tinyfd\3.3.3\lwjgl-tinyfd-3.3.3-natives-windows-arm64.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\lwjgl\lwjgl-tinyfd\3.3.3\lwjgl-tinyfd-3.3.3-natives-windows-x86.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\lwjgl\lwjgl\3.3.3\lwjgl-3.3.3.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\lwjgl\lwjgl\3.3.3\lwjgl-3.3.3-natives-windows.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\lwjgl\lwjgl\3.3.3\lwjgl-3.3.3-natives-windows-arm64.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\lwjgl\lwjgl\3.3.3\lwjgl-3.3.3-natives-windows-x86.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\lz4\lz4-java\1.8.0\lz4-java-1.8.0.jar;D:\Game\Minecraft\MCatLife\.minecraft\versions\1.21.1-NeoForge\1.21.1-NeoForge.jar, -Djava.net.preferIPv6Addresses=system, -DignoreList=client-extra,1.21.1-NeoForge.jar,1.21.1-NeoForge.jar, -DlibraryDirectory=D:\Game\Minecraft\MCatLife\.minecraft\libraries, -p, D:\Game\Minecraft\MCatLife\.minecraft\libraries/cpw/mods/bootstraplauncher/2.0.2/bootstraplauncher-2.0.2.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries/cpw/mods/securejarhandler/3.0.8/securejarhandler-3.0.8.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries/org/ow2/asm/asm-commons/9.8/asm-commons-9.8.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries/org/ow2/asm/asm-util/9.8/asm-util-9.8.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries/org/ow2/asm/asm-analysis/9.8/asm-analysis-9.8.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries/org/ow2/asm/asm-tree/9.8/asm-tree-9.8.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries/org/ow2/asm/asm/9.8/asm-9.8.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries/net/neoforged/JarJarFileSystems/0.4.1/JarJarFileSystems-0.4.1.jar, --add-modules, ALL-MODULE-PATH, --add-opens, java.base/java.util.jar=cpw.mods.securejarhandler, --add-opens, java.base/java.lang.invoke=cpw.mods.securejarhandler, --add-exports, java.base/sun.security.util=cpw.mods.securejarhandler, --add-exports, jdk.naming.dns/com.sun.jndi.dns=java.naming, cpw.mods.bootstraplauncher.BootstrapLauncher, --username, QY_Cat, --version, 1.21.1-NeoForge, --gameDir, D:\Game\Minecraft\MCatLife\.minecraft, --assetsDir, D:\Game\Minecraft\MCatLife\.minecraft\assets, --assetIndex, 17, --uuid, ae862f8fd7ea458787b94d36a989e85e, --accessToken, <access token>, --clientId, ${clientid}, --xuid, ${auth_xuid}, --userType, msa, --versionType, HMCL 3.13.2, --width, 854, --height, 480, --fml.neoForgeVersion, 21.1.230, --fml.fmlVersion, 4.0.42, --fml.mcVersion, 1.21.1, --fml.neoFormVersion, 20240808.144430, --launchTarget, forgeclient], isRunning=false]] gets fired
+[14:51:35] [@.event.EventBus.fireEvent/INFO] ProcessStoppedEvent [source=org.jackhuang.hmcl.launch.ExitWaiter@5ade28c6] gets fired
+[14:51:35] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$19/TRACE] Executing task: org.jackhuang.hmcl.ui.GameCrashWindow.analyzeCrashReport(GameCrashWindow.java:159)
+[14:51:35] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$19/TRACE] Executing task: org.jackhuang.hmcl.ui.GameCrashWindow.analyzeCrashReport(GameCrashWindow.java:144)
+[14:51:35] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$19/TRACE] Executing task: org.jackhuang.hmcl.ui.GameCrashWindow.analyzeCrashReport(GameCrashWindow.java:129)
+[14:51:35] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$29/TRACE] Task finished: org.jackhuang.hmcl.ui.GameCrashWindow.analyzeCrashReport(GameCrashWindow.java:129)
+[14:51:35] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$29/TRACE] Task finished: org.jackhuang.hmcl.ui.GameCrashWindow.analyzeCrashReport(GameCrashWindow.java:144)
+[14:51:35] [@.ui.GameCrashWindow.lambda$analyzeCrashReport$4/INFO] Number of reasons: 1
+[14:51:35] [@.ui.GameCrashWindow.lambda$analyzeCrashReport$4/INFO] Crash cause: MOD_RESOLUTION0: 当前游戏由于一些模组出现问题，无法继续运行。
+你可以查看日志寻找出错模组。
+[14:51:35] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$29/TRACE] Task finished: org.jackhuang.hmcl.ui.GameCrashWindow.analyzeCrashReport(GameCrashWindow.java:159)
+[14:51:36] [@.game.LogExporter.processLogs/WARNING] Failed to find any log on liteconfig
+java.nio.file.NoSuchFileException: .minecraft\liteconfig
+	at java.base/sun.nio.fs.WindowsException.translateToIOException(WindowsException.java:85)
+	at java.base/sun.nio.fs.WindowsException.rethrowAsIOException(WindowsException.java:103)
+	at java.base/sun.nio.fs.WindowsException.rethrowAsIOException(WindowsException.java:108)
+	at java.base/sun.nio.fs.WindowsDirectoryStream.<init>(WindowsDirectoryStream.java:86)
+	at java.base/sun.nio.fs.WindowsFileSystemProvider.newDirectoryStream(WindowsFileSystemProvider.java:516)
+	at java.base/java.nio.file.Files.newDirectoryStream(Files.java:509)
+	at org.jackhuang.hmcl.game.LogExporter.processLogs(LogExporter.java:90)
+	at org.jackhuang.hmcl.game.LogExporter.lambda$exportLogs$0(LogExporter.java:68)
+	at java.base/java.util.concurrent.CompletableFuture$AsyncRun.run(CompletableFuture.java:1825)
+	at java.base/java.util.concurrent.CompletableFuture$AsyncRun.exec(CompletableFuture.java:1817)
+	at java.base/java.util.concurrent.ForkJoinTask.doExec(ForkJoinTask.java:511)
+	at java.base/java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1450)
+	at java.base/java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2019)
+	at java.base/java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187)
+[14:51:36] [@.ui.construct.JFXDialogPane.push/INFO] JFXDialogPane@1e1e45f6 [MessageDialogPane@18e1f6a8[styleClass=jfx-dialog-layout]]
+[14:53:58] [@.game.LauncherHelper.launch/INFO] Launching game version: 1.21.1-NeoForge
+[14:53:58] [@.ui.construct.JFXDialogPane.push/INFO] JFXDialogPane@63e76dec [TaskExecutorDialogPane@4e012569[styleClass=task-executor-dialog-layout]]
+[14:53:58] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$19/TRACE] Executing task: org.jackhuang.hmcl.task.Task$StagesHintTask
+[14:53:58] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$19/TRACE] Executing task: org.jackhuang.hmcl.game.LauncherHelper$$Lambda/0x00000000295d61b0@4a2fd7fe
+[14:53:58] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$19/TRACE] Executing task: org.jackhuang.hmcl.task.Task$UniCompose$$Lambda/0x00000000295d5b00@45da2fe6
+[14:53:58] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$19/TRACE] Executing task: org.jackhuang.hmcl.task.Task$UniCompose$$Lambda/0x00000000295d5b00@16858f67
+[14:53:58] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$19/TRACE] Executing task: org.jackhuang.hmcl.task.Task$UniCompose$$Lambda/0x00000000295d5b00@51e8c25e
+[14:53:58] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$19/TRACE] Executing task: org.jackhuang.hmcl.task.Task$StageTask
+[14:53:58] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$19/TRACE] Executing task: org.jackhuang.hmcl.game.LauncherHelper$$Lambda/0x00000000295d5690@516bc229
+[14:53:58] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$19/TRACE] Executing task: org.jackhuang.hmcl.task.Task$StageTask
+[14:53:58] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$19/TRACE] Executing task: org.jackhuang.hmcl.game.LauncherHelper$$Lambda/0x00000000295d5460@9bb56ff
+[14:53:58] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$19/TRACE] Executing task: org.jackhuang.hmcl.game.LauncherHelper.checkGameState(LauncherHelper.java:390)
+[14:53:58] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$29/TRACE] Task finished: org.jackhuang.hmcl.game.LauncherHelper.checkGameState(LauncherHelper.java:390)
+[14:53:58] [@.task.AsyncTaskExecutor.lambda$executeCompletableFutureTask$10/TRACE] Executing task: org.jackhuang.hmcl.task.Task$5
+[14:53:58] [@.task.AsyncTaskExecutor.lambda$executeCompletableFutureTask$12/TRACE] Task finished: org.jackhuang.hmcl.task.Task$5
+[14:53:58] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$29/TRACE] Task finished: org.jackhuang.hmcl.game.LauncherHelper$$Lambda/0x00000000295d5460@9bb56ff
+[14:53:58] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$29/TRACE] Task finished: org.jackhuang.hmcl.task.Task$StageTask
+[14:53:58] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$19/TRACE] Executing task: org.jackhuang.hmcl.game.LauncherHelper.lambda$launch0$4(LauncherHelper.java:175)
+[14:53:58] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$19/TRACE] Executing task: org.jackhuang.hmcl.game.LauncherHelper.lambda$launch0$4(LauncherHelper.java:165)
+[14:53:58] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$29/TRACE] Task finished: org.jackhuang.hmcl.game.LauncherHelper.lambda$launch0$4(LauncherHelper.java:165)
+[14:53:58] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$19/TRACE] Executing task: org.jackhuang.hmcl.download.game.GameAssetDownloadTask
+[14:53:58] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$19/TRACE] Executing task: org.jackhuang.hmcl.download.game.GameLibrariesTask
+[14:53:58] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$19/TRACE] Executing task: org.jackhuang.hmcl.task.Task$UniCompose$$Lambda/0x00000000295d5b00@3b507eb4
+[14:53:58] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$29/TRACE] Task finished: org.jackhuang.hmcl.game.LauncherHelper.lambda$launch0$4(LauncherHelper.java:175)
+[14:53:58] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$19/TRACE] Executing task: org.jackhuang.hmcl.download.DefaultDependencyManager.checkGameCompletionAsync(DefaultDependencyManager.java:83)
+[14:53:58] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$19/TRACE] Executing task: org.jackhuang.hmcl.download.game.GameAssetIndexDownloadTask
+[14:53:58] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$29/TRACE] Task finished: org.jackhuang.hmcl.download.DefaultDependencyManager.checkGameCompletionAsync(DefaultDependencyManager.java:83)
+[14:53:58] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$19/TRACE] Executing task: org.jackhuang.hmcl.download.DefaultDependencyManager.checkPatchCompletionAsync(DefaultDependencyManager.java:103)
+[14:53:58] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$29/TRACE] Task finished: org.jackhuang.hmcl.download.DefaultDependencyManager.checkPatchCompletionAsync(DefaultDependencyManager.java:103)
+[14:53:58] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$29/TRACE] Task finished: org.jackhuang.hmcl.task.Task$UniCompose$$Lambda/0x00000000295d5b00@3b507eb4
+[14:53:58] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$29/TRACE] Task finished: org.jackhuang.hmcl.download.game.GameAssetIndexDownloadTask
+[14:53:59] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$29/TRACE] Task finished: org.jackhuang.hmcl.download.game.GameLibrariesTask
+[14:54:00] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$29/TRACE] Task finished: org.jackhuang.hmcl.download.game.GameAssetDownloadTask
+[14:54:00] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$29/TRACE] Task finished: org.jackhuang.hmcl.game.LauncherHelper$$Lambda/0x00000000295d5690@516bc229
+[14:54:00] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$29/TRACE] Task finished: org.jackhuang.hmcl.task.Task$StageTask
+[14:54:00] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$19/TRACE] Executing task: org.jackhuang.hmcl.download.game.GameVerificationFixTask
+[14:54:00] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$29/TRACE] Task finished: org.jackhuang.hmcl.download.game.GameVerificationFixTask
+[14:54:00] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$29/TRACE] Task finished: org.jackhuang.hmcl.task.Task$UniCompose$$Lambda/0x00000000295d5b00@51e8c25e
+[14:54:00] [@.task.AsyncTaskExecutor.lambda$executeCompletableFutureTask$10/TRACE] Executing task: org.jackhuang.hmcl.task.Task$5
+[14:54:00] [@.task.AsyncTaskExecutor.lambda$executeCompletableFutureTask$12/TRACE] Task finished: org.jackhuang.hmcl.task.Task$5
+[14:54:00] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$29/TRACE] Task finished: org.jackhuang.hmcl.task.Task$UniCompose$$Lambda/0x00000000295d5b00@16858f67
+[14:54:00] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$19/TRACE] Executing task: org.jackhuang.hmcl.task.Task$StageTask
+[14:54:00] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$19/TRACE] Executing task: org.jackhuang.hmcl.game.LauncherHelper.logIn(LauncherHelper.java:715)
+[14:54:00] [@.task.AsyncTaskExecutor.lambda$executeCompletableFutureTask$10/TRACE] Executing task: org.jackhuang.hmcl.task.Task$5
+[14:54:00] [@.task.AsyncTaskExecutor.lambda$executeCompletableFutureTask$12/TRACE] Task finished: org.jackhuang.hmcl.task.Task$5
+[14:54:00] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$29/TRACE] Task finished: org.jackhuang.hmcl.game.LauncherHelper.logIn(LauncherHelper.java:715)
+[14:54:00] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$29/TRACE] Task finished: org.jackhuang.hmcl.task.Task$StageTask
+[14:54:00] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$29/TRACE] Task finished: org.jackhuang.hmcl.task.Task$UniCompose$$Lambda/0x00000000295d5b00@45da2fe6
+[14:54:00] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$19/TRACE] Executing task: org.jackhuang.hmcl.task.Task$StageTask
+[14:54:00] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$19/TRACE] Executing task: 请耐心等待
+[14:54:00] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$19/TRACE] Executing task: org.jackhuang.hmcl.game.LauncherHelper.lambda$launch0$19(LauncherHelper.java:258)
+[14:54:00] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$19/TRACE] Executing task: org.jackhuang.hmcl.game.LauncherHelper$$Lambda/0x00000000295eb570@64e22ebe
+[14:54:00] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$19/TRACE] Executing task: org.jackhuang.hmcl.game.LauncherHelper.lambda$launch0$19(LauncherHelper.java:226)
+[14:54:00] [@.game.LauncherHelper.lambda$launch0$12/INFO] Here's the structure of game mod directory:
+Filesystem structure of: .minecraft\mods
+|-> mods
+|  |-> .connector
+|  |  |-> adapter
+|  |  |  | <empty directory>
+|  |  |-> continuity-3.0.0+1.21.neoforge_mapped_moj_1.21.1.jar
+|  |  |-> continuity-3.0.0+1.21.neoforge_mapped_moj_1.21.1.jar.input
+|  |  |-> CustomWindowTitle-1.21.4+v1.4.1_mapped_moj_1.21.1.jar
+|  |  |-> CustomWindowTitle-1.21.4+v1.4.1_mapped_moj_1.21.1.jar.input
+|  |  |-> patch_audit.txt
+|  |  |-> temp
+|  |  |  |-> CustomWindowTitle-1.21.4+v1.4.1$CustomWindowTitle-Fabric.jar
+|  |  |  |-> CustomWindowTitle-1.21.4+v1.4.1$CustomWindowTitle-Fabric.jar.input
+|  |  |  |-> voxy-0.2.14-alpha$commons-pool2-2.12.0.jar
+|  |  |  |-> voxy-0.2.14-alpha$commons-pool2-2.12.0.jar.input
+|  |  |  |-> voxy-0.2.14-alpha$jedis-5.1.0.jar
+|  |  |  |-> voxy-0.2.14-alpha$jedis-5.1.0.jar.input
+|  |  |  |-> voxy-0.2.14-alpha$lwjgl-lmdb-3.3.3-natives-linux.jar
+|  |  |  |-> voxy-0.2.14-alpha$lwjgl-lmdb-3.3.3-natives-linux.jar.input
+|  |  |  |-> voxy-0.2.14-alpha$lwjgl-lmdb-3.3.3-natives-windows.jar
+|  |  |  |-> voxy-0.2.14-alpha$lwjgl-lmdb-3.3.3-natives-windows.jar.input
+|  |  |  |-> voxy-0.2.14-alpha$lwjgl-lmdb-3.3.3.jar
+|  |  |  |-> voxy-0.2.14-alpha$lwjgl-lmdb-3.3.3.jar.input
+|  |  |  |-> voxy-0.2.14-alpha$lwjgl-lmdb-3.4.1-natives-linux.jar
+|  |  |  |-> voxy-0.2.14-alpha$lwjgl-lmdb-3.4.1-natives-linux.jar.input
+|  |  |  |-> voxy-0.2.14-alpha$lwjgl-lmdb-3.4.1-natives-windows.jar
+|  |  |  |-> voxy-0.2.14-alpha$lwjgl-lmdb-3.4.1-natives-windows.jar.input
+|  |  |  |-> voxy-0.2.14-alpha$lwjgl-lmdb-3.4.1.jar
+|  |  |  |-> voxy-0.2.14-alpha$lwjgl-lmdb-3.4.1.jar.input
+|  |  |  |-> voxy-0.2.14-alpha$lwjgl-zstd-3.3.3-natives-linux.jar
+|  |  |  |-> voxy-0.2.14-alpha$lwjgl-zstd-3.3.3-natives-linux.jar.input
+|  |  |  |-> voxy-0.2.14-alpha$lwjgl-zstd-3.3.3-natives-windows.jar
+|  |  |  |-> voxy-0.2.14-alpha$lwjgl-zstd-3.3.3-natives-windows.jar.input
+|  |  |  |-> voxy-0.2.14-alpha$lwjgl-zstd-3.3.3.jar
+|  |  |  |-> voxy-0.2.14-alpha$lwjgl-zstd-3.3.3.jar.input
+|  |  |  |-> voxy-0.2.14-alpha$lwjgl-zstd-3.4.1-natives-linux.jar
+|  |  |  |-> voxy-0.2.14-alpha$lwjgl-zstd-3.4.1-natives-linux.jar.input
+|  |  |  |-> voxy-0.2.14-alpha$lwjgl-zstd-3.4.1-natives-windows.jar
+|  |  |  |-> voxy-0.2.14-alpha$lwjgl-zstd-3.4.1-natives-windows.jar.input
+|  |  |  |-> voxy-0.2.14-alpha$lwjgl-zstd-3.4.1.jar
+|  |  |  |-> voxy-0.2.14-alpha$lwjgl-zstd-3.4.1.jar.input
+|  |  |  |-> voxy-0.2.14-alpha$lz4-java-1.8.0.jar
+|  |  |  |-> voxy-0.2.14-alpha$lz4-java-1.8.0.jar.input
+|  |  |  |-> voxy-0.2.14-alpha$rocksdbjni-10.2.1.jar
+|  |  |  |-> voxy-0.2.14-alpha$rocksdbjni-10.2.1.jar.input
+|  |  |  |-> voxy-0.2.14-alpha$xz-1.10.jar
+|  |  |  |-> voxy-0.2.14-alpha$xz-1.10.jar.input
+|  |  |-> voxy-0.2.14-alpha$commons-pool2-2.12.0_mapped_moj_1.21.1.jar
+|  |  |-> voxy-0.2.14-alpha$commons-pool2-2.12.0_mapped_moj_1.21.1.jar.input
+|  |  |-> voxy-0.2.14-alpha$jedis-5.1.0_mapped_moj_1.21.1.jar
+|  |  |-> voxy-0.2.14-alpha$jedis-5.1.0_mapped_moj_1.21.1.jar.input
+|  |  |-> voxy-0.2.14-alpha$lwjgl-lmdb-3.3.3-natives-linux_mapped_moj_1.21.1.jar
+|  |  |-> voxy-0.2.14-alpha$lwjgl-lmdb-3.3.3-natives-linux_mapped_moj_1.21.1.jar.input
+|  |  |-> voxy-0.2.14-alpha$lwjgl-lmdb-3.3.3-natives-windows_mapped_moj_1.21.1.jar
+|  |  |-> voxy-0.2.14-alpha$lwjgl-lmdb-3.3.3-natives-windows_mapped_moj_1.21.1.jar.input
+|  |  |-> voxy-0.2.14-alpha$lwjgl-lmdb-3.3.3_mapped_moj_1.21.1.jar
+|  |  |-> voxy-0.2.14-alpha$lwjgl-lmdb-3.3.3_mapped_moj_1.21.1.jar.input
+|  |  |-> voxy-0.2.14-alpha$lwjgl-zstd-3.3.3-natives-linux_mapped_moj_1.21.1.jar
+|  |  |-> voxy-0.2.14-alpha$lwjgl-zstd-3.3.3-natives-linux_mapped_moj_1.21.1.jar.input
+|  |  |-> voxy-0.2.14-alpha$lwjgl-zstd-3.3.3-natives-windows_mapped_moj_1.21.1.jar
+|  |  |-> voxy-0.2.14-alpha$lwjgl-zstd-3.3.3-natives-windows_mapped_moj_1.21.1.jar.input
+|  |  |-> voxy-0.2.14-alpha$lwjgl-zstd-3.3.3_mapped_moj_1.21.1.jar
+|  |  |-> voxy-0.2.14-alpha$lwjgl-zstd-3.3.3_mapped_moj_1.21.1.jar.input
+|  |  |-> voxy-0.2.14-alpha$rocksdbjni-10.2.1_mapped_moj_1.21.1.jar
+|  |  |-> voxy-0.2.14-alpha$rocksdbjni-10.2.1_mapped_moj_1.21.1.jar.input
+|  |  |-> voxy-0.2.14-alpha$xz-1.10_mapped_moj_1.21.1.jar
+|  |  |-> voxy-0.2.14-alpha$xz-1.10_mapped_moj_1.21.1.jar.input
+|  |  |-> voxy-0.2.14-alpha_mapped_moj_1.21.1.jar
+|  |  |-> voxy-0.2.14-alpha_mapped_moj_1.21.1.jar.input
+|  |-> acceleratedrendering-1.0.8-1.21.1-alpha.jar.old
+|  |-> acceleratedrendering-1.0.9-1.21.1-alpha.jar.disabled
+|  |-> ageratum-neoforge-1.21.1-0.0.1+build.102.jar
+|  |-> ageratum-neoforge-1.21.1-0.0.1+build.96.jar.old
+|  |-> aotake_sweep-neoforge-1.21.1-1.1.1.jar
+|  |-> appleseed-1.4.0.jar.disabled
+|  |-> appleskin-neoforge-mc1.21-3.0.9.jar
+|  |-> architectury-13.0.8-neoforge.jar
+|  |-> ars_nouveau-1.21.1-5.11.3.jar
+|  |-> baguettelib-1.21.1-NeoForge-2.0.3.jar
+|  |-> bakeries-1.21.1-NeoForge-1.0.0.jar
+|  |-> beautify+1.21.1-1.9.0.jar
+|  |-> BetterF3-11.0.3-NeoForge-1.21.1.jar
+|  |-> BiomesOPlenty-neoforge-1.21.1-21.1.0.13.jar
+|  |-> bountiful-neoforge-8.0.0-beta.2.jar
+|  |-> c2me-neoforge-mc1.21.1-0.3.0+alpha.0.93.jar
+|  |-> carryon-neoforge-1.21.1-2.2.4.4.jar
+|  |-> catalogue-neoforge-1.21.1-1.11.2.jar
+|  |-> ccw-v1.4.2-mc1.21.1.jar
+|  |-> chalk-1.6.11.jar
+|  |-> champions-neoforge-21.1.0.53-beta-4.jar
+|  |-> ChatImage-1.4.7+1.21.0+neoforge.jar
+|  |-> ChatImpressiveAnimation-neoforge-1.6.0+mc1.21.5.jar
+|  |-> chattools-v2.4.2.2-lite+1.21.1-neoforge.jar
+|  |-> chat_heads-0.15.1-neoforge-1.21.jar
+|  |-> Chunky-NeoForge-1.4.23.jar
+|  |-> cloth-config-15.0.140-neoforge.jar
+|  |-> cobweb-neoforge-1.21-1.4.0.jar
+|  |-> configured-neoforge-1.21.1-2.6.3.jar
+|  |-> continuity-3.0.0+0.0.1+1.21.1.neoforge-all.jar
+|  |-> corpse-neoforge-1.21.1-1.1.13.jar
+|  |-> corpsecurioscompat-1.21.1-NeoForge-4.0.1.jar
+|  |-> create-1.21.1-6.0.10.jar
+|  |-> create-aeronautics-bundled-1.21.1-1.2.1.jar
+|  |-> createbetterfps-1.21.1-1.1.4.jar
+|  |-> createdieselgenerators-1.21.1-1.3.12.jar
+|  |-> CreateLazyTick-2.4.9-6.0.x-neoforge-1.21.1.jar
+|  |-> createprism-1.2.2.jar
+|  |-> createschematicchecker-1.21.25-6.0-neoforge-1.21.1.jar
+|  |-> CreativeCore_NEOFORGE_v2.13.39_mc1.21.1.jar
+|  |-> crittersandcompanions-neoforge-1.21.1-2.3.4.jar
+|  |-> cullleaves-neoforge-4.1.1+1.21.1.jar
+|  |-> curios-neoforge-9.5.1+1.21.1.jar
+|  |-> CustomSkinLoader_Universal-14.28.jar
+|  |-> CustomWindowTitle-1.21.4+v1.4.1.jar
+|  |-> draggable_lists-mc1.20.6-1.0.8-build.44.jar
+|  |-> drippyloadingscreen_neoforge_3.1.2_MC_1.21.1.jar
+|  |-> DungeonsArise-1.21.1-2.1.68-release.jar
+|  |-> DungeonsAriseSevenSeas-1.21.x-1.0.4-neoforge.jar
+|  |-> dynamiccrosshair-9.11+1.21.1-neoforge.jar
+|  |-> EasyAnvils-v21.1.0-1.21.1-NeoForge.jar
+|  |-> EasyMagic-v21.1.4-1.21.1-NeoForge.jar
+|  |-> elixirum-neoforge-1.21.1-0.2.2.jar.disabled
+|  |-> entityculling-neoforge-1.10.2-mc1.21.1.jar
+|  |-> entity_model_features-3.2.4-1.21-neoforge.jar
+|  |-> entity_texture_features_1.21-neoforge-7.1.jar
+|  |-> envelope-neoforge-1.21.1-0.6.0.jar
+|  |-> exposure-neoforge-1.21.1-1.9.16.jar
+|  |-> fallingleaves-1.21.1-2.5.1.jar
+|  |-> fancymenu_neoforge_3.9.1_MC_1.21.1.jar
+|  |-> fancytoasts-neoforge-1.21.1-1.4.7.jar
+|  |-> ferritecore-7.0.3-neoforge.jar
+|  |-> flerovium-neoforge-1.21.1-1.0.18-all.jar
+|  |-> fragmentum-neoforge-1.21.1-2.1.1.jar.old
+|  |-> fragmentum-neoforge-1.21.1-2.2.4.jar
+|  |-> FramedBlocks-10.5.3.jar.old
+|  |-> FramedBlocks-10.6.0.jar
+|  |-> framework-neoforge-1.21.1-0.13.11.jar
+|  |-> furnitury-3.0405-neoforge-1.21.1.jar
+|  |-> geckolib-neoforge-1.21.1-4.8.4.jar
+|  |-> GlitchCore-neoforge-1.21.1-2.1.0.2.jar
+|  |-> guardvillagers-2.4.8-1.21.1.jar
+|  |-> guitween-3.3.5.jar
+|  |-> harvest-with-ease-neoforge-1.21-9.4.0.jar
+|  |-> hollowmarch-1.1.2b-mc1.21.1-neoforge.jar
+|  |-> I18nUpdateMod-3.7.0-all.jar
+|  |-> idas-1.13.5+1.21.1-neoforge.jar
+|  |-> IMBlocker-5.5.3-neoforge+1.20.6-1.21.8.jar
+|  |-> ImmediatelyFast-NeoForge-1.6.10+1.21.1.jar
+|  |-> immersiveoverlays-1.7.0+1.21.1-neoforge.jar
+|  |-> Incendium_1.21.x_v5.4.4.jar
+|  |-> integrated_api-1.7.4+1.21.1-neoforge.jar
+|  |-> inventoryhud.neoforged.1.21.1-3.4.28.jar
+|  |-> iris-neoforge-1.8.12+mc1.21.1.jar
+|  |-> ItemPhysicLite_NEOFORGE_v1.6.10_mc1.21.1.jar
+|  |-> item_descriptions-2.7.2+1.21.1-neoforge.jar
+|  |-> Jade-1.21.1-NeoForge-15.10.5.jar
+|  |-> jei-1.21.1-neoforge-19.27.0.340.jar
+|  |-> journeymap-neoforge-1.21.1-6.0.0-beta.77.jar
+|  |-> justenoughbreeding-neoforge-1.21-1.21.1-1.6.2.jar.old
+|  |-> justenoughbreeding-neoforge-1.21.1-3.1.0.jar
+|  |-> JustEnoughResources-NeoForge-1.21.1-1.6.0.17.jar
+|  |-> kaleidoscopecookery-1.3.0-neoforge+mc1.21.1.jar
+|  |-> kaleidoscopedoll-1.3.1-neoforge+mc1.21.1.jar
+|  |-> kaleidoscopetavern-1.1.2-neoforge+mc1.21.1.jar
+|  |-> kambrik-neoforge-8.0.0-beta.2.jar
+|  |-> kitchenkarrot-1.21-0.6.5a.jar
+|  |-> Kiwi-1.21.1-NeoForge-15.8.4.jar
+|  |-> konkrete_neoforge_1.9.9_MC_1.21.jar
+|  |-> kotlinforforge-5.11.0-all.jar
+|  |-> leawind_third_person-2.3.0-mc1.21-1.21.1-neoforge.jar.disabled
+|  |-> lithostitched-1.7.7-neoforge-21.1.jar
+|  |-> LittleTiles_BETA_v1.6.0-pre217_mc1.21.1.jar.disabled
+|  |-> lukis-grand-capitals-1.1.3.jar
+|  |-> mca-neoforge-7.7.7+1.21.1.jar
+|  |-> mcw-mcwfences-1.2.1-mc1.21.1neoforge.jar
+|  |-> mcwifipnp-1.9.0-1.21-neoforge.jar
+|  |-> medieval_buildings-1.21.1-1.1.1-neoforge.jar
+|  |-> melody_neoforge_1.0.10_MC_1.21.jar
+|  |-> millenaire-9.0.0-dev-preview.6.jar
+|  |-> modernfix-neoforge-5.27.10+mc1.21.1.jar
+|  |-> modernfix-neoforge-5.27.8+mc1.21.1.jar.old
+|  |-> modernfix-neoforge-5.27.9+mc1.21.1.jar.old
+|  |-> ModernUI-NeoForge-1.21.1-3.12.0.2-universal.jar
+|  |-> MoogsVoyagerStructures-1.21-5.0.10.jar.old
+|  |-> MoogsVoyagerStructures-1.21-5.0.11.jar
+|  |-> moogs_structures-neoforge-1.21.1-2.0.2.jar
+|  |-> moonlight-neoforge-1.21.1-3.0.13.jar.old
+|  |-> moonlight-neoforge-1.21.1-3.0.14.jar
+|  |-> MoreVillagers-Re-1.21.1-neoforge-1.25.12.4.jar
+|  |-> MouseTweaks-neoforge-mc1.21-2.26.1.jar
+|  |-> mru-1.0.19+LTS+1.21.1+neoforge.jar
+|  |-> naturalist-1.0.2-neoforge-1.21.1.jar
+|  |-> Neat-1.21-47-NEOFORGE.jar
+|  |-> netmusic-1.5.1-neoforge+mc1.21.1.jar
+|  |-> obscure_tooltips-neoforge-1.21.1-4.2.2.jar
+|  |-> ok_zoomer-neo-10.0.0-beta.13.jar
+|  |-> paladin-furniture-mod-1.4.4-neoforge-mc1.21.1.jar.disabled
+|  |-> particle_effects-1.21.1-NeoForge-1.0.2.jar
+|  |-> particular-1.21.1-NeoForge-1.5.0.jar
+|  |-> PartyCreepers-v21.1.1-1.21.1-NeoForge.jar
+|  |-> PassableFoliage-1.21.1-NeoForge-9.1.3.jar
+|  |-> Patchouli-1.21.1-93-NEOFORGE.jar
+|  |-> PlayerRevive_NEOFORGE_v2.1.2_mc1.21.1.jar
+|  |-> polymorph-neoforge-1.1.0+1.21.1.jar
+|  |-> powergrid-mc1.21.1-0.5.5.1.jar
+|  |-> projectvibrantjourneys-1.21.1-7.0.9.jar.disabled
+|  |-> puffish_biome_dither-1.0.0-1.21-neoforge.jar
+|  |-> punchy-2.5.5b-neoforge-1.21.1.jar
+|  |-> PuzzlesLib-v21.1.44-1.21.1-NeoForge.jar.old
+|  |-> PuzzlesLib-v21.1.46-1.21.1-NeoForge.jar
+|  |-> qa_enchants-1.1.2-beta-neoforge-1.21.1.jar
+|  |-> Quark-4.1-479.jar.old
+|  |-> Quark-4.1-480.jar
+|  |-> reeses-sodium-options-neoforge-1.8.3+mc1.21.4.jar
+|  |-> refurbished_furniture-neoforge-1.21.1-1.0.22.jar
+|  |-> repeatable_trial_vaults-neoforge-1.21-1.0.3.jar
+|  |-> Resourcify (1.21.1-neoforge)-1.8.1.jar
+|  |-> sable-neoforge-1.21.1-1.2.2.jar
+|  |-> scholar-neoforge-1.21.1-1.1.16.jar
+|  |-> SereneSeasons-neoforge-1.21.1-10.1.0.3.jar
+|  |-> SimpleBackups-1.21-4.0.30.jar
+|  |-> skinlayers3d-neoforge-1.11.1-mc1.21.1.jar
+|  |-> sodium-extra-neoforge-0.6.0+mc1.21.1.jar
+|  |-> sodium-neoforge-0.6.13+mc1.21.1.jar
+|  |-> sodium-neoforge-0.8.12-alpha.2+mc1.21.1.jar.disabled
+|  |-> sodium-neoforge-0.8.12-alpha.2+mc1.21.1.jar.old
+|  |-> sodiumextras-neoforge-1.0.8-1.21.1.jar
+|  |-> sophisticatedbuilding-neoforge-4.0.0.jar
+|  |-> sophisticatedcore-1.21.1-1.4.41.1867.jar.old
+|  |-> sophisticatedcore-1.21.1-1.4.42.1878.jar
+|  |-> sophisticatedstorage-1.21.1-1.5.49.1731.jar.old
+|  |-> sophisticatedstorage-1.21.1-1.5.50.1740.jar.old
+|  |-> sophisticatedstorage-1.21.1-1.5.50.1743.jar
+|  |-> sounds-2.4.22+lts+1.21.1-neoforge.jar
+|  |-> spark-1.10.124-neoforge.jar
+|  |-> Structory_26.1_v1.3.16.jar
+|  |-> Structory_Towers_26.1_v1.0.16.jar
+|  |-> supplementaries-neoforge-1.21.1-3.6.5.jar
+|  |-> taste_fatigue-0.4.0.jar
+|  |-> tectonic-3.0.22-neoforge-21.1.jar
+|  |-> TerraBlender-neoforge-1.21.1-4.1.0.8.jar
+|  |-> ThirstWasTaken-1.21.1-2.1.5.jar
+|  |-> tide-neoforge-1.21.1-2.0.3.jar
+|  |-> touhoulittlemaid-1.5.3-neoforge+mc1.21.1.jar
+|  |-> TreeChop-1.21.1-neoforge-0.19.3.jar
+|  |-> tritium-neoforge-1.21-26.10-hotfix.jar.disabled
+|  |-> untitledduckmod-1.5.2-neoforge-1.21.1.jar
+|  |-> unusual_furniture-1.1.2c-neoforge-1.21.1.jar
+|  |-> Villager-API-1.21.1-neoforge-1.26.1.3.jar
+|  |-> VisualWorkbench-v21.1.1-1.21.1-NeoForge.jar
+|  |-> voicechat-neoforge-1.21.1-2.6.17.jar
+|  |-> wilderflowers-1.1.0+1.21.1-neoforge.jar
+|  |-> yet_another_config_lib_v3-3.8.2+1.21.1-neoforge.jar
+|  |-> Yggdrasil-6.0.0.jar
+|  |-> ysm-2.6.5-neoforge+mc1.21.1-release.jar
+|  |-> YungsApi-1.21.1-NeoForge-5.1.6.jar
+|  |-> YungsBetterDesertTemples-1.21.1-NeoForge-4.1.5.jar
+|  |-> YungsBetterDungeons-1.21.1-NeoForge-5.1.4.jar
+|  |-> YungsBetterEndIsland-1.21.1-NeoForge-3.1.2.jar
+|  |-> YungsBetterJungleTemples-1.21.1-NeoForge-3.1.2.jar
+|  |-> YungsBetterMineshafts-1.21.1-NeoForge-5.1.1.jar
+|  |-> YungsBetterNetherFortresses-1.21.1-NeoForge-3.1.5.jar
+|  |-> YungsBetterOceanMonuments-1.21.1-NeoForge-4.1.2.jar
+|  |-> YungsBetterStrongholds-1.21.1-NeoForge-5.1.3.jar
+|  |-> YungsExtras-1.21.1-NeoForge-5.1.1.jar
+|  |-> Zeta-1.1-40.jar
+[14:54:00] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$29/TRACE] Task finished: org.jackhuang.hmcl.game.LauncherHelper.lambda$launch0$19(LauncherHelper.java:226)
+[14:54:00] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$19/TRACE] Executing task: org.jackhuang.hmcl.game.LauncherHelper.lambda$launch0$14(LauncherHelper.java:251)
+[14:54:00] [@.launch.DefaultLauncher.decompressNatives/INFO] Decompress native libraries to D:\Game\Minecraft\MCatLife\.minecraft\versions\1.21.1-NeoForge\natives-windows-x86_64
+[14:54:00] [@.game.LauncherHelper$HMCLProcessListener.setProcess/INFO] Launched process: "C:\\Program Files\\Java\\jdk-21.0.10\\bin\\java.exe" -Xmx14952m -Dfile.encoding=GB18030 -Dstdout.encoding=GB18030 -Dstderr.encoding=GB18030 -Djava.rmi.server.useCodebaseOnly=true -Dcom.sun.jndi.rmi.object.trustURLCodebase=false -Dcom.sun.jndi.cosnaming.object.trustURLCodebase=false -Dlog4j2.formatMsgNoLookups=true -Dlog4j.configurationFile=D:\Game\Minecraft\MCatLife\.minecraft\versions\1.21.1-NeoForge\log4j2.xml -Dminecraft.client.jar=D:\Game\Minecraft\MCatLife\.minecraft\versions\1.21.1-NeoForge\1.21.1-NeoForge.jar -Djava.net.useSystemProxies=true -XX:+UnlockExperimentalVMOptions -XX:+UnlockDiagnosticVMOptions -XX:+UseG1GC -XX:G1MixedGCCountTarget=5 -XX:G1NewSizePercent=20 -XX:G1ReservePercent=20 -XX:MaxGCPauseMillis=50 -XX:G1HeapRegionSize=32m -XX:-OmitStackTraceInFastThrow -XX:-DontCompileHugeMethods -XX:MaxNodeLimit=240000 -XX:NodeLimitFudgeFactor=8000 -XX:TieredCompileTaskTimeout=10000 -XX:ReservedCodeCacheSize=400M -XX:NonNMethodCodeHeapSize=12M -XX:ProfiledCodeHeapSize=194M -XX:NmethodSweepActivity=1 -Dfml.ignoreInvalidMinecraftCertificates=true -Dfml.ignorePatchDiscrepancies=true -XX:HeapDumpPath=MojangTricksIntelDriversForPerformance_javaw.exe_minecraft.exe.heapdump -Djava.library.path=D:\Game\Minecraft\MCatLife\.minecraft\versions\1.21.1-NeoForge\natives-windows-x86_64 -Djna.tmpdir=D:\Game\Minecraft\MCatLife\.minecraft\versions\1.21.1-NeoForge\natives-windows-x86_64 -Dorg.lwjgl.system.SharedLibraryExtractPath=D:\Game\Minecraft\MCatLife\.minecraft\versions\1.21.1-NeoForge\natives-windows-x86_64 -Dio.netty.native.workdir=D:\Game\Minecraft\MCatLife\.minecraft\versions\1.21.1-NeoForge\natives-windows-x86_64 -Dminecraft.launcher.brand=HMCL -Dminecraft.launcher.version=3.13.2 -cp D:\Game\Minecraft\MCatLife\.minecraft\libraries\net\neoforged\fancymodloader\earlydisplay\4.0.42\earlydisplay-4.0.42.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\net\neoforged\fancymodloader\loader\4.0.42\loader-4.0.42.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\net\neoforged\accesstransformers\at-modlauncher\10.0.1\at-modlauncher-10.0.1.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\net\neoforged\accesstransformers\10.0.1\accesstransformers-10.0.1.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\net\neoforged\bus\8.0.5\bus-8.0.5.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\net\neoforged\coremods\7.0.3\coremods-7.0.3.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\cpw\mods\modlauncher\11.0.5\modlauncher-11.0.5.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\net\neoforged\mergetool\2.0.0\mergetool-2.0.0-api.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\com\electronwill\night-config\toml\3.8.3\toml-3.8.3.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\com\electronwill\night-config\core\3.8.3\core-3.8.3.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\net\neoforged\JarJarSelector\0.4.1\JarJarSelector-0.4.1.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\net\neoforged\JarJarMetadata\0.4.1\JarJarMetadata-0.4.1.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\apache\maven\maven-artifact\3.8.5\maven-artifact-3.8.5.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\net\jodah\typetools\0.6.3\typetools-0.6.3.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\net\minecrell\terminalconsoleappender\1.3.0\terminalconsoleappender-1.3.0.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\net\fabricmc\sponge-mixin\0.15.2+mixin.0.8.7\sponge-mixin-0.15.2+mixin.0.8.7.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\openjdk\nashorn\nashorn-core\15.4\nashorn-core-15.4.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\apache\commons\commons-lang3\3.14.0\commons-lang3-3.14.0.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\cpw\mods\bootstraplauncher\2.0.2\bootstraplauncher-2.0.2.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\cpw\mods\securejarhandler\3.0.8\securejarhandler-3.0.8.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\ow2\asm\asm-commons\9.8\asm-commons-9.8.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\ow2\asm\asm-util\9.8\asm-util-9.8.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\ow2\asm\asm-analysis\9.8\asm-analysis-9.8.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\ow2\asm\asm-tree\9.8\asm-tree-9.8.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\ow2\asm\asm\9.8\asm-9.8.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\net\neoforged\JarJarFileSystems\0.4.1\JarJarFileSystems-0.4.1.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\net\sf\jopt-simple\jopt-simple\5.0.4\jopt-simple-5.0.4.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\slf4j\slf4j-api\2.0.9\slf4j-api-2.0.9.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\antlr\antlr4-runtime\4.13.1\antlr4-runtime-4.13.1.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\com\mojang\logging\1.2.7\logging-1.2.7.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\apache\logging\log4j\log4j-slf4j2-impl\2.22.1\log4j-slf4j2-impl-2.22.1.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\apache\logging\log4j\log4j-core\2.22.1\log4j-core-2.22.1.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\apache\logging\log4j\log4j-api\2.22.1\log4j-api-2.22.1.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\jline\jline-reader\3.20.0\jline-reader-3.20.0.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\jline\jline-terminal\3.20.0\jline-terminal-3.20.0.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\commons-io\commons-io\2.15.1\commons-io-2.15.1.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\net\minecraftforge\srgutils\0.4.15\srgutils-0.4.15.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\com\google\guava\guava\32.1.2-jre\guava-32.1.2-jre.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\com\google\guava\failureaccess\1.0.1\failureaccess-1.0.1.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\com\google\guava\listenablefuture\9999.0-empty-to-avoid-conflict-with-guava\listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\com\google\code\findbugs\jsr305\3.0.2\jsr305-3.0.2.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\checkerframework\checker-qual\3.33.0\checker-qual-3.33.0.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\com\google\errorprone\error_prone_annotations\2.18.0\error_prone_annotations-2.18.0.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\com\google\j2objc\j2objc-annotations\2.8\j2objc-annotations-2.8.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\com\google\code\gson\gson\2.10.1\gson-2.10.1.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\codehaus\plexus\plexus-utils\3.3.0\plexus-utils-3.3.0.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\com\machinezoo\noexception\noexception\1.7.1\noexception-1.7.1.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\com\github\oshi\oshi-core\6.4.10\oshi-core-6.4.10.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\com\ibm\icu\icu4j\73.2\icu4j-73.2.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\com\mojang\authlib\6.0.54\authlib-6.0.54.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\com\mojang\blocklist\1.0.10\blocklist-1.0.10.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\com\mojang\brigadier\1.3.10\brigadier-1.3.10.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\com\mojang\datafixerupper\8.0.16\datafixerupper-8.0.16.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\com\mojang\patchy\2.2.10\patchy-2.2.10.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\com\mojang\text2speech\1.17.9\text2speech-1.17.9.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\commons-codec\commons-codec\1.16.0\commons-codec-1.16.0.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\commons-logging\commons-logging\1.2\commons-logging-1.2.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\io\netty\netty-buffer\4.1.97.Final\netty-buffer-4.1.97.Final.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\io\netty\netty-codec\4.1.97.Final\netty-codec-4.1.97.Final.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\io\netty\netty-common\4.1.97.Final\netty-common-4.1.97.Final.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\io\netty\netty-handler\4.1.97.Final\netty-handler-4.1.97.Final.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\io\netty\netty-resolver\4.1.97.Final\netty-resolver-4.1.97.Final.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\io\netty\netty-transport-classes-epoll\4.1.97.Final\netty-transport-classes-epoll-4.1.97.Final.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\io\netty\netty-transport-native-unix-common\4.1.97.Final\netty-transport-native-unix-common-4.1.97.Final.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\io\netty\netty-transport\4.1.97.Final\netty-transport-4.1.97.Final.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\it\unimi\dsi\fastutil\8.5.12\fastutil-8.5.12.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\net\java\dev\jna\jna-platform\5.14.0\jna-platform-5.14.0.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\net\java\dev\jna\jna\5.14.0\jna-5.14.0.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\apache\commons\commons-compress\1.26.0\commons-compress-1.26.0.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\apache\httpcomponents\httpclient\4.5.13\httpclient-4.5.13.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\apache\httpcomponents\httpcore\4.4.16\httpcore-4.4.16.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\jcraft\jorbis\0.0.17\jorbis-0.0.17.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\joml\joml\1.10.5\joml-1.10.5.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\lwjgl\lwjgl-freetype\3.3.3\lwjgl-freetype-3.3.3.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\lwjgl\lwjgl-freetype\3.3.3\lwjgl-freetype-3.3.3-natives-windows.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\lwjgl\lwjgl-freetype\3.3.3\lwjgl-freetype-3.3.3-natives-windows-arm64.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\lwjgl\lwjgl-freetype\3.3.3\lwjgl-freetype-3.3.3-natives-windows-x86.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\lwjgl\lwjgl-glfw\3.3.3\lwjgl-glfw-3.3.3.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\lwjgl\lwjgl-glfw\3.3.3\lwjgl-glfw-3.3.3-natives-windows.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\lwjgl\lwjgl-glfw\3.3.3\lwjgl-glfw-3.3.3-natives-windows-arm64.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\lwjgl\lwjgl-glfw\3.3.3\lwjgl-glfw-3.3.3-natives-windows-x86.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\lwjgl\lwjgl-jemalloc\3.3.3\lwjgl-jemalloc-3.3.3.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\lwjgl\lwjgl-jemalloc\3.3.3\lwjgl-jemalloc-3.3.3-natives-windows.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\lwjgl\lwjgl-jemalloc\3.3.3\lwjgl-jemalloc-3.3.3-natives-windows-arm64.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\lwjgl\lwjgl-jemalloc\3.3.3\lwjgl-jemalloc-3.3.3-natives-windows-x86.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\lwjgl\lwjgl-openal\3.3.3\lwjgl-openal-3.3.3.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\lwjgl\lwjgl-openal\3.3.3\lwjgl-openal-3.3.3-natives-windows.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\lwjgl\lwjgl-openal\3.3.3\lwjgl-openal-3.3.3-natives-windows-arm64.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\lwjgl\lwjgl-openal\3.3.3\lwjgl-openal-3.3.3-natives-windows-x86.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\lwjgl\lwjgl-opengl\3.3.3\lwjgl-opengl-3.3.3.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\lwjgl\lwjgl-opengl\3.3.3\lwjgl-opengl-3.3.3-natives-windows.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\lwjgl\lwjgl-opengl\3.3.3\lwjgl-opengl-3.3.3-natives-windows-arm64.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\lwjgl\lwjgl-opengl\3.3.3\lwjgl-opengl-3.3.3-natives-windows-x86.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\lwjgl\lwjgl-stb\3.3.3\lwjgl-stb-3.3.3.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\lwjgl\lwjgl-stb\3.3.3\lwjgl-stb-3.3.3-natives-windows.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\lwjgl\lwjgl-stb\3.3.3\lwjgl-stb-3.3.3-natives-windows-arm64.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\lwjgl\lwjgl-stb\3.3.3\lwjgl-stb-3.3.3-natives-windows-x86.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\lwjgl\lwjgl-tinyfd\3.3.3\lwjgl-tinyfd-3.3.3.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\lwjgl\lwjgl-tinyfd\3.3.3\lwjgl-tinyfd-3.3.3-natives-windows.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\lwjgl\lwjgl-tinyfd\3.3.3\lwjgl-tinyfd-3.3.3-natives-windows-arm64.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\lwjgl\lwjgl-tinyfd\3.3.3\lwjgl-tinyfd-3.3.3-natives-windows-x86.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\lwjgl\lwjgl\3.3.3\lwjgl-3.3.3.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\lwjgl\lwjgl\3.3.3\lwjgl-3.3.3-natives-windows.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\lwjgl\lwjgl\3.3.3\lwjgl-3.3.3-natives-windows-arm64.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\lwjgl\lwjgl\3.3.3\lwjgl-3.3.3-natives-windows-x86.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\lz4\lz4-java\1.8.0\lz4-java-1.8.0.jar;D:\Game\Minecraft\MCatLife\.minecraft\versions\1.21.1-NeoForge\1.21.1-NeoForge.jar -Djava.net.preferIPv6Addresses=system -DignoreList=client-extra,1.21.1-NeoForge.jar,1.21.1-NeoForge.jar -DlibraryDirectory=D:\Game\Minecraft\MCatLife\.minecraft\libraries -p D:\Game\Minecraft\MCatLife\.minecraft\libraries/cpw/mods/bootstraplauncher/2.0.2/bootstraplauncher-2.0.2.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries/cpw/mods/securejarhandler/3.0.8/securejarhandler-3.0.8.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries/org/ow2/asm/asm-commons/9.8/asm-commons-9.8.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries/org/ow2/asm/asm-util/9.8/asm-util-9.8.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries/org/ow2/asm/asm-analysis/9.8/asm-analysis-9.8.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries/org/ow2/asm/asm-tree/9.8/asm-tree-9.8.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries/org/ow2/asm/asm/9.8/asm-9.8.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries/net/neoforged/JarJarFileSystems/0.4.1/JarJarFileSystems-0.4.1.jar --add-modules ALL-MODULE-PATH --add-opens java.base/java.util.jar=cpw.mods.securejarhandler --add-opens java.base/java.lang.invoke=cpw.mods.securejarhandler --add-exports java.base/sun.security.util=cpw.mods.securejarhandler --add-exports jdk.naming.dns/com.sun.jndi.dns=java.naming cpw.mods.bootstraplauncher.BootstrapLauncher --username QY_Cat --version 1.21.1-NeoForge --gameDir D:\Game\Minecraft\MCatLife\.minecraft --assetsDir D:\Game\Minecraft\MCatLife\.minecraft\assets --assetIndex 17 --uuid ae862f8fd7ea458787b94d36a989e85e --accessToken <access token> --clientId ${clientid} --xuid ${auth_xuid} --userType msa --versionType "HMCL 3.13.2" --width 854 --height 480 --fml.neoForgeVersion 21.1.230 --fml.fmlVersion 4.0.42 --fml.mcVersion 1.21.1 --fml.neoFormVersion 20240808.144430 --launchTarget forgeclient
+[14:54:00] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$29/TRACE] Task finished: org.jackhuang.hmcl.game.LauncherHelper.lambda$launch0$14(LauncherHelper.java:251)
+[14:54:00] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$29/TRACE] Task finished: org.jackhuang.hmcl.game.LauncherHelper$$Lambda/0x00000000295eb570@64e22ebe
+[14:54:00] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$29/TRACE] Task finished: org.jackhuang.hmcl.game.LauncherHelper.lambda$launch0$19(LauncherHelper.java:258)
+[14:54:15] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$29/TRACE] Task finished: 请耐心等待
+[14:54:15] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$29/TRACE] Task finished: org.jackhuang.hmcl.task.Task$StageTask
+[14:54:15] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$29/TRACE] Task finished: org.jackhuang.hmcl.game.LauncherHelper$$Lambda/0x00000000295d61b0@4a2fd7fe
+[14:54:15] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$29/TRACE] Task finished: org.jackhuang.hmcl.task.Task$StagesHintTask
+[14:54:15] [@.ui.construct.JFXDialogPane.pop/INFO] JFXDialogPane@63e76dec [], removed: true, object: TaskExecutorDialogPane@4e012569[styleClass=task-executor-dialog-layout]
+[14:55:07] [@.event.EventBus.fireEvent/INFO] ProcessExitedAbnormallyEvent [source=org.jackhuang.hmcl.launch.ExitWaiter@17e616c5, process=ManagedProcess[commands=[C:\Program Files\Java\jdk-21.0.10\bin\java.exe, -Xmx14952m, -Dfile.encoding=GB18030, -Dstdout.encoding=GB18030, -Dstderr.encoding=GB18030, -Djava.rmi.server.useCodebaseOnly=true, -Dcom.sun.jndi.rmi.object.trustURLCodebase=false, -Dcom.sun.jndi.cosnaming.object.trustURLCodebase=false, -Dlog4j2.formatMsgNoLookups=true, -Dlog4j.configurationFile=D:\Game\Minecraft\MCatLife\.minecraft\versions\1.21.1-NeoForge\log4j2.xml, -Dminecraft.client.jar=D:\Game\Minecraft\MCatLife\.minecraft\versions\1.21.1-NeoForge\1.21.1-NeoForge.jar, -Djava.net.useSystemProxies=true, -XX:+UnlockExperimentalVMOptions, -XX:+UnlockDiagnosticVMOptions, -XX:+UseG1GC, -XX:G1MixedGCCountTarget=5, -XX:G1NewSizePercent=20, -XX:G1ReservePercent=20, -XX:MaxGCPauseMillis=50, -XX:G1HeapRegionSize=32m, -XX:-OmitStackTraceInFastThrow, -XX:-DontCompileHugeMethods, -XX:MaxNodeLimit=240000, -XX:NodeLimitFudgeFactor=8000, -XX:TieredCompileTaskTimeout=10000, -XX:ReservedCodeCacheSize=400M, -XX:NonNMethodCodeHeapSize=12M, -XX:ProfiledCodeHeapSize=194M, -XX:NmethodSweepActivity=1, -Dfml.ignoreInvalidMinecraftCertificates=true, -Dfml.ignorePatchDiscrepancies=true, -XX:HeapDumpPath=MojangTricksIntelDriversForPerformance_javaw.exe_minecraft.exe.heapdump, -Djava.library.path=D:\Game\Minecraft\MCatLife\.minecraft\versions\1.21.1-NeoForge\natives-windows-x86_64, -Djna.tmpdir=D:\Game\Minecraft\MCatLife\.minecraft\versions\1.21.1-NeoForge\natives-windows-x86_64, -Dorg.lwjgl.system.SharedLibraryExtractPath=D:\Game\Minecraft\MCatLife\.minecraft\versions\1.21.1-NeoForge\natives-windows-x86_64, -Dio.netty.native.workdir=D:\Game\Minecraft\MCatLife\.minecraft\versions\1.21.1-NeoForge\natives-windows-x86_64, -Dminecraft.launcher.brand=HMCL, -Dminecraft.launcher.version=3.13.2, -cp, D:\Game\Minecraft\MCatLife\.minecraft\libraries\net\neoforged\fancymodloader\earlydisplay\4.0.42\earlydisplay-4.0.42.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\net\neoforged\fancymodloader\loader\4.0.42\loader-4.0.42.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\net\neoforged\accesstransformers\at-modlauncher\10.0.1\at-modlauncher-10.0.1.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\net\neoforged\accesstransformers\10.0.1\accesstransformers-10.0.1.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\net\neoforged\bus\8.0.5\bus-8.0.5.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\net\neoforged\coremods\7.0.3\coremods-7.0.3.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\cpw\mods\modlauncher\11.0.5\modlauncher-11.0.5.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\net\neoforged\mergetool\2.0.0\mergetool-2.0.0-api.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\com\electronwill\night-config\toml\3.8.3\toml-3.8.3.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\com\electronwill\night-config\core\3.8.3\core-3.8.3.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\net\neoforged\JarJarSelector\0.4.1\JarJarSelector-0.4.1.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\net\neoforged\JarJarMetadata\0.4.1\JarJarMetadata-0.4.1.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\apache\maven\maven-artifact\3.8.5\maven-artifact-3.8.5.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\net\jodah\typetools\0.6.3\typetools-0.6.3.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\net\minecrell\terminalconsoleappender\1.3.0\terminalconsoleappender-1.3.0.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\net\fabricmc\sponge-mixin\0.15.2+mixin.0.8.7\sponge-mixin-0.15.2+mixin.0.8.7.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\openjdk\nashorn\nashorn-core\15.4\nashorn-core-15.4.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\apache\commons\commons-lang3\3.14.0\commons-lang3-3.14.0.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\cpw\mods\bootstraplauncher\2.0.2\bootstraplauncher-2.0.2.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\cpw\mods\securejarhandler\3.0.8\securejarhandler-3.0.8.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\ow2\asm\asm-commons\9.8\asm-commons-9.8.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\ow2\asm\asm-util\9.8\asm-util-9.8.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\ow2\asm\asm-analysis\9.8\asm-analysis-9.8.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\ow2\asm\asm-tree\9.8\asm-tree-9.8.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\ow2\asm\asm\9.8\asm-9.8.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\net\neoforged\JarJarFileSystems\0.4.1\JarJarFileSystems-0.4.1.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\net\sf\jopt-simple\jopt-simple\5.0.4\jopt-simple-5.0.4.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\slf4j\slf4j-api\2.0.9\slf4j-api-2.0.9.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\antlr\antlr4-runtime\4.13.1\antlr4-runtime-4.13.1.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\com\mojang\logging\1.2.7\logging-1.2.7.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\apache\logging\log4j\log4j-slf4j2-impl\2.22.1\log4j-slf4j2-impl-2.22.1.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\apache\logging\log4j\log4j-core\2.22.1\log4j-core-2.22.1.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\apache\logging\log4j\log4j-api\2.22.1\log4j-api-2.22.1.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\jline\jline-reader\3.20.0\jline-reader-3.20.0.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\jline\jline-terminal\3.20.0\jline-terminal-3.20.0.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\commons-io\commons-io\2.15.1\commons-io-2.15.1.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\net\minecraftforge\srgutils\0.4.15\srgutils-0.4.15.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\com\google\guava\guava\32.1.2-jre\guava-32.1.2-jre.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\com\google\guava\failureaccess\1.0.1\failureaccess-1.0.1.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\com\google\guava\listenablefuture\9999.0-empty-to-avoid-conflict-with-guava\listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\com\google\code\findbugs\jsr305\3.0.2\jsr305-3.0.2.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\checkerframework\checker-qual\3.33.0\checker-qual-3.33.0.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\com\google\errorprone\error_prone_annotations\2.18.0\error_prone_annotations-2.18.0.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\com\google\j2objc\j2objc-annotations\2.8\j2objc-annotations-2.8.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\com\google\code\gson\gson\2.10.1\gson-2.10.1.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\codehaus\plexus\plexus-utils\3.3.0\plexus-utils-3.3.0.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\com\machinezoo\noexception\noexception\1.7.1\noexception-1.7.1.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\com\github\oshi\oshi-core\6.4.10\oshi-core-6.4.10.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\com\ibm\icu\icu4j\73.2\icu4j-73.2.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\com\mojang\authlib\6.0.54\authlib-6.0.54.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\com\mojang\blocklist\1.0.10\blocklist-1.0.10.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\com\mojang\brigadier\1.3.10\brigadier-1.3.10.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\com\mojang\datafixerupper\8.0.16\datafixerupper-8.0.16.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\com\mojang\patchy\2.2.10\patchy-2.2.10.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\com\mojang\text2speech\1.17.9\text2speech-1.17.9.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\commons-codec\commons-codec\1.16.0\commons-codec-1.16.0.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\commons-logging\commons-logging\1.2\commons-logging-1.2.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\io\netty\netty-buffer\4.1.97.Final\netty-buffer-4.1.97.Final.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\io\netty\netty-codec\4.1.97.Final\netty-codec-4.1.97.Final.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\io\netty\netty-common\4.1.97.Final\netty-common-4.1.97.Final.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\io\netty\netty-handler\4.1.97.Final\netty-handler-4.1.97.Final.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\io\netty\netty-resolver\4.1.97.Final\netty-resolver-4.1.97.Final.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\io\netty\netty-transport-classes-epoll\4.1.97.Final\netty-transport-classes-epoll-4.1.97.Final.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\io\netty\netty-transport-native-unix-common\4.1.97.Final\netty-transport-native-unix-common-4.1.97.Final.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\io\netty\netty-transport\4.1.97.Final\netty-transport-4.1.97.Final.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\it\unimi\dsi\fastutil\8.5.12\fastutil-8.5.12.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\net\java\dev\jna\jna-platform\5.14.0\jna-platform-5.14.0.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\net\java\dev\jna\jna\5.14.0\jna-5.14.0.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\apache\commons\commons-compress\1.26.0\commons-compress-1.26.0.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\apache\httpcomponents\httpclient\4.5.13\httpclient-4.5.13.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\apache\httpcomponents\httpcore\4.4.16\httpcore-4.4.16.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\jcraft\jorbis\0.0.17\jorbis-0.0.17.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\joml\joml\1.10.5\joml-1.10.5.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\lwjgl\lwjgl-freetype\3.3.3\lwjgl-freetype-3.3.3.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\lwjgl\lwjgl-freetype\3.3.3\lwjgl-freetype-3.3.3-natives-windows.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\lwjgl\lwjgl-freetype\3.3.3\lwjgl-freetype-3.3.3-natives-windows-arm64.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\lwjgl\lwjgl-freetype\3.3.3\lwjgl-freetype-3.3.3-natives-windows-x86.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\lwjgl\lwjgl-glfw\3.3.3\lwjgl-glfw-3.3.3.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\lwjgl\lwjgl-glfw\3.3.3\lwjgl-glfw-3.3.3-natives-windows.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\lwjgl\lwjgl-glfw\3.3.3\lwjgl-glfw-3.3.3-natives-windows-arm64.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\lwjgl\lwjgl-glfw\3.3.3\lwjgl-glfw-3.3.3-natives-windows-x86.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\lwjgl\lwjgl-jemalloc\3.3.3\lwjgl-jemalloc-3.3.3.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\lwjgl\lwjgl-jemalloc\3.3.3\lwjgl-jemalloc-3.3.3-natives-windows.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\lwjgl\lwjgl-jemalloc\3.3.3\lwjgl-jemalloc-3.3.3-natives-windows-arm64.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\lwjgl\lwjgl-jemalloc\3.3.3\lwjgl-jemalloc-3.3.3-natives-windows-x86.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\lwjgl\lwjgl-openal\3.3.3\lwjgl-openal-3.3.3.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\lwjgl\lwjgl-openal\3.3.3\lwjgl-openal-3.3.3-natives-windows.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\lwjgl\lwjgl-openal\3.3.3\lwjgl-openal-3.3.3-natives-windows-arm64.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\lwjgl\lwjgl-openal\3.3.3\lwjgl-openal-3.3.3-natives-windows-x86.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\lwjgl\lwjgl-opengl\3.3.3\lwjgl-opengl-3.3.3.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\lwjgl\lwjgl-opengl\3.3.3\lwjgl-opengl-3.3.3-natives-windows.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\lwjgl\lwjgl-opengl\3.3.3\lwjgl-opengl-3.3.3-natives-windows-arm64.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\lwjgl\lwjgl-opengl\3.3.3\lwjgl-opengl-3.3.3-natives-windows-x86.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\lwjgl\lwjgl-stb\3.3.3\lwjgl-stb-3.3.3.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\lwjgl\lwjgl-stb\3.3.3\lwjgl-stb-3.3.3-natives-windows.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\lwjgl\lwjgl-stb\3.3.3\lwjgl-stb-3.3.3-natives-windows-arm64.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\lwjgl\lwjgl-stb\3.3.3\lwjgl-stb-3.3.3-natives-windows-x86.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\lwjgl\lwjgl-tinyfd\3.3.3\lwjgl-tinyfd-3.3.3.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\lwjgl\lwjgl-tinyfd\3.3.3\lwjgl-tinyfd-3.3.3-natives-windows.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\lwjgl\lwjgl-tinyfd\3.3.3\lwjgl-tinyfd-3.3.3-natives-windows-arm64.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\lwjgl\lwjgl-tinyfd\3.3.3\lwjgl-tinyfd-3.3.3-natives-windows-x86.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\lwjgl\lwjgl\3.3.3\lwjgl-3.3.3.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\lwjgl\lwjgl\3.3.3\lwjgl-3.3.3-natives-windows.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\lwjgl\lwjgl\3.3.3\lwjgl-3.3.3-natives-windows-arm64.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\lwjgl\lwjgl\3.3.3\lwjgl-3.3.3-natives-windows-x86.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\lz4\lz4-java\1.8.0\lz4-java-1.8.0.jar;D:\Game\Minecraft\MCatLife\.minecraft\versions\1.21.1-NeoForge\1.21.1-NeoForge.jar, -Djava.net.preferIPv6Addresses=system, -DignoreList=client-extra,1.21.1-NeoForge.jar,1.21.1-NeoForge.jar, -DlibraryDirectory=D:\Game\Minecraft\MCatLife\.minecraft\libraries, -p, D:\Game\Minecraft\MCatLife\.minecraft\libraries/cpw/mods/bootstraplauncher/2.0.2/bootstraplauncher-2.0.2.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries/cpw/mods/securejarhandler/3.0.8/securejarhandler-3.0.8.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries/org/ow2/asm/asm-commons/9.8/asm-commons-9.8.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries/org/ow2/asm/asm-util/9.8/asm-util-9.8.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries/org/ow2/asm/asm-analysis/9.8/asm-analysis-9.8.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries/org/ow2/asm/asm-tree/9.8/asm-tree-9.8.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries/org/ow2/asm/asm/9.8/asm-9.8.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries/net/neoforged/JarJarFileSystems/0.4.1/JarJarFileSystems-0.4.1.jar, --add-modules, ALL-MODULE-PATH, --add-opens, java.base/java.util.jar=cpw.mods.securejarhandler, --add-opens, java.base/java.lang.invoke=cpw.mods.securejarhandler, --add-exports, java.base/sun.security.util=cpw.mods.securejarhandler, --add-exports, jdk.naming.dns/com.sun.jndi.dns=java.naming, cpw.mods.bootstraplauncher.BootstrapLauncher, --username, QY_Cat, --version, 1.21.1-NeoForge, --gameDir, D:\Game\Minecraft\MCatLife\.minecraft, --assetsDir, D:\Game\Minecraft\MCatLife\.minecraft\assets, --assetIndex, 17, --uuid, ae862f8fd7ea458787b94d36a989e85e, --accessToken, <access token>, --clientId, ${clientid}, --xuid, ${auth_xuid}, --userType, msa, --versionType, HMCL 3.13.2, --width, 854, --height, 480, --fml.neoForgeVersion, 21.1.230, --fml.fmlVersion, 4.0.42, --fml.mcVersion, 1.21.1, --fml.neoFormVersion, 20240808.144430, --launchTarget, forgeclient], isRunning=false]] gets fired
+[14:55:07] [@.event.EventBus.fireEvent/INFO] ProcessStoppedEvent [source=org.jackhuang.hmcl.launch.ExitWaiter@17e616c5] gets fired
+[14:55:07] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$19/TRACE] Executing task: org.jackhuang.hmcl.ui.GameCrashWindow.analyzeCrashReport(GameCrashWindow.java:159)
+[14:55:07] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$19/TRACE] Executing task: org.jackhuang.hmcl.ui.GameCrashWindow.analyzeCrashReport(GameCrashWindow.java:129)
+[14:55:07] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$19/TRACE] Executing task: org.jackhuang.hmcl.ui.GameCrashWindow.analyzeCrashReport(GameCrashWindow.java:144)
+[14:55:07] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$29/TRACE] Task finished: org.jackhuang.hmcl.ui.GameCrashWindow.analyzeCrashReport(GameCrashWindow.java:129)
+[14:55:07] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$29/TRACE] Task finished: org.jackhuang.hmcl.ui.GameCrashWindow.analyzeCrashReport(GameCrashWindow.java:144)
+[14:55:07] [@.ui.GameCrashWindow.lambda$analyzeCrashReport$4/INFO] Number of reasons: 1
+[14:55:07] [@.ui.GameCrashWindow.lambda$analyzeCrashReport$4/INFO] Crash cause: MOD_RESOLUTION0: 当前游戏由于一些模组出现问题，无法继续运行。
+你可以查看日志寻找出错模组。
+[14:55:07] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$29/TRACE] Task finished: org.jackhuang.hmcl.ui.GameCrashWindow.analyzeCrashReport(GameCrashWindow.java:159)
+[14:55:08] [@.game.LogExporter.processLogs/WARNING] Failed to find any log on liteconfig
+java.nio.file.NoSuchFileException: .minecraft\liteconfig
+	at java.base/sun.nio.fs.WindowsException.translateToIOException(WindowsException.java:85)
+	at java.base/sun.nio.fs.WindowsException.rethrowAsIOException(WindowsException.java:103)
+	at java.base/sun.nio.fs.WindowsException.rethrowAsIOException(WindowsException.java:108)
+	at java.base/sun.nio.fs.WindowsDirectoryStream.<init>(WindowsDirectoryStream.java:86)
+	at java.base/sun.nio.fs.WindowsFileSystemProvider.newDirectoryStream(WindowsFileSystemProvider.java:516)
+	at java.base/java.nio.file.Files.newDirectoryStream(Files.java:509)
+	at org.jackhuang.hmcl.game.LogExporter.processLogs(LogExporter.java:90)
+	at org.jackhuang.hmcl.game.LogExporter.lambda$exportLogs$0(LogExporter.java:68)
+	at java.base/java.util.concurrent.CompletableFuture$AsyncRun.run(CompletableFuture.java:1825)
+	at java.base/java.util.concurrent.CompletableFuture$AsyncRun.exec(CompletableFuture.java:1817)
+	at java.base/java.util.concurrent.ForkJoinTask.doExec(ForkJoinTask.java:511)
+	at java.base/java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1450)
+	at java.base/java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2019)
+	at java.base/java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187)
+[14:55:08] [@.ui.construct.JFXDialogPane.push/INFO] JFXDialogPane@448767e8 [MessageDialogPane@5daf7c1a[styleClass=jfx-dialog-layout]]
+[14:55:10] [@.ui.construct.JFXDialogPane.pop/INFO] JFXDialogPane@448767e8 [], removed: true, object: MessageDialogPane@5daf7c1a[styleClass=jfx-dialog-layout]
+[14:56:32] [@.game.LauncherHelper.launch/INFO] Launching game version: 1.21.1-NeoForge
+[14:56:32] [@.ui.construct.JFXDialogPane.push/INFO] JFXDialogPane@6e764f44 [TaskExecutorDialogPane@369a6bf1[styleClass=task-executor-dialog-layout]]
+[14:56:32] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$19/TRACE] Executing task: org.jackhuang.hmcl.task.Task$StagesHintTask
+[14:56:32] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$19/TRACE] Executing task: org.jackhuang.hmcl.game.LauncherHelper$$Lambda/0x00000000295d61b0@bada69f
+[14:56:32] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$19/TRACE] Executing task: org.jackhuang.hmcl.task.Task$UniCompose$$Lambda/0x00000000295d5b00@63d79f79
+[14:56:32] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$19/TRACE] Executing task: org.jackhuang.hmcl.task.Task$UniCompose$$Lambda/0x00000000295d5b00@48a85278
+[14:56:32] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$19/TRACE] Executing task: org.jackhuang.hmcl.task.Task$UniCompose$$Lambda/0x00000000295d5b00@2bacb2ad
+[14:56:32] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$19/TRACE] Executing task: org.jackhuang.hmcl.task.Task$StageTask
+[14:56:32] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$19/TRACE] Executing task: org.jackhuang.hmcl.game.LauncherHelper$$Lambda/0x00000000295d5690@37ebef2b
+[14:56:32] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$19/TRACE] Executing task: org.jackhuang.hmcl.task.Task$StageTask
+[14:56:32] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$19/TRACE] Executing task: org.jackhuang.hmcl.game.LauncherHelper$$Lambda/0x00000000295d5460@2a502094
+[14:56:32] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$19/TRACE] Executing task: org.jackhuang.hmcl.game.LauncherHelper.checkGameState(LauncherHelper.java:390)
+[14:56:32] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$29/TRACE] Task finished: org.jackhuang.hmcl.game.LauncherHelper.checkGameState(LauncherHelper.java:390)
+[14:56:32] [@.task.AsyncTaskExecutor.lambda$executeCompletableFutureTask$10/TRACE] Executing task: org.jackhuang.hmcl.task.Task$5
+[14:56:32] [@.task.AsyncTaskExecutor.lambda$executeCompletableFutureTask$12/TRACE] Task finished: org.jackhuang.hmcl.task.Task$5
+[14:56:32] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$29/TRACE] Task finished: org.jackhuang.hmcl.game.LauncherHelper$$Lambda/0x00000000295d5460@2a502094
+[14:56:32] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$29/TRACE] Task finished: org.jackhuang.hmcl.task.Task$StageTask
+[14:56:32] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$19/TRACE] Executing task: org.jackhuang.hmcl.game.LauncherHelper.lambda$launch0$4(LauncherHelper.java:175)
+[14:56:32] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$19/TRACE] Executing task: org.jackhuang.hmcl.game.LauncherHelper.lambda$launch0$4(LauncherHelper.java:165)
+[14:56:32] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$19/TRACE] Executing task: org.jackhuang.hmcl.task.Task$UniCompose$$Lambda/0x00000000295d5b00@5780ed08
+[14:56:32] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$19/TRACE] Executing task: org.jackhuang.hmcl.download.game.GameAssetDownloadTask
+[14:56:32] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$19/TRACE] Executing task: org.jackhuang.hmcl.download.DefaultDependencyManager.checkGameCompletionAsync(DefaultDependencyManager.java:83)
+[14:56:32] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$19/TRACE] Executing task: org.jackhuang.hmcl.download.game.GameLibrariesTask
+[14:56:32] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$29/TRACE] Task finished: org.jackhuang.hmcl.download.DefaultDependencyManager.checkGameCompletionAsync(DefaultDependencyManager.java:83)
+[14:56:32] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$29/TRACE] Task finished: org.jackhuang.hmcl.game.LauncherHelper.lambda$launch0$4(LauncherHelper.java:175)
+[14:56:32] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$29/TRACE] Task finished: org.jackhuang.hmcl.game.LauncherHelper.lambda$launch0$4(LauncherHelper.java:165)
+[14:56:32] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$19/TRACE] Executing task: org.jackhuang.hmcl.download.game.GameAssetIndexDownloadTask
+[14:56:32] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$19/TRACE] Executing task: org.jackhuang.hmcl.download.DefaultDependencyManager.checkPatchCompletionAsync(DefaultDependencyManager.java:103)
+[14:56:32] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$29/TRACE] Task finished: org.jackhuang.hmcl.download.DefaultDependencyManager.checkPatchCompletionAsync(DefaultDependencyManager.java:103)
+[14:56:32] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$29/TRACE] Task finished: org.jackhuang.hmcl.task.Task$UniCompose$$Lambda/0x00000000295d5b00@5780ed08
+[14:56:32] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$29/TRACE] Task finished: org.jackhuang.hmcl.download.game.GameAssetIndexDownloadTask
+[14:56:32] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$29/TRACE] Task finished: org.jackhuang.hmcl.download.game.GameLibrariesTask
+[14:56:33] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$31/TRACE] Task aborted: org.jackhuang.hmcl.download.game.GameAssetDownloadTask
+[14:56:33] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$29/ERROR] Subtasks failed for org.jackhuang.hmcl.game.LauncherHelper$$Lambda/0x00000000295d5690@37ebef2b
+[14:56:33] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$31/TRACE] Task aborted: org.jackhuang.hmcl.game.LauncherHelper$$Lambda/0x00000000295d5690@37ebef2b
+[14:56:33] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$31/TRACE] Task aborted: org.jackhuang.hmcl.task.Task$StageTask
+[14:56:33] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$31/TRACE] Task aborted: org.jackhuang.hmcl.task.Task$UniCompose$$Lambda/0x00000000295d5b00@2bacb2ad
+[14:56:33] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$31/TRACE] Task aborted: org.jackhuang.hmcl.task.Task$UniCompose$$Lambda/0x00000000295d5b00@48a85278
+[14:56:33] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$31/TRACE] Task aborted: org.jackhuang.hmcl.task.Task$UniCompose$$Lambda/0x00000000295d5b00@63d79f79
+[14:56:33] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$31/TRACE] Task aborted: org.jackhuang.hmcl.game.LauncherHelper$$Lambda/0x00000000295d61b0@bada69f
+[14:56:33] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$31/TRACE] Task aborted: org.jackhuang.hmcl.task.Task$StagesHintTask
+[14:56:33] [@.task.AsyncTaskExecutor.lambda$start$1/WARNING] An exception occurred in task execution
+java.lang.InterruptedException
+	at org.jackhuang.hmcl.download.game.GameAssetDownloadTask.execute(GameAssetDownloadTask.java:94)
+	at org.jackhuang.hmcl.task.AsyncTaskExecutor.lambda$executeNormalTask$22(AsyncTaskExecutor.java:241)
+	at org.jackhuang.hmcl.util.Lang.lambda$wrap$2(Lang.java:311)
+	at java.base/java.util.concurrent.CompletableFuture$AsyncRun.run(CompletableFuture.java:1825)
+	at java.base/java.util.concurrent.CompletableFuture$AsyncRun.exec(CompletableFuture.java:1817)
+	at java.base/java.util.concurrent.ForkJoinTask.doExec(ForkJoinTask.java:511)
+	at java.base/java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1450)
+	at java.base/java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2019)
+	at java.base/java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187)
+[14:56:34] [@.ui.construct.JFXDialogPane.pop/INFO] JFXDialogPane@6e764f44 [], removed: true, object: TaskExecutorDialogPane@369a6bf1[styleClass=task-executor-dialog-layout]
+[15:00:14] [@.game.LauncherHelper.launch/INFO] Launching game version: 1.21.1-NeoForge
+[15:00:14] [@.ui.construct.JFXDialogPane.push/INFO] JFXDialogPane@3669ffa8 [TaskExecutorDialogPane@193d95ae[styleClass=task-executor-dialog-layout]]
+[15:00:14] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$19/TRACE] Executing task: org.jackhuang.hmcl.task.Task$StagesHintTask
+[15:00:14] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$19/TRACE] Executing task: org.jackhuang.hmcl.game.LauncherHelper$$Lambda/0x00000000295d61b0@742d76a3
+[15:00:14] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$19/TRACE] Executing task: org.jackhuang.hmcl.task.Task$UniCompose$$Lambda/0x00000000295d5b00@71d17179
+[15:00:14] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$19/TRACE] Executing task: org.jackhuang.hmcl.task.Task$UniCompose$$Lambda/0x00000000295d5b00@64bfe37e
+[15:00:14] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$19/TRACE] Executing task: org.jackhuang.hmcl.task.Task$UniCompose$$Lambda/0x00000000295d5b00@11da940e
+[15:00:14] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$19/TRACE] Executing task: org.jackhuang.hmcl.task.Task$StageTask
+[15:00:14] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$19/TRACE] Executing task: org.jackhuang.hmcl.game.LauncherHelper$$Lambda/0x00000000295d5690@4e797010
+[15:00:14] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$19/TRACE] Executing task: org.jackhuang.hmcl.task.Task$StageTask
+[15:00:14] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$19/TRACE] Executing task: org.jackhuang.hmcl.game.LauncherHelper$$Lambda/0x00000000295d5460@37145de5
+[15:00:14] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$19/TRACE] Executing task: org.jackhuang.hmcl.game.LauncherHelper.checkGameState(LauncherHelper.java:390)
+[15:00:14] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$29/TRACE] Task finished: org.jackhuang.hmcl.game.LauncherHelper.checkGameState(LauncherHelper.java:390)
+[15:00:14] [@.task.AsyncTaskExecutor.lambda$executeCompletableFutureTask$10/TRACE] Executing task: org.jackhuang.hmcl.task.Task$5
+[15:00:14] [@.task.AsyncTaskExecutor.lambda$executeCompletableFutureTask$12/TRACE] Task finished: org.jackhuang.hmcl.task.Task$5
+[15:00:14] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$29/TRACE] Task finished: org.jackhuang.hmcl.game.LauncherHelper$$Lambda/0x00000000295d5460@37145de5
+[15:00:14] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$29/TRACE] Task finished: org.jackhuang.hmcl.task.Task$StageTask
+[15:00:14] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$19/TRACE] Executing task: org.jackhuang.hmcl.game.LauncherHelper.lambda$launch0$4(LauncherHelper.java:175)
+[15:00:14] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$19/TRACE] Executing task: org.jackhuang.hmcl.game.LauncherHelper.lambda$launch0$4(LauncherHelper.java:165)
+[15:00:14] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$19/TRACE] Executing task: org.jackhuang.hmcl.task.Task$UniCompose$$Lambda/0x00000000295d5b00@fa378a
+[15:00:14] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$19/TRACE] Executing task: org.jackhuang.hmcl.download.game.GameLibrariesTask
+[15:00:14] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$19/TRACE] Executing task: org.jackhuang.hmcl.download.game.GameAssetDownloadTask
+[15:00:14] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$29/TRACE] Task finished: org.jackhuang.hmcl.game.LauncherHelper.lambda$launch0$4(LauncherHelper.java:175)
+[15:00:14] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$29/TRACE] Task finished: org.jackhuang.hmcl.game.LauncherHelper.lambda$launch0$4(LauncherHelper.java:165)
+[15:00:14] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$19/TRACE] Executing task: org.jackhuang.hmcl.download.game.GameAssetIndexDownloadTask
+[15:00:14] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$19/TRACE] Executing task: org.jackhuang.hmcl.download.DefaultDependencyManager.checkGameCompletionAsync(DefaultDependencyManager.java:83)
+[15:00:14] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$29/TRACE] Task finished: org.jackhuang.hmcl.download.DefaultDependencyManager.checkGameCompletionAsync(DefaultDependencyManager.java:83)
+[15:00:14] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$19/TRACE] Executing task: org.jackhuang.hmcl.download.DefaultDependencyManager.checkPatchCompletionAsync(DefaultDependencyManager.java:103)
+[15:00:14] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$29/TRACE] Task finished: org.jackhuang.hmcl.download.DefaultDependencyManager.checkPatchCompletionAsync(DefaultDependencyManager.java:103)
+[15:00:14] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$29/TRACE] Task finished: org.jackhuang.hmcl.task.Task$UniCompose$$Lambda/0x00000000295d5b00@fa378a
+[15:00:14] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$29/TRACE] Task finished: org.jackhuang.hmcl.download.game.GameAssetIndexDownloadTask
+[15:00:14] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$29/TRACE] Task finished: org.jackhuang.hmcl.download.game.GameLibrariesTask
+[15:00:14] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$29/TRACE] Task finished: org.jackhuang.hmcl.download.game.GameAssetDownloadTask
+[15:00:14] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$29/TRACE] Task finished: org.jackhuang.hmcl.game.LauncherHelper$$Lambda/0x00000000295d5690@4e797010
+[15:00:14] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$29/TRACE] Task finished: org.jackhuang.hmcl.task.Task$StageTask
+[15:00:14] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$19/TRACE] Executing task: org.jackhuang.hmcl.download.game.GameVerificationFixTask
+[15:00:14] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$29/TRACE] Task finished: org.jackhuang.hmcl.download.game.GameVerificationFixTask
+[15:00:14] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$29/TRACE] Task finished: org.jackhuang.hmcl.task.Task$UniCompose$$Lambda/0x00000000295d5b00@11da940e
+[15:00:14] [@.task.AsyncTaskExecutor.lambda$executeCompletableFutureTask$10/TRACE] Executing task: org.jackhuang.hmcl.task.Task$5
+[15:00:14] [@.task.AsyncTaskExecutor.lambda$executeCompletableFutureTask$12/TRACE] Task finished: org.jackhuang.hmcl.task.Task$5
+[15:00:14] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$29/TRACE] Task finished: org.jackhuang.hmcl.task.Task$UniCompose$$Lambda/0x00000000295d5b00@64bfe37e
+[15:00:14] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$19/TRACE] Executing task: org.jackhuang.hmcl.task.Task$StageTask
+[15:00:14] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$19/TRACE] Executing task: org.jackhuang.hmcl.game.LauncherHelper.logIn(LauncherHelper.java:715)
+[15:00:14] [@.task.AsyncTaskExecutor.lambda$executeCompletableFutureTask$10/TRACE] Executing task: org.jackhuang.hmcl.task.Task$5
+[15:00:14] [@.task.AsyncTaskExecutor.lambda$executeCompletableFutureTask$12/TRACE] Task finished: org.jackhuang.hmcl.task.Task$5
+[15:00:14] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$29/TRACE] Task finished: org.jackhuang.hmcl.game.LauncherHelper.logIn(LauncherHelper.java:715)
+[15:00:14] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$29/TRACE] Task finished: org.jackhuang.hmcl.task.Task$StageTask
+[15:00:14] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$29/TRACE] Task finished: org.jackhuang.hmcl.task.Task$UniCompose$$Lambda/0x00000000295d5b00@71d17179
+[15:00:14] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$19/TRACE] Executing task: org.jackhuang.hmcl.task.Task$StageTask
+[15:00:14] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$19/TRACE] Executing task: 请耐心等待
+[15:00:14] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$19/TRACE] Executing task: org.jackhuang.hmcl.game.LauncherHelper.lambda$launch0$19(LauncherHelper.java:258)
+[15:00:14] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$19/TRACE] Executing task: org.jackhuang.hmcl.game.LauncherHelper$$Lambda/0x00000000295eb570@65d897f3
+[15:00:14] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$19/TRACE] Executing task: org.jackhuang.hmcl.game.LauncherHelper.lambda$launch0$19(LauncherHelper.java:226)
+[15:00:14] [@.game.LauncherHelper.lambda$launch0$12/INFO] Here's the structure of game mod directory:
+Filesystem structure of: .minecraft\mods
+|-> mods
+|  |-> .connector
+|  |  |-> adapter
+|  |  |  | <empty directory>
+|  |  |-> continuity-3.0.0+1.21.neoforge_mapped_moj_1.21.1.jar
+|  |  |-> continuity-3.0.0+1.21.neoforge_mapped_moj_1.21.1.jar.input
+|  |  |-> CustomWindowTitle-1.21.4+v1.4.1_mapped_moj_1.21.1.jar
+|  |  |-> CustomWindowTitle-1.21.4+v1.4.1_mapped_moj_1.21.1.jar.input
+|  |  |-> patch_audit.txt
+|  |  |-> temp
+|  |  |  |-> CustomWindowTitle-1.21.4+v1.4.1$CustomWindowTitle-Fabric.jar
+|  |  |  |-> CustomWindowTitle-1.21.4+v1.4.1$CustomWindowTitle-Fabric.jar.input
+|  |  |  |-> voxy-0.2.14-alpha$commons-pool2-2.12.0.jar
+|  |  |  |-> voxy-0.2.14-alpha$commons-pool2-2.12.0.jar.input
+|  |  |  |-> voxy-0.2.14-alpha$jedis-5.1.0.jar
+|  |  |  |-> voxy-0.2.14-alpha$jedis-5.1.0.jar.input
+|  |  |  |-> voxy-0.2.14-alpha$lwjgl-lmdb-3.3.3-natives-linux.jar
+|  |  |  |-> voxy-0.2.14-alpha$lwjgl-lmdb-3.3.3-natives-linux.jar.input
+|  |  |  |-> voxy-0.2.14-alpha$lwjgl-lmdb-3.3.3-natives-windows.jar
+|  |  |  |-> voxy-0.2.14-alpha$lwjgl-lmdb-3.3.3-natives-windows.jar.input
+|  |  |  |-> voxy-0.2.14-alpha$lwjgl-lmdb-3.3.3.jar
+|  |  |  |-> voxy-0.2.14-alpha$lwjgl-lmdb-3.3.3.jar.input
+|  |  |  |-> voxy-0.2.14-alpha$lwjgl-lmdb-3.4.1-natives-linux.jar
+|  |  |  |-> voxy-0.2.14-alpha$lwjgl-lmdb-3.4.1-natives-linux.jar.input
+|  |  |  |-> voxy-0.2.14-alpha$lwjgl-lmdb-3.4.1-natives-windows.jar
+|  |  |  |-> voxy-0.2.14-alpha$lwjgl-lmdb-3.4.1-natives-windows.jar.input
+|  |  |  |-> voxy-0.2.14-alpha$lwjgl-lmdb-3.4.1.jar
+|  |  |  |-> voxy-0.2.14-alpha$lwjgl-lmdb-3.4.1.jar.input
+|  |  |  |-> voxy-0.2.14-alpha$lwjgl-zstd-3.3.3-natives-linux.jar
+|  |  |  |-> voxy-0.2.14-alpha$lwjgl-zstd-3.3.3-natives-linux.jar.input
+|  |  |  |-> voxy-0.2.14-alpha$lwjgl-zstd-3.3.3-natives-windows.jar
+|  |  |  |-> voxy-0.2.14-alpha$lwjgl-zstd-3.3.3-natives-windows.jar.input
+|  |  |  |-> voxy-0.2.14-alpha$lwjgl-zstd-3.3.3.jar
+|  |  |  |-> voxy-0.2.14-alpha$lwjgl-zstd-3.3.3.jar.input
+|  |  |  |-> voxy-0.2.14-alpha$lwjgl-zstd-3.4.1-natives-linux.jar
+|  |  |  |-> voxy-0.2.14-alpha$lwjgl-zstd-3.4.1-natives-linux.jar.input
+|  |  |  |-> voxy-0.2.14-alpha$lwjgl-zstd-3.4.1-natives-windows.jar
+|  |  |  |-> voxy-0.2.14-alpha$lwjgl-zstd-3.4.1-natives-windows.jar.input
+|  |  |  |-> voxy-0.2.14-alpha$lwjgl-zstd-3.4.1.jar
+|  |  |  |-> voxy-0.2.14-alpha$lwjgl-zstd-3.4.1.jar.input
+|  |  |  |-> voxy-0.2.14-alpha$lz4-java-1.8.0.jar
+|  |  |  |-> voxy-0.2.14-alpha$lz4-java-1.8.0.jar.input
+|  |  |  |-> voxy-0.2.14-alpha$rocksdbjni-10.2.1.jar
+|  |  |  |-> voxy-0.2.14-alpha$rocksdbjni-10.2.1.jar.input
+|  |  |  |-> voxy-0.2.14-alpha$xz-1.10.jar
+|  |  |  |-> voxy-0.2.14-alpha$xz-1.10.jar.input
+|  |  |-> voxy-0.2.14-alpha$commons-pool2-2.12.0_mapped_moj_1.21.1.jar
+|  |  |-> voxy-0.2.14-alpha$commons-pool2-2.12.0_mapped_moj_1.21.1.jar.input
+|  |  |-> voxy-0.2.14-alpha$jedis-5.1.0_mapped_moj_1.21.1.jar
+|  |  |-> voxy-0.2.14-alpha$jedis-5.1.0_mapped_moj_1.21.1.jar.input
+|  |  |-> voxy-0.2.14-alpha$lwjgl-lmdb-3.3.3-natives-linux_mapped_moj_1.21.1.jar
+|  |  |-> voxy-0.2.14-alpha$lwjgl-lmdb-3.3.3-natives-linux_mapped_moj_1.21.1.jar.input
+|  |  |-> voxy-0.2.14-alpha$lwjgl-lmdb-3.3.3-natives-windows_mapped_moj_1.21.1.jar
+|  |  |-> voxy-0.2.14-alpha$lwjgl-lmdb-3.3.3-natives-windows_mapped_moj_1.21.1.jar.input
+|  |  |-> voxy-0.2.14-alpha$lwjgl-lmdb-3.3.3_mapped_moj_1.21.1.jar
+|  |  |-> voxy-0.2.14-alpha$lwjgl-lmdb-3.3.3_mapped_moj_1.21.1.jar.input
+|  |  |-> voxy-0.2.14-alpha$lwjgl-zstd-3.3.3-natives-linux_mapped_moj_1.21.1.jar
+|  |  |-> voxy-0.2.14-alpha$lwjgl-zstd-3.3.3-natives-linux_mapped_moj_1.21.1.jar.input
+|  |  |-> voxy-0.2.14-alpha$lwjgl-zstd-3.3.3-natives-windows_mapped_moj_1.21.1.jar
+|  |  |-> voxy-0.2.14-alpha$lwjgl-zstd-3.3.3-natives-windows_mapped_moj_1.21.1.jar.input
+|  |  |-> voxy-0.2.14-alpha$lwjgl-zstd-3.3.3_mapped_moj_1.21.1.jar
+|  |  |-> voxy-0.2.14-alpha$lwjgl-zstd-3.3.3_mapped_moj_1.21.1.jar.input
+|  |  |-> voxy-0.2.14-alpha$rocksdbjni-10.2.1_mapped_moj_1.21.1.jar
+|  |  |-> voxy-0.2.14-alpha$rocksdbjni-10.2.1_mapped_moj_1.21.1.jar.input
+|  |  |-> voxy-0.2.14-alpha$xz-1.10_mapped_moj_1.21.1.jar
+|  |  |-> voxy-0.2.14-alpha$xz-1.10_mapped_moj_1.21.1.jar.input
+|  |  |-> voxy-0.2.14-alpha_mapped_moj_1.21.1.jar
+|  |  |-> voxy-0.2.14-alpha_mapped_moj_1.21.1.jar.input
+|  |-> acceleratedrendering-1.0.8-1.21.1-alpha.jar.old
+|  |-> acceleratedrendering-1.0.9-1.21.1-alpha.jar
+|  |-> ageratum-neoforge-1.21.1-0.0.1+build.102.jar
+|  |-> ageratum-neoforge-1.21.1-0.0.1+build.96.jar.old
+|  |-> aotake_sweep-neoforge-1.21.1-1.1.1.jar
+|  |-> appleseed-1.4.0.jar.disabled
+|  |-> appleskin-neoforge-mc1.21-3.0.9.jar
+|  |-> architectury-13.0.8-neoforge.jar
+|  |-> ars_nouveau-1.21.1-5.11.3.jar
+|  |-> baguettelib-1.21.1-NeoForge-2.0.3.jar
+|  |-> bakeries-1.21.1-NeoForge-1.0.0.jar
+|  |-> beautify+1.21.1-1.9.0.jar
+|  |-> BetterF3-11.0.3-NeoForge-1.21.1.jar
+|  |-> BiomesOPlenty-neoforge-1.21.1-21.1.0.13.jar
+|  |-> bountiful-neoforge-8.0.0-beta.2.jar
+|  |-> c2me-neoforge-mc1.21.1-0.3.0+alpha.0.93.jar
+|  |-> carryon-neoforge-1.21.1-2.2.4.4.jar
+|  |-> catalogue-neoforge-1.21.1-1.11.2.jar
+|  |-> ccw-v1.4.2-mc1.21.1.jar
+|  |-> chalk-1.6.11.jar
+|  |-> champions-neoforge-21.1.0.53-beta-4.jar
+|  |-> ChatImage-1.4.7+1.21.0+neoforge.jar
+|  |-> ChatImpressiveAnimation-neoforge-1.6.0+mc1.21.5.jar
+|  |-> chattools-v2.4.2.2-lite+1.21.1-neoforge.jar
+|  |-> chat_heads-0.15.1-neoforge-1.21.jar
+|  |-> Chunky-NeoForge-1.4.23.jar
+|  |-> cloth-config-15.0.140-neoforge.jar
+|  |-> cobweb-neoforge-1.21-1.4.0.jar
+|  |-> configured-neoforge-1.21.1-2.6.3.jar
+|  |-> continuity-3.0.0+0.0.1+1.21.1.neoforge-all.jar
+|  |-> corpse-neoforge-1.21.1-1.1.13.jar
+|  |-> corpsecurioscompat-1.21.1-NeoForge-4.0.1.jar
+|  |-> create-1.21.1-6.0.10.jar
+|  |-> create-aeronautics-bundled-1.21.1-1.2.1.jar
+|  |-> createbetterfps-1.21.1-1.1.4.jar
+|  |-> createdieselgenerators-1.21.1-1.3.12.jar
+|  |-> CreateLazyTick-2.4.9-6.0.x-neoforge-1.21.1.jar
+|  |-> createprism-1.2.2.jar
+|  |-> createschematicchecker-1.21.25-6.0-neoforge-1.21.1.jar
+|  |-> CreativeCore_NEOFORGE_v2.13.39_mc1.21.1.jar
+|  |-> crittersandcompanions-neoforge-1.21.1-2.3.4.jar
+|  |-> cullleaves-neoforge-4.1.1+1.21.1.jar
+|  |-> curios-neoforge-9.5.1+1.21.1.jar
+|  |-> CustomSkinLoader_Universal-14.28.jar
+|  |-> CustomWindowTitle-1.21.4+v1.4.1.jar
+|  |-> draggable_lists-mc1.20.6-1.0.8-build.44.jar
+|  |-> drippyloadingscreen_neoforge_3.1.2_MC_1.21.1.jar
+|  |-> DungeonsArise-1.21.1-2.1.68-release.jar
+|  |-> DungeonsAriseSevenSeas-1.21.x-1.0.4-neoforge.jar
+|  |-> dynamiccrosshair-9.11+1.21.1-neoforge.jar
+|  |-> EasyAnvils-v21.1.0-1.21.1-NeoForge.jar
+|  |-> EasyMagic-v21.1.4-1.21.1-NeoForge.jar
+|  |-> elixirum-neoforge-1.21.1-0.2.2.jar.disabled
+|  |-> entityculling-neoforge-1.10.2-mc1.21.1.jar
+|  |-> entity_model_features-3.2.4-1.21-neoforge.jar
+|  |-> entity_texture_features_1.21-neoforge-7.1.jar
+|  |-> envelope-neoforge-1.21.1-0.6.0.jar
+|  |-> exposure-neoforge-1.21.1-1.9.16.jar
+|  |-> fallingleaves-1.21.1-2.5.1.jar
+|  |-> fancymenu_neoforge_3.9.1_MC_1.21.1.jar
+|  |-> fancytoasts-neoforge-1.21.1-1.4.7.jar
+|  |-> ferritecore-7.0.3-neoforge.jar
+|  |-> flerovium-neoforge-1.21.1-1.0.18-all.jar
+|  |-> fragmentum-neoforge-1.21.1-2.1.1.jar.old
+|  |-> fragmentum-neoforge-1.21.1-2.2.4.jar
+|  |-> FramedBlocks-10.5.3.jar.old
+|  |-> FramedBlocks-10.6.0.jar
+|  |-> framework-neoforge-1.21.1-0.13.11.jar
+|  |-> furnitury-3.0405-neoforge-1.21.1.jar
+|  |-> geckolib-neoforge-1.21.1-4.8.4.jar
+|  |-> GlitchCore-neoforge-1.21.1-2.1.0.2.jar
+|  |-> guardvillagers-2.4.8-1.21.1.jar
+|  |-> guitween-3.3.5.jar
+|  |-> harvest-with-ease-neoforge-1.21-9.4.0.jar
+|  |-> hollowmarch-1.1.2b-mc1.21.1-neoforge.jar
+|  |-> I18nUpdateMod-3.7.0-all.jar
+|  |-> idas-1.13.5+1.21.1-neoforge.jar
+|  |-> IMBlocker-5.5.3-neoforge+1.20.6-1.21.8.jar
+|  |-> ImmediatelyFast-NeoForge-1.6.10+1.21.1.jar
+|  |-> immersiveoverlays-1.7.0+1.21.1-neoforge.jar
+|  |-> Incendium_1.21.x_v5.4.4.jar
+|  |-> integrated_api-1.7.4+1.21.1-neoforge.jar
+|  |-> inventoryhud.neoforged.1.21.1-3.4.28.jar
+|  |-> iris-neoforge-1.8.12+mc1.21.1.jar
+|  |-> ItemPhysicLite_NEOFORGE_v1.6.10_mc1.21.1.jar
+|  |-> item_descriptions-2.7.2+1.21.1-neoforge.jar
+|  |-> Jade-1.21.1-NeoForge-15.10.5.jar
+|  |-> jei-1.21.1-neoforge-19.27.0.340.jar
+|  |-> journeymap-neoforge-1.21.1-6.0.0-beta.77.jar
+|  |-> justenoughbreeding-neoforge-1.21-1.21.1-1.6.2.jar.old
+|  |-> justenoughbreeding-neoforge-1.21.1-3.1.0.jar
+|  |-> JustEnoughResources-NeoForge-1.21.1-1.6.0.17.jar
+|  |-> kaleidoscopecookery-1.3.0-neoforge+mc1.21.1.jar
+|  |-> kaleidoscopedoll-1.3.1-neoforge+mc1.21.1.jar
+|  |-> kaleidoscopetavern-1.1.2-neoforge+mc1.21.1.jar
+|  |-> kambrik-neoforge-8.0.0-beta.2.jar
+|  |-> kitchenkarrot-1.21-0.6.5a.jar
+|  |-> Kiwi-1.21.1-NeoForge-15.8.4.jar
+|  |-> konkrete_neoforge_1.9.9_MC_1.21.jar
+|  |-> kotlinforforge-5.11.0-all.jar
+|  |-> leawind_third_person-2.3.0-mc1.21-1.21.1-neoforge.jar.disabled
+|  |-> lithostitched-1.7.7-neoforge-21.1.jar
+|  |-> LittleTiles_BETA_v1.6.0-pre217_mc1.21.1.jar.disabled
+|  |-> lukis-grand-capitals-1.1.3.jar
+|  |-> mca-neoforge-7.7.7+1.21.1.jar
+|  |-> mcw-mcwfences-1.2.1-mc1.21.1neoforge.jar
+|  |-> mcwifipnp-1.9.0-1.21-neoforge.jar
+|  |-> medieval_buildings-1.21.1-1.1.1-neoforge.jar
+|  |-> melody_neoforge_1.0.10_MC_1.21.jar
+|  |-> millenaire-9.0.0-dev-preview.6.jar
+|  |-> modernfix-neoforge-5.27.10+mc1.21.1.jar
+|  |-> modernfix-neoforge-5.27.8+mc1.21.1.jar.old
+|  |-> modernfix-neoforge-5.27.9+mc1.21.1.jar.old
+|  |-> ModernUI-NeoForge-1.21.1-3.12.0.2-universal.jar
+|  |-> MoogsVoyagerStructures-1.21-5.0.10.jar.old
+|  |-> MoogsVoyagerStructures-1.21-5.0.11.jar
+|  |-> moogs_structures-neoforge-1.21.1-2.0.2.jar
+|  |-> moonlight-neoforge-1.21.1-3.0.13.jar.old
+|  |-> moonlight-neoforge-1.21.1-3.0.14.jar
+|  |-> MoreVillagers-Re-1.21.1-neoforge-1.25.12.4.jar
+|  |-> MouseTweaks-neoforge-mc1.21-2.26.1.jar
+|  |-> mru-1.0.19+LTS+1.21.1+neoforge.jar
+|  |-> naturalist-1.0.2-neoforge-1.21.1.jar
+|  |-> Neat-1.21-47-NEOFORGE.jar
+|  |-> netmusic-1.5.1-neoforge+mc1.21.1.jar
+|  |-> obscure_tooltips-neoforge-1.21.1-4.2.2.jar
+|  |-> ok_zoomer-neo-10.0.0-beta.13.jar
+|  |-> paladin-furniture-mod-1.4.4-neoforge-mc1.21.1.jar.disabled
+|  |-> particle_effects-1.21.1-NeoForge-1.0.2.jar
+|  |-> particular-1.21.1-NeoForge-1.5.0.jar
+|  |-> PartyCreepers-v21.1.1-1.21.1-NeoForge.jar
+|  |-> PassableFoliage-1.21.1-NeoForge-9.1.3.jar
+|  |-> Patchouli-1.21.1-93-NEOFORGE.jar
+|  |-> PlayerRevive_NEOFORGE_v2.1.2_mc1.21.1.jar
+|  |-> polymorph-neoforge-1.1.0+1.21.1.jar
+|  |-> powergrid-mc1.21.1-0.5.5.1.jar
+|  |-> projectvibrantjourneys-1.21.1-7.0.9.jar.disabled
+|  |-> puffish_biome_dither-1.0.0-1.21-neoforge.jar
+|  |-> punchy-2.5.5b-neoforge-1.21.1.jar
+|  |-> PuzzlesLib-v21.1.44-1.21.1-NeoForge.jar.old
+|  |-> PuzzlesLib-v21.1.46-1.21.1-NeoForge.jar
+|  |-> qa_enchants-1.1.2-beta-neoforge-1.21.1.jar
+|  |-> Quark-4.1-479.jar.old
+|  |-> Quark-4.1-480.jar
+|  |-> reeses-sodium-options-neoforge-1.8.3+mc1.21.4.jar
+|  |-> refurbished_furniture-neoforge-1.21.1-1.0.22.jar
+|  |-> repeatable_trial_vaults-neoforge-1.21-1.0.3.jar
+|  |-> Resourcify (1.21.1-neoforge)-1.8.1.jar
+|  |-> sable-neoforge-1.21.1-1.2.2.jar
+|  |-> scholar-neoforge-1.21.1-1.1.16.jar
+|  |-> SereneSeasons-neoforge-1.21.1-10.1.0.3.jar
+|  |-> SimpleBackups-1.21-4.0.30.jar
+|  |-> skinlayers3d-neoforge-1.11.1-mc1.21.1.jar
+|  |-> sodium-extra-neoforge-0.6.0+mc1.21.1.jar
+|  |-> sodium-neoforge-0.6.13+mc1.21.1.jar
+|  |-> sodium-neoforge-0.8.12-alpha.2+mc1.21.1.jar.disabled
+|  |-> sodium-neoforge-0.8.12-alpha.2+mc1.21.1.jar.old
+|  |-> sodiumextras-neoforge-1.0.8-1.21.1.jar
+|  |-> sophisticatedbuilding-neoforge-4.0.0.jar
+|  |-> sophisticatedcore-1.21.1-1.4.41.1867.jar.old
+|  |-> sophisticatedcore-1.21.1-1.4.42.1878.jar
+|  |-> sophisticatedstorage-1.21.1-1.5.49.1731.jar.old
+|  |-> sophisticatedstorage-1.21.1-1.5.50.1740.jar.old
+|  |-> sophisticatedstorage-1.21.1-1.5.50.1743.jar
+|  |-> sounds-2.4.22+lts+1.21.1-neoforge.jar
+|  |-> spark-1.10.124-neoforge.jar
+|  |-> Structory_26.1_v1.3.16.jar
+|  |-> Structory_Towers_26.1_v1.0.16.jar
+|  |-> supplementaries-neoforge-1.21.1-3.6.5.jar
+|  |-> taste_fatigue-0.4.0.jar
+|  |-> tectonic-3.0.22-neoforge-21.1.jar
+|  |-> TerraBlender-neoforge-1.21.1-4.1.0.8.jar
+|  |-> ThirstWasTaken-1.21.1-2.1.5.jar
+|  |-> tide-neoforge-1.21.1-2.0.3.jar
+|  |-> touhoulittlemaid-1.5.3-neoforge+mc1.21.1.jar
+|  |-> TreeChop-1.21.1-neoforge-0.19.3.jar
+|  |-> tritium-neoforge-1.21-26.10-hotfix.jar
+|  |-> untitledduckmod-1.5.2-neoforge-1.21.1.jar
+|  |-> unusual_furniture-1.1.2c-neoforge-1.21.1.jar
+|  |-> Villager-API-1.21.1-neoforge-1.26.1.3.jar
+|  |-> VisualWorkbench-v21.1.1-1.21.1-NeoForge.jar
+|  |-> voicechat-neoforge-1.21.1-2.6.17.jar
+|  |-> wilderflowers-1.1.0+1.21.1-neoforge.jar
+|  |-> yet_another_config_lib_v3-3.8.2+1.21.1-neoforge.jar
+|  |-> Yggdrasil-6.0.0.jar
+|  |-> ysm-2.6.5-neoforge+mc1.21.1-release.jar
+|  |-> YungsApi-1.21.1-NeoForge-5.1.6.jar
+|  |-> YungsBetterDesertTemples-1.21.1-NeoForge-4.1.5.jar
+|  |-> YungsBetterDungeons-1.21.1-NeoForge-5.1.4.jar
+|  |-> YungsBetterEndIsland-1.21.1-NeoForge-3.1.2.jar
+|  |-> YungsBetterJungleTemples-1.21.1-NeoForge-3.1.2.jar
+|  |-> YungsBetterMineshafts-1.21.1-NeoForge-5.1.1.jar
+|  |-> YungsBetterNetherFortresses-1.21.1-NeoForge-3.1.5.jar
+|  |-> YungsBetterOceanMonuments-1.21.1-NeoForge-4.1.2.jar
+|  |-> YungsBetterStrongholds-1.21.1-NeoForge-5.1.3.jar
+|  |-> YungsExtras-1.21.1-NeoForge-5.1.1.jar
+|  |-> Zeta-1.1-40.jar
+[15:00:14] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$29/TRACE] Task finished: org.jackhuang.hmcl.game.LauncherHelper.lambda$launch0$19(LauncherHelper.java:226)
+[15:00:14] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$19/TRACE] Executing task: org.jackhuang.hmcl.game.LauncherHelper.lambda$launch0$14(LauncherHelper.java:251)
+[15:00:14] [@.launch.DefaultLauncher.decompressNatives/INFO] Decompress native libraries to D:\Game\Minecraft\MCatLife\.minecraft\versions\1.21.1-NeoForge\natives-windows-x86_64
+[15:00:14] [@.game.LauncherHelper$HMCLProcessListener.setProcess/INFO] Launched process: "C:\\Program Files\\Java\\jdk-21.0.10\\bin\\java.exe" -Xmx14990m -Dfile.encoding=GB18030 -Dstdout.encoding=GB18030 -Dstderr.encoding=GB18030 -Djava.rmi.server.useCodebaseOnly=true -Dcom.sun.jndi.rmi.object.trustURLCodebase=false -Dcom.sun.jndi.cosnaming.object.trustURLCodebase=false -Dlog4j2.formatMsgNoLookups=true -Dlog4j.configurationFile=D:\Game\Minecraft\MCatLife\.minecraft\versions\1.21.1-NeoForge\log4j2.xml -Dminecraft.client.jar=D:\Game\Minecraft\MCatLife\.minecraft\versions\1.21.1-NeoForge\1.21.1-NeoForge.jar -Djava.net.useSystemProxies=true -XX:+UnlockExperimentalVMOptions -XX:+UnlockDiagnosticVMOptions -XX:+UseG1GC -XX:G1MixedGCCountTarget=5 -XX:G1NewSizePercent=20 -XX:G1ReservePercent=20 -XX:MaxGCPauseMillis=50 -XX:G1HeapRegionSize=32m -XX:-OmitStackTraceInFastThrow -XX:-DontCompileHugeMethods -XX:MaxNodeLimit=240000 -XX:NodeLimitFudgeFactor=8000 -XX:TieredCompileTaskTimeout=10000 -XX:ReservedCodeCacheSize=400M -XX:NonNMethodCodeHeapSize=12M -XX:ProfiledCodeHeapSize=194M -XX:NmethodSweepActivity=1 -Dfml.ignoreInvalidMinecraftCertificates=true -Dfml.ignorePatchDiscrepancies=true -XX:HeapDumpPath=MojangTricksIntelDriversForPerformance_javaw.exe_minecraft.exe.heapdump -Djava.library.path=D:\Game\Minecraft\MCatLife\.minecraft\versions\1.21.1-NeoForge\natives-windows-x86_64 -Djna.tmpdir=D:\Game\Minecraft\MCatLife\.minecraft\versions\1.21.1-NeoForge\natives-windows-x86_64 -Dorg.lwjgl.system.SharedLibraryExtractPath=D:\Game\Minecraft\MCatLife\.minecraft\versions\1.21.1-NeoForge\natives-windows-x86_64 -Dio.netty.native.workdir=D:\Game\Minecraft\MCatLife\.minecraft\versions\1.21.1-NeoForge\natives-windows-x86_64 -Dminecraft.launcher.brand=HMCL -Dminecraft.launcher.version=3.13.2 -cp D:\Game\Minecraft\MCatLife\.minecraft\libraries\net\neoforged\fancymodloader\earlydisplay\4.0.42\earlydisplay-4.0.42.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\net\neoforged\fancymodloader\loader\4.0.42\loader-4.0.42.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\net\neoforged\accesstransformers\at-modlauncher\10.0.1\at-modlauncher-10.0.1.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\net\neoforged\accesstransformers\10.0.1\accesstransformers-10.0.1.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\net\neoforged\bus\8.0.5\bus-8.0.5.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\net\neoforged\coremods\7.0.3\coremods-7.0.3.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\cpw\mods\modlauncher\11.0.5\modlauncher-11.0.5.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\net\neoforged\mergetool\2.0.0\mergetool-2.0.0-api.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\com\electronwill\night-config\toml\3.8.3\toml-3.8.3.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\com\electronwill\night-config\core\3.8.3\core-3.8.3.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\net\neoforged\JarJarSelector\0.4.1\JarJarSelector-0.4.1.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\net\neoforged\JarJarMetadata\0.4.1\JarJarMetadata-0.4.1.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\apache\maven\maven-artifact\3.8.5\maven-artifact-3.8.5.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\net\jodah\typetools\0.6.3\typetools-0.6.3.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\net\minecrell\terminalconsoleappender\1.3.0\terminalconsoleappender-1.3.0.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\net\fabricmc\sponge-mixin\0.15.2+mixin.0.8.7\sponge-mixin-0.15.2+mixin.0.8.7.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\openjdk\nashorn\nashorn-core\15.4\nashorn-core-15.4.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\apache\commons\commons-lang3\3.14.0\commons-lang3-3.14.0.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\cpw\mods\bootstraplauncher\2.0.2\bootstraplauncher-2.0.2.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\cpw\mods\securejarhandler\3.0.8\securejarhandler-3.0.8.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\ow2\asm\asm-commons\9.8\asm-commons-9.8.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\ow2\asm\asm-util\9.8\asm-util-9.8.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\ow2\asm\asm-analysis\9.8\asm-analysis-9.8.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\ow2\asm\asm-tree\9.8\asm-tree-9.8.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\ow2\asm\asm\9.8\asm-9.8.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\net\neoforged\JarJarFileSystems\0.4.1\JarJarFileSystems-0.4.1.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\net\sf\jopt-simple\jopt-simple\5.0.4\jopt-simple-5.0.4.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\slf4j\slf4j-api\2.0.9\slf4j-api-2.0.9.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\antlr\antlr4-runtime\4.13.1\antlr4-runtime-4.13.1.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\com\mojang\logging\1.2.7\logging-1.2.7.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\apache\logging\log4j\log4j-slf4j2-impl\2.22.1\log4j-slf4j2-impl-2.22.1.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\apache\logging\log4j\log4j-core\2.22.1\log4j-core-2.22.1.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\apache\logging\log4j\log4j-api\2.22.1\log4j-api-2.22.1.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\jline\jline-reader\3.20.0\jline-reader-3.20.0.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\jline\jline-terminal\3.20.0\jline-terminal-3.20.0.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\commons-io\commons-io\2.15.1\commons-io-2.15.1.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\net\minecraftforge\srgutils\0.4.15\srgutils-0.4.15.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\com\google\guava\guava\32.1.2-jre\guava-32.1.2-jre.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\com\google\guava\failureaccess\1.0.1\failureaccess-1.0.1.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\com\google\guava\listenablefuture\9999.0-empty-to-avoid-conflict-with-guava\listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\com\google\code\findbugs\jsr305\3.0.2\jsr305-3.0.2.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\checkerframework\checker-qual\3.33.0\checker-qual-3.33.0.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\com\google\errorprone\error_prone_annotations\2.18.0\error_prone_annotations-2.18.0.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\com\google\j2objc\j2objc-annotations\2.8\j2objc-annotations-2.8.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\com\google\code\gson\gson\2.10.1\gson-2.10.1.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\codehaus\plexus\plexus-utils\3.3.0\plexus-utils-3.3.0.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\com\machinezoo\noexception\noexception\1.7.1\noexception-1.7.1.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\com\github\oshi\oshi-core\6.4.10\oshi-core-6.4.10.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\com\ibm\icu\icu4j\73.2\icu4j-73.2.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\com\mojang\authlib\6.0.54\authlib-6.0.54.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\com\mojang\blocklist\1.0.10\blocklist-1.0.10.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\com\mojang\brigadier\1.3.10\brigadier-1.3.10.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\com\mojang\datafixerupper\8.0.16\datafixerupper-8.0.16.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\com\mojang\patchy\2.2.10\patchy-2.2.10.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\com\mojang\text2speech\1.17.9\text2speech-1.17.9.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\commons-codec\commons-codec\1.16.0\commons-codec-1.16.0.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\commons-logging\commons-logging\1.2\commons-logging-1.2.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\io\netty\netty-buffer\4.1.97.Final\netty-buffer-4.1.97.Final.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\io\netty\netty-codec\4.1.97.Final\netty-codec-4.1.97.Final.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\io\netty\netty-common\4.1.97.Final\netty-common-4.1.97.Final.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\io\netty\netty-handler\4.1.97.Final\netty-handler-4.1.97.Final.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\io\netty\netty-resolver\4.1.97.Final\netty-resolver-4.1.97.Final.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\io\netty\netty-transport-classes-epoll\4.1.97.Final\netty-transport-classes-epoll-4.1.97.Final.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\io\netty\netty-transport-native-unix-common\4.1.97.Final\netty-transport-native-unix-common-4.1.97.Final.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\io\netty\netty-transport\4.1.97.Final\netty-transport-4.1.97.Final.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\it\unimi\dsi\fastutil\8.5.12\fastutil-8.5.12.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\net\java\dev\jna\jna-platform\5.14.0\jna-platform-5.14.0.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\net\java\dev\jna\jna\5.14.0\jna-5.14.0.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\apache\commons\commons-compress\1.26.0\commons-compress-1.26.0.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\apache\httpcomponents\httpclient\4.5.13\httpclient-4.5.13.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\apache\httpcomponents\httpcore\4.4.16\httpcore-4.4.16.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\jcraft\jorbis\0.0.17\jorbis-0.0.17.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\joml\joml\1.10.5\joml-1.10.5.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\lwjgl\lwjgl-freetype\3.3.3\lwjgl-freetype-3.3.3.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\lwjgl\lwjgl-freetype\3.3.3\lwjgl-freetype-3.3.3-natives-windows.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\lwjgl\lwjgl-freetype\3.3.3\lwjgl-freetype-3.3.3-natives-windows-arm64.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\lwjgl\lwjgl-freetype\3.3.3\lwjgl-freetype-3.3.3-natives-windows-x86.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\lwjgl\lwjgl-glfw\3.3.3\lwjgl-glfw-3.3.3.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\lwjgl\lwjgl-glfw\3.3.3\lwjgl-glfw-3.3.3-natives-windows.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\lwjgl\lwjgl-glfw\3.3.3\lwjgl-glfw-3.3.3-natives-windows-arm64.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\lwjgl\lwjgl-glfw\3.3.3\lwjgl-glfw-3.3.3-natives-windows-x86.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\lwjgl\lwjgl-jemalloc\3.3.3\lwjgl-jemalloc-3.3.3.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\lwjgl\lwjgl-jemalloc\3.3.3\lwjgl-jemalloc-3.3.3-natives-windows.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\lwjgl\lwjgl-jemalloc\3.3.3\lwjgl-jemalloc-3.3.3-natives-windows-arm64.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\lwjgl\lwjgl-jemalloc\3.3.3\lwjgl-jemalloc-3.3.3-natives-windows-x86.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\lwjgl\lwjgl-openal\3.3.3\lwjgl-openal-3.3.3.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\lwjgl\lwjgl-openal\3.3.3\lwjgl-openal-3.3.3-natives-windows.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\lwjgl\lwjgl-openal\3.3.3\lwjgl-openal-3.3.3-natives-windows-arm64.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\lwjgl\lwjgl-openal\3.3.3\lwjgl-openal-3.3.3-natives-windows-x86.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\lwjgl\lwjgl-opengl\3.3.3\lwjgl-opengl-3.3.3.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\lwjgl\lwjgl-opengl\3.3.3\lwjgl-opengl-3.3.3-natives-windows.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\lwjgl\lwjgl-opengl\3.3.3\lwjgl-opengl-3.3.3-natives-windows-arm64.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\lwjgl\lwjgl-opengl\3.3.3\lwjgl-opengl-3.3.3-natives-windows-x86.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\lwjgl\lwjgl-stb\3.3.3\lwjgl-stb-3.3.3.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\lwjgl\lwjgl-stb\3.3.3\lwjgl-stb-3.3.3-natives-windows.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\lwjgl\lwjgl-stb\3.3.3\lwjgl-stb-3.3.3-natives-windows-arm64.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\lwjgl\lwjgl-stb\3.3.3\lwjgl-stb-3.3.3-natives-windows-x86.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\lwjgl\lwjgl-tinyfd\3.3.3\lwjgl-tinyfd-3.3.3.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\lwjgl\lwjgl-tinyfd\3.3.3\lwjgl-tinyfd-3.3.3-natives-windows.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\lwjgl\lwjgl-tinyfd\3.3.3\lwjgl-tinyfd-3.3.3-natives-windows-arm64.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\lwjgl\lwjgl-tinyfd\3.3.3\lwjgl-tinyfd-3.3.3-natives-windows-x86.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\lwjgl\lwjgl\3.3.3\lwjgl-3.3.3.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\lwjgl\lwjgl\3.3.3\lwjgl-3.3.3-natives-windows.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\lwjgl\lwjgl\3.3.3\lwjgl-3.3.3-natives-windows-arm64.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\lwjgl\lwjgl\3.3.3\lwjgl-3.3.3-natives-windows-x86.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\lz4\lz4-java\1.8.0\lz4-java-1.8.0.jar;D:\Game\Minecraft\MCatLife\.minecraft\versions\1.21.1-NeoForge\1.21.1-NeoForge.jar -Djava.net.preferIPv6Addresses=system -DignoreList=client-extra,1.21.1-NeoForge.jar,1.21.1-NeoForge.jar -DlibraryDirectory=D:\Game\Minecraft\MCatLife\.minecraft\libraries -p D:\Game\Minecraft\MCatLife\.minecraft\libraries/cpw/mods/bootstraplauncher/2.0.2/bootstraplauncher-2.0.2.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries/cpw/mods/securejarhandler/3.0.8/securejarhandler-3.0.8.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries/org/ow2/asm/asm-commons/9.8/asm-commons-9.8.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries/org/ow2/asm/asm-util/9.8/asm-util-9.8.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries/org/ow2/asm/asm-analysis/9.8/asm-analysis-9.8.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries/org/ow2/asm/asm-tree/9.8/asm-tree-9.8.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries/org/ow2/asm/asm/9.8/asm-9.8.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries/net/neoforged/JarJarFileSystems/0.4.1/JarJarFileSystems-0.4.1.jar --add-modules ALL-MODULE-PATH --add-opens java.base/java.util.jar=cpw.mods.securejarhandler --add-opens java.base/java.lang.invoke=cpw.mods.securejarhandler --add-exports java.base/sun.security.util=cpw.mods.securejarhandler --add-exports jdk.naming.dns/com.sun.jndi.dns=java.naming cpw.mods.bootstraplauncher.BootstrapLauncher --username QY_Cat --version 1.21.1-NeoForge --gameDir D:\Game\Minecraft\MCatLife\.minecraft --assetsDir D:\Game\Minecraft\MCatLife\.minecraft\assets --assetIndex 17 --uuid ae862f8fd7ea458787b94d36a989e85e --accessToken <access token> --clientId ${clientid} --xuid ${auth_xuid} --userType msa --versionType "HMCL 3.13.2" --width 854 --height 480 --fml.neoForgeVersion 21.1.230 --fml.fmlVersion 4.0.42 --fml.mcVersion 1.21.1 --fml.neoFormVersion 20240808.144430 --launchTarget forgeclient
+[15:00:14] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$29/TRACE] Task finished: org.jackhuang.hmcl.game.LauncherHelper.lambda$launch0$14(LauncherHelper.java:251)
+[15:00:14] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$29/TRACE] Task finished: org.jackhuang.hmcl.game.LauncherHelper$$Lambda/0x00000000295eb570@65d897f3
+[15:00:14] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$29/TRACE] Task finished: org.jackhuang.hmcl.game.LauncherHelper.lambda$launch0$19(LauncherHelper.java:258)
+[15:00:29] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$29/TRACE] Task finished: 请耐心等待
+[15:00:29] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$29/TRACE] Task finished: org.jackhuang.hmcl.task.Task$StageTask
+[15:00:29] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$29/TRACE] Task finished: org.jackhuang.hmcl.game.LauncherHelper$$Lambda/0x00000000295d61b0@742d76a3
+[15:00:29] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$29/TRACE] Task finished: org.jackhuang.hmcl.task.Task$StagesHintTask
+[15:00:30] [@.ui.construct.JFXDialogPane.pop/INFO] JFXDialogPane@3669ffa8 [], removed: true, object: TaskExecutorDialogPane@193d95ae[styleClass=task-executor-dialog-layout]
+[15:01:28] [@.event.EventBus.fireEvent/INFO] ProcessExitedAbnormallyEvent [source=org.jackhuang.hmcl.launch.ExitWaiter@420e702f, process=ManagedProcess[commands=[C:\Program Files\Java\jdk-21.0.10\bin\java.exe, -Xmx14990m, -Dfile.encoding=GB18030, -Dstdout.encoding=GB18030, -Dstderr.encoding=GB18030, -Djava.rmi.server.useCodebaseOnly=true, -Dcom.sun.jndi.rmi.object.trustURLCodebase=false, -Dcom.sun.jndi.cosnaming.object.trustURLCodebase=false, -Dlog4j2.formatMsgNoLookups=true, -Dlog4j.configurationFile=D:\Game\Minecraft\MCatLife\.minecraft\versions\1.21.1-NeoForge\log4j2.xml, -Dminecraft.client.jar=D:\Game\Minecraft\MCatLife\.minecraft\versions\1.21.1-NeoForge\1.21.1-NeoForge.jar, -Djava.net.useSystemProxies=true, -XX:+UnlockExperimentalVMOptions, -XX:+UnlockDiagnosticVMOptions, -XX:+UseG1GC, -XX:G1MixedGCCountTarget=5, -XX:G1NewSizePercent=20, -XX:G1ReservePercent=20, -XX:MaxGCPauseMillis=50, -XX:G1HeapRegionSize=32m, -XX:-OmitStackTraceInFastThrow, -XX:-DontCompileHugeMethods, -XX:MaxNodeLimit=240000, -XX:NodeLimitFudgeFactor=8000, -XX:TieredCompileTaskTimeout=10000, -XX:ReservedCodeCacheSize=400M, -XX:NonNMethodCodeHeapSize=12M, -XX:ProfiledCodeHeapSize=194M, -XX:NmethodSweepActivity=1, -Dfml.ignoreInvalidMinecraftCertificates=true, -Dfml.ignorePatchDiscrepancies=true, -XX:HeapDumpPath=MojangTricksIntelDriversForPerformance_javaw.exe_minecraft.exe.heapdump, -Djava.library.path=D:\Game\Minecraft\MCatLife\.minecraft\versions\1.21.1-NeoForge\natives-windows-x86_64, -Djna.tmpdir=D:\Game\Minecraft\MCatLife\.minecraft\versions\1.21.1-NeoForge\natives-windows-x86_64, -Dorg.lwjgl.system.SharedLibraryExtractPath=D:\Game\Minecraft\MCatLife\.minecraft\versions\1.21.1-NeoForge\natives-windows-x86_64, -Dio.netty.native.workdir=D:\Game\Minecraft\MCatLife\.minecraft\versions\1.21.1-NeoForge\natives-windows-x86_64, -Dminecraft.launcher.brand=HMCL, -Dminecraft.launcher.version=3.13.2, -cp, D:\Game\Minecraft\MCatLife\.minecraft\libraries\net\neoforged\fancymodloader\earlydisplay\4.0.42\earlydisplay-4.0.42.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\net\neoforged\fancymodloader\loader\4.0.42\loader-4.0.42.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\net\neoforged\accesstransformers\at-modlauncher\10.0.1\at-modlauncher-10.0.1.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\net\neoforged\accesstransformers\10.0.1\accesstransformers-10.0.1.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\net\neoforged\bus\8.0.5\bus-8.0.5.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\net\neoforged\coremods\7.0.3\coremods-7.0.3.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\cpw\mods\modlauncher\11.0.5\modlauncher-11.0.5.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\net\neoforged\mergetool\2.0.0\mergetool-2.0.0-api.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\com\electronwill\night-config\toml\3.8.3\toml-3.8.3.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\com\electronwill\night-config\core\3.8.3\core-3.8.3.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\net\neoforged\JarJarSelector\0.4.1\JarJarSelector-0.4.1.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\net\neoforged\JarJarMetadata\0.4.1\JarJarMetadata-0.4.1.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\apache\maven\maven-artifact\3.8.5\maven-artifact-3.8.5.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\net\jodah\typetools\0.6.3\typetools-0.6.3.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\net\minecrell\terminalconsoleappender\1.3.0\terminalconsoleappender-1.3.0.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\net\fabricmc\sponge-mixin\0.15.2+mixin.0.8.7\sponge-mixin-0.15.2+mixin.0.8.7.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\openjdk\nashorn\nashorn-core\15.4\nashorn-core-15.4.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\apache\commons\commons-lang3\3.14.0\commons-lang3-3.14.0.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\cpw\mods\bootstraplauncher\2.0.2\bootstraplauncher-2.0.2.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\cpw\mods\securejarhandler\3.0.8\securejarhandler-3.0.8.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\ow2\asm\asm-commons\9.8\asm-commons-9.8.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\ow2\asm\asm-util\9.8\asm-util-9.8.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\ow2\asm\asm-analysis\9.8\asm-analysis-9.8.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\ow2\asm\asm-tree\9.8\asm-tree-9.8.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\ow2\asm\asm\9.8\asm-9.8.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\net\neoforged\JarJarFileSystems\0.4.1\JarJarFileSystems-0.4.1.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\net\sf\jopt-simple\jopt-simple\5.0.4\jopt-simple-5.0.4.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\slf4j\slf4j-api\2.0.9\slf4j-api-2.0.9.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\antlr\antlr4-runtime\4.13.1\antlr4-runtime-4.13.1.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\com\mojang\logging\1.2.7\logging-1.2.7.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\apache\logging\log4j\log4j-slf4j2-impl\2.22.1\log4j-slf4j2-impl-2.22.1.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\apache\logging\log4j\log4j-core\2.22.1\log4j-core-2.22.1.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\apache\logging\log4j\log4j-api\2.22.1\log4j-api-2.22.1.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\jline\jline-reader\3.20.0\jline-reader-3.20.0.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\jline\jline-terminal\3.20.0\jline-terminal-3.20.0.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\commons-io\commons-io\2.15.1\commons-io-2.15.1.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\net\minecraftforge\srgutils\0.4.15\srgutils-0.4.15.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\com\google\guava\guava\32.1.2-jre\guava-32.1.2-jre.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\com\google\guava\failureaccess\1.0.1\failureaccess-1.0.1.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\com\google\guava\listenablefuture\9999.0-empty-to-avoid-conflict-with-guava\listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\com\google\code\findbugs\jsr305\3.0.2\jsr305-3.0.2.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\checkerframework\checker-qual\3.33.0\checker-qual-3.33.0.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\com\google\errorprone\error_prone_annotations\2.18.0\error_prone_annotations-2.18.0.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\com\google\j2objc\j2objc-annotations\2.8\j2objc-annotations-2.8.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\com\google\code\gson\gson\2.10.1\gson-2.10.1.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\codehaus\plexus\plexus-utils\3.3.0\plexus-utils-3.3.0.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\com\machinezoo\noexception\noexception\1.7.1\noexception-1.7.1.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\com\github\oshi\oshi-core\6.4.10\oshi-core-6.4.10.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\com\ibm\icu\icu4j\73.2\icu4j-73.2.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\com\mojang\authlib\6.0.54\authlib-6.0.54.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\com\mojang\blocklist\1.0.10\blocklist-1.0.10.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\com\mojang\brigadier\1.3.10\brigadier-1.3.10.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\com\mojang\datafixerupper\8.0.16\datafixerupper-8.0.16.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\com\mojang\patchy\2.2.10\patchy-2.2.10.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\com\mojang\text2speech\1.17.9\text2speech-1.17.9.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\commons-codec\commons-codec\1.16.0\commons-codec-1.16.0.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\commons-logging\commons-logging\1.2\commons-logging-1.2.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\io\netty\netty-buffer\4.1.97.Final\netty-buffer-4.1.97.Final.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\io\netty\netty-codec\4.1.97.Final\netty-codec-4.1.97.Final.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\io\netty\netty-common\4.1.97.Final\netty-common-4.1.97.Final.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\io\netty\netty-handler\4.1.97.Final\netty-handler-4.1.97.Final.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\io\netty\netty-resolver\4.1.97.Final\netty-resolver-4.1.97.Final.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\io\netty\netty-transport-classes-epoll\4.1.97.Final\netty-transport-classes-epoll-4.1.97.Final.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\io\netty\netty-transport-native-unix-common\4.1.97.Final\netty-transport-native-unix-common-4.1.97.Final.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\io\netty\netty-transport\4.1.97.Final\netty-transport-4.1.97.Final.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\it\unimi\dsi\fastutil\8.5.12\fastutil-8.5.12.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\net\java\dev\jna\jna-platform\5.14.0\jna-platform-5.14.0.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\net\java\dev\jna\jna\5.14.0\jna-5.14.0.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\apache\commons\commons-compress\1.26.0\commons-compress-1.26.0.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\apache\httpcomponents\httpclient\4.5.13\httpclient-4.5.13.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\apache\httpcomponents\httpcore\4.4.16\httpcore-4.4.16.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\jcraft\jorbis\0.0.17\jorbis-0.0.17.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\joml\joml\1.10.5\joml-1.10.5.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\lwjgl\lwjgl-freetype\3.3.3\lwjgl-freetype-3.3.3.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\lwjgl\lwjgl-freetype\3.3.3\lwjgl-freetype-3.3.3-natives-windows.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\lwjgl\lwjgl-freetype\3.3.3\lwjgl-freetype-3.3.3-natives-windows-arm64.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\lwjgl\lwjgl-freetype\3.3.3\lwjgl-freetype-3.3.3-natives-windows-x86.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\lwjgl\lwjgl-glfw\3.3.3\lwjgl-glfw-3.3.3.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\lwjgl\lwjgl-glfw\3.3.3\lwjgl-glfw-3.3.3-natives-windows.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\lwjgl\lwjgl-glfw\3.3.3\lwjgl-glfw-3.3.3-natives-windows-arm64.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\lwjgl\lwjgl-glfw\3.3.3\lwjgl-glfw-3.3.3-natives-windows-x86.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\lwjgl\lwjgl-jemalloc\3.3.3\lwjgl-jemalloc-3.3.3.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\lwjgl\lwjgl-jemalloc\3.3.3\lwjgl-jemalloc-3.3.3-natives-windows.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\lwjgl\lwjgl-jemalloc\3.3.3\lwjgl-jemalloc-3.3.3-natives-windows-arm64.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\lwjgl\lwjgl-jemalloc\3.3.3\lwjgl-jemalloc-3.3.3-natives-windows-x86.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\lwjgl\lwjgl-openal\3.3.3\lwjgl-openal-3.3.3.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\lwjgl\lwjgl-openal\3.3.3\lwjgl-openal-3.3.3-natives-windows.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\lwjgl\lwjgl-openal\3.3.3\lwjgl-openal-3.3.3-natives-windows-arm64.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\lwjgl\lwjgl-openal\3.3.3\lwjgl-openal-3.3.3-natives-windows-x86.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\lwjgl\lwjgl-opengl\3.3.3\lwjgl-opengl-3.3.3.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\lwjgl\lwjgl-opengl\3.3.3\lwjgl-opengl-3.3.3-natives-windows.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\lwjgl\lwjgl-opengl\3.3.3\lwjgl-opengl-3.3.3-natives-windows-arm64.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\lwjgl\lwjgl-opengl\3.3.3\lwjgl-opengl-3.3.3-natives-windows-x86.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\lwjgl\lwjgl-stb\3.3.3\lwjgl-stb-3.3.3.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\lwjgl\lwjgl-stb\3.3.3\lwjgl-stb-3.3.3-natives-windows.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\lwjgl\lwjgl-stb\3.3.3\lwjgl-stb-3.3.3-natives-windows-arm64.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\lwjgl\lwjgl-stb\3.3.3\lwjgl-stb-3.3.3-natives-windows-x86.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\lwjgl\lwjgl-tinyfd\3.3.3\lwjgl-tinyfd-3.3.3.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\lwjgl\lwjgl-tinyfd\3.3.3\lwjgl-tinyfd-3.3.3-natives-windows.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\lwjgl\lwjgl-tinyfd\3.3.3\lwjgl-tinyfd-3.3.3-natives-windows-arm64.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\lwjgl\lwjgl-tinyfd\3.3.3\lwjgl-tinyfd-3.3.3-natives-windows-x86.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\lwjgl\lwjgl\3.3.3\lwjgl-3.3.3.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\lwjgl\lwjgl\3.3.3\lwjgl-3.3.3-natives-windows.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\lwjgl\lwjgl\3.3.3\lwjgl-3.3.3-natives-windows-arm64.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\lwjgl\lwjgl\3.3.3\lwjgl-3.3.3-natives-windows-x86.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries\org\lz4\lz4-java\1.8.0\lz4-java-1.8.0.jar;D:\Game\Minecraft\MCatLife\.minecraft\versions\1.21.1-NeoForge\1.21.1-NeoForge.jar, -Djava.net.preferIPv6Addresses=system, -DignoreList=client-extra,1.21.1-NeoForge.jar,1.21.1-NeoForge.jar, -DlibraryDirectory=D:\Game\Minecraft\MCatLife\.minecraft\libraries, -p, D:\Game\Minecraft\MCatLife\.minecraft\libraries/cpw/mods/bootstraplauncher/2.0.2/bootstraplauncher-2.0.2.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries/cpw/mods/securejarhandler/3.0.8/securejarhandler-3.0.8.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries/org/ow2/asm/asm-commons/9.8/asm-commons-9.8.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries/org/ow2/asm/asm-util/9.8/asm-util-9.8.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries/org/ow2/asm/asm-analysis/9.8/asm-analysis-9.8.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries/org/ow2/asm/asm-tree/9.8/asm-tree-9.8.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries/org/ow2/asm/asm/9.8/asm-9.8.jar;D:\Game\Minecraft\MCatLife\.minecraft\libraries/net/neoforged/JarJarFileSystems/0.4.1/JarJarFileSystems-0.4.1.jar, --add-modules, ALL-MODULE-PATH, --add-opens, java.base/java.util.jar=cpw.mods.securejarhandler, --add-opens, java.base/java.lang.invoke=cpw.mods.securejarhandler, --add-exports, java.base/sun.security.util=cpw.mods.securejarhandler, --add-exports, jdk.naming.dns/com.sun.jndi.dns=java.naming, cpw.mods.bootstraplauncher.BootstrapLauncher, --username, QY_Cat, --version, 1.21.1-NeoForge, --gameDir, D:\Game\Minecraft\MCatLife\.minecraft, --assetsDir, D:\Game\Minecraft\MCatLife\.minecraft\assets, --assetIndex, 17, --uuid, ae862f8fd7ea458787b94d36a989e85e, --accessToken, <access token>, --clientId, ${clientid}, --xuid, ${auth_xuid}, --userType, msa, --versionType, HMCL 3.13.2, --width, 854, --height, 480, --fml.neoForgeVersion, 21.1.230, --fml.fmlVersion, 4.0.42, --fml.mcVersion, 1.21.1, --fml.neoFormVersion, 20240808.144430, --launchTarget, forgeclient], isRunning=false]] gets fired
+[15:01:28] [@.event.EventBus.fireEvent/INFO] ProcessStoppedEvent [source=org.jackhuang.hmcl.launch.ExitWaiter@420e702f] gets fired
+[15:01:28] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$19/TRACE] Executing task: org.jackhuang.hmcl.ui.GameCrashWindow.analyzeCrashReport(GameCrashWindow.java:159)
+[15:01:28] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$19/TRACE] Executing task: org.jackhuang.hmcl.ui.GameCrashWindow.analyzeCrashReport(GameCrashWindow.java:129)
+[15:01:28] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$19/TRACE] Executing task: org.jackhuang.hmcl.ui.GameCrashWindow.analyzeCrashReport(GameCrashWindow.java:144)
+[15:01:28] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$29/TRACE] Task finished: org.jackhuang.hmcl.ui.GameCrashWindow.analyzeCrashReport(GameCrashWindow.java:129)
+[15:01:28] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$29/TRACE] Task finished: org.jackhuang.hmcl.ui.GameCrashWindow.analyzeCrashReport(GameCrashWindow.java:144)
+[15:01:28] [@.ui.GameCrashWindow.lambda$analyzeCrashReport$4/INFO] Number of reasons: 1
+[15:01:28] [@.ui.GameCrashWindow.lambda$analyzeCrashReport$4/INFO] Crash cause: MOD_RESOLUTION0: 当前游戏由于一些模组出现问题，无法继续运行。
+你可以查看日志寻找出错模组。
+[15:01:28] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$29/TRACE] Task finished: org.jackhuang.hmcl.ui.GameCrashWindow.analyzeCrashReport(GameCrashWindow.java:159)
+[15:01:30] [@.game.LogExporter.processLogs/WARNING] Failed to find any log on liteconfig
+java.nio.file.NoSuchFileException: .minecraft\liteconfig
+	at java.base/sun.nio.fs.WindowsException.translateToIOException(WindowsException.java:85)
+	at java.base/sun.nio.fs.WindowsException.rethrowAsIOException(WindowsException.java:103)
+	at java.base/sun.nio.fs.WindowsException.rethrowAsIOException(WindowsException.java:108)
+	at java.base/sun.nio.fs.WindowsDirectoryStream.<init>(WindowsDirectoryStream.java:86)
+	at java.base/sun.nio.fs.WindowsFileSystemProvider.newDirectoryStream(WindowsFileSystemProvider.java:516)
+	at java.base/java.nio.file.Files.newDirectoryStream(Files.java:509)
+	at org.jackhuang.hmcl.game.LogExporter.processLogs(LogExporter.java:90)
+	at org.jackhuang.hmcl.game.LogExporter.lambda$exportLogs$0(LogExporter.java:68)
+	at java.base/java.util.concurrent.CompletableFuture$AsyncRun.run(CompletableFuture.java:1825)
+	at java.base/java.util.concurrent.CompletableFuture$AsyncRun.exec(CompletableFuture.java:1817)
+	at java.base/java.util.concurrent.ForkJoinTask.doExec(ForkJoinTask.java:511)
+	at java.base/java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1450)
+	at java.base/java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2019)
+	at java.base/java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187)
